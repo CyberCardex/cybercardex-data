@@ -1,13 +1,16 @@
 {
   "base": "3e4d1e9959032c09",
-  "revision": 3,
+  "revision": 4,
   "variantOrder": [
     "edgerunner-open-s-1-031-divebound-studio",
     "set-1-promos-004a-pandart-studio",
     "set-1-promos-004b-pandart-studio",
     "welcome-to-night-city-retail-168-divebound",
     "edgerunner-open-s-1-028-kainonaut",
-    "edgerunner-open-s-1-055-divebound-studio"
+    "edgerunner-open-s-1-055-divebound-studio",
+    "set-1-promos-001-asano",
+    "set-1-promos-002-marta-dettlaff",
+    "set-1-promos-003-pandart-studio"
   ],
   "printings": [
     {
@@ -91,6 +94,63 @@
       "artist": "DIVEBOUND STUDIO",
       "status": "active",
       "treatments": []
+    },
+    {
+      "id": "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+      "sourceId": "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+      "sourceUrl": "https://cyberpunktcg.com/cards/rebecca-having-a-moment?printing=d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+      "cardId": "rebecca-having-a-moment",
+      "setId": "set-1-promos",
+      "variantKey": "set-1-promos-001-asano",
+      "number": "001",
+      "rarity": "Nova Rare",
+      "language": "EN",
+      "finish": "Foil",
+      "imageUrl": "/cards/set-1-promos/d2b3f59f-6cc8-444f-96a5-20cee87c6bae.webp",
+      "artist": "ASANO",
+      "status": "active",
+      "treatments": [
+        "Full Art",
+        "Textless"
+      ]
+    },
+    {
+      "id": "373eb249-d39a-4705-a15a-8b150c297ee4",
+      "sourceId": "373eb249-d39a-4705-a15a-8b150c297ee4",
+      "sourceUrl": "https://cyberpunktcg.com/cards/v-streetkid?printing=373eb249-d39a-4705-a15a-8b150c297ee4",
+      "cardId": "v-streetkid",
+      "setId": "set-1-promos",
+      "variantKey": "set-1-promos-002-marta-dettlaff",
+      "number": "002",
+      "rarity": "Nova Rare",
+      "language": "EN",
+      "finish": "Foil",
+      "imageUrl": "/cards/set-1-promos/373eb249-d39a-4705-a15a-8b150c297ee4.webp",
+      "artist": "MARTA DETTLAFF",
+      "status": "active",
+      "treatments": [
+        "Full Art",
+        "Textless"
+      ]
+    },
+    {
+      "id": "327e8f40-89c0-4311-ab47-bb3f021c417e",
+      "sourceId": "327e8f40-89c0-4311-ab47-bb3f021c417e",
+      "sourceUrl": "https://cyberpunktcg.com/cards/david-martinez-built-different?printing=327e8f40-89c0-4311-ab47-bb3f021c417e",
+      "cardId": "david-martinez-built-different",
+      "setId": "set-1-promos",
+      "variantKey": "set-1-promos-003-pandart-studio",
+      "number": "003",
+      "rarity": "Nova Rare",
+      "language": "EN",
+      "finish": "Foil",
+      "imageUrl": "/cards/set-1-promos/327e8f40-89c0-4311-ab47-bb3f021c417e.webp",
+      "artist": "PANDART STUDIO",
+      "status": "active",
+      "treatments": [
+        "Full Art",
+        "Textless"
+      ]
     },
     {
       "id": "9b4231da-b5e9-44ee-9de9-75ba6a6e6de6",
@@ -2262,6 +2322,14 @@
       "eddiable": true
     },
     {
+      "id": "david-martinez-built-different",
+      "name": "DAVID MARTINEZ",
+      "subtitle": "Built Different",
+      "color": "Blue",
+      "cardType": "Legend",
+      "eddiable": false
+    },
+    {
       "id": "lucyna-kushinada-fresh-beginnings",
       "name": "LUCYNA KUSHINADA",
       "subtitle": "Fresh Beginnings",
@@ -2768,6 +2836,18 @@
       "ybXM2tjx1tPy3uT82+MAKzHMPkK7DA3QUlSuQj+pTk2h2r7A09Ps6O4G5OIH8fcV8Psa6ugS6fcKDibdOzbAGhPFfH+SDQnNztn3/wkW0ensKQIUHCQuFhUp/AEgBwb+FAH+GRbnCwjk/vHT3fELFCElzNLX4c/U8QkNRSInHR0uIggjCPsbBvYV7+MBDwHd3vQIAxYmHS4xycHQuN3gLPQSHPoTHQ4nD/0fA+gT/N8M89oD2gsf9P0YAPsZPkw/0MPa2rnH+PH+IfsYMRcpGv4e/uYQ+df91PkX8BEoJ0ZBTGZPEjU00BIKtb/F2fLyBhgnPR8qDfIXFO0Nysrg7f4ZEx4uN0E+CAwWvt/c2fsHt6e3wPLr7x8nCfIX/eAHBwPW0c7f5N3TJh/AAvS28tjEy9v09QsfAxYhLDzxVl3K/Pva2vwT7ggLFhcRJRk0HRUnFg3z3iIzQlpT+S8l3/P/KjA+DPARqKW/3t0CGR8v2voFuujs/PUIopy23cjtDBU4Dw8v8ugF+uwMpqCxEgkWGP8lGQQpHfob+eoADhrhKycKPhUZG/76DOroMyLm"
     ],
     [
+      "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+      "vRDvyAD86eb95hgr8SoxDD0m+iskAjs7xCIVzzATyyYCvwrW1igC1AUU9xwysxI63SVD5AMb0A4W2wsR8xEf1TQiyS4UwhntyiMMBzZJAhMt6QkSxRA42tX6/xksEyY6AwwZ0RwUxjAbwyH81RQIDwIO+xsd38fjxfId8+bzBdbnIAccChga1TQs4UMnzysCAdDVDgbwBh0f7+brL83qEuDzNSw9MA0c4B8Y4Ek/5jUmCRkSGNXaHvfxAggHHgABQNfsHbjELeL6EQELBuXn+O3sE/D4M+wBHvveN9bQIMW+KcrJPdfWPM3TNwQVMuf1GM7QKNnmMOb/MNvzFxfWO+C7Q+PERODFM861PdTH/qyOGfLoGs/EREtAGrTJA4GW18ne4A0aF0cw4y4zvwsM4ebwwxET5Akx2B0z5B4w0ioxwiMc5/cV+Q0t79cYIg4v3zo62iYjEQEHHewPPtQIJOcZEfQYCbz98iYOMevmRPr9KggNPTMm+4Xa2h316iAPSTT6Rh37SfX9Gb71zty94/XEIQXuLz4UDRPXE9zjAMOj9NevIyDeCAPQ0+Ov0tOx"
+    ],
+    [
+      "373eb249-d39a-4705-a15a-8b150c297ee4",
+      "7fkE4vwO5er22+rw7BgZASIrAx0h8BQf3uHm8uLl/N/n7uzp5M3R4MrN5d/c4gYLIldRH9LaTQsTRG9lG1RP8SIp6gsT8x0X4b/B6+rtCiIbJT4wKktDYSH3YfP+Pxgq4xUf2QcT3fgF3vn96tTWQVxWCjQt4uXb7yAnVRTpWPrsFv4azxw32QUU7M/Q4M7H6e/zHVVXLGli3vbs3/LuBujdItrP8P8Q1P4G4ePo6tbV4NLN28nK1vT/2yc02hQa9P4CLvfwNuzl3tHSBQgB59LM6NjS3Obk0/H84OPx0vL/9uXXE/XqQAftRBgKKv7oOwj28urp4efrCEdK0tng38vb3tbg7Ma6LQjoTy0JOQ/9NNvhH/X62/MEACYxNFdaVxUSCTBA2Bsr09XaU7rnJMnG5tHV1gABMlhQRGRt5hsn2hMQ6/78/mFY+BIBKBAbyQENy9bLwuDoxvsDJRf2Qh0E5u7r9kFBzdDU4cXDJwbfHt3WCeb+1e/1IO8X+Mna9Prt/ODI9dPO5/gC9yEx1Ob09AP8FS4mMjMxCf8JURHsIdfd6evn8vXjABYPFAYB"
+    ],
+    [
+      "327e8f40-89c0-4311-ab47-bb3f021c417e",
+      "w8bYysXWxMTVyM7f/Ozx6Nzi6uXs6uXt5Njf793g59ri49vkvsXXxc3bwtbmytzuzdfv4drp2Njo593j8+Hk+eTm+eXn9OLmwu7wxvf+4Q8e7RUo/CE05RIr6BEq0e8Bx8PS++HjCu/tA+3t6hAl/R8oAxUODRkPGB8LIBr6GRkADwjtBOTcGffwGf33GAcG6fD69vXoDP/oIB4JCfjZDPXWFwHbGQfnKAn8R0dGQ0dIOT5B/hMo/hspCA7+CAj6BPPYD/raEwLq9OfnQjgwS1BQRkpMPUFFCh4v/A8ODQDqB/XdAezW/erWz8jRFwwIT1RSTFFSR0xNP0NG3Poa3PsN6u3qz9HZ0s3UzsXR8OLcKgvuT1NRTFBOSExOP0NHyesC0MfS4tff4tzl19rk1OHuxMvRy9rl4+X159/m+9zV+uDb7AkaDxkCHxz7HBPqMBgONS4tAiJACf/eCe/GEPzuYnR8R1Zg2vkg1en8zbvAIgbsVFVKQUpN4fgB6/Dv5uHk/fHvFfvwOjAmzcfWFgwEKSwhKjQ0DAwV+u7u0ubi1uX0Bv8BFRUNDw0HBA0W"
+    ],
+    [
       "9b4231da-b5e9-44ee-9de9-75ba6a6e6de6",
       "x/L//AYPGxIWLTo7MkVDOEpJNVFUIjs+HERGEDAxCR4a6xAb0fL7AR4iCwMGGAoGOEA/MTUzGx0fGCkq9xEUGT068vn2GQ4OIRsaMDAxNzk1MzM1D/cCBeLkMiIeHA4KAQT9+RQWCg4M7PDuEBIUHxgYQEhDQ0ZGKwQADtvVRUtGLCQaBeHg/Pv55ff4zd7bGhQaGA8THAICDwIA5c3MHPLtNyQeMRcFIBMR/Pf1z+nrx9XR0dfb9PT5//n+EgcR+fT+0MS9Iv72LhIMB/X0HxUWzN/ayNjYzMvO0tPX2NXaEw0Q79jT0MfEGw4MCgwKvsLC1c7Ow9HNyuHfwry/xr+/0MjG6eDh9d3Y4NPV19DVu8LHrb2/x83Nw8nJvtTSnNLnDjM5Nk9SMklMAyszxxMpDCAnMyoqPDg2Lzg2EiIfDhIUFw0POysrJfDtPR4SBvj31+Df0MrO/+vv+d3cFf/969vcytXS9M7S98vNFunq0L7D2tbYz9zWNS8sPz46DePgCOTc3c3Ny83HJyoACQ8RCxQRJyMlAwAC0dDRz/nq2O3y4Nne9evkDx0VyhIj"
     ],
@@ -2787,6 +2867,12 @@
     "thumbs/edgerunner-open-s-1/b6f81fe8-d0ed-4dcb-b025-058559d0cf98.webp": "17be38ad7d99d28b146ad27f1d2b82e27e5503e109cef8c97811603c2c20d020",
     "cards/edgerunner-open-s-1/61455e31-431b-4da8-b974-03ce9c8f9d25.webp": "396fbd1584cd7eb19baa063fd073f68c10ee3d65fdb766c84f3a822936ccd505",
     "thumbs/edgerunner-open-s-1/61455e31-431b-4da8-b974-03ce9c8f9d25.webp": "8baef88b2b0ccf9c4ea844303ab906b8ddd3137bf0184cb802962688170d75b7",
+    "cards/set-1-promos/d2b3f59f-6cc8-444f-96a5-20cee87c6bae.webp": "4b8044c88db2b18f73f53b3f7b2b545cba9c26a4e59e707e7935b1891859a408",
+    "thumbs/set-1-promos/d2b3f59f-6cc8-444f-96a5-20cee87c6bae.webp": "b27ad09710736594f605f2667c96e4ec7f3255f09aa389c0d7e58e1c3f45b3ed",
+    "cards/set-1-promos/373eb249-d39a-4705-a15a-8b150c297ee4.webp": "184ed5f3b216bd2050b3ff20b6d3e12e15814fb87138f140445cd2a14d44710b",
+    "thumbs/set-1-promos/373eb249-d39a-4705-a15a-8b150c297ee4.webp": "da0d1cc5ead8eefd7ea0b3f6a1bc3ab366d7ed9feaf421ade467d9ba67993e9d",
+    "cards/set-1-promos/327e8f40-89c0-4311-ab47-bb3f021c417e.webp": "a0ba53d1282daedec816de8152f3748f18740328762109be5ba22dd5b8e1de8c",
+    "thumbs/set-1-promos/327e8f40-89c0-4311-ab47-bb3f021c417e.webp": "3035aa85746d5ae45a58e3834ac30609658d823ef85645ca993704dae1f3f31b",
     "cards/set-1-promos/9b4231da-b5e9-44ee-9de9-75ba6a6e6de6.webp": "2568cf0ed7726840c1f8f07b763605613adff5b330bab094e5357fbe43b402af",
     "thumbs/set-1-promos/9b4231da-b5e9-44ee-9de9-75ba6a6e6de6.webp": "857925d431cbe871696f368614f5010ae11b1d20f3bdb20ffb25ab4dc11f9dbb",
     "cards/set-1-promos/0cf807a8-4131-426a-a67d-4d03e372b05e.webp": "3ffc23effde44303bfe297a1f5d0845323b4ab5dc0d653947d47fd4d262bb9c1",

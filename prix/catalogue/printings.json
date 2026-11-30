@@ -15739,6 +15739,63 @@
     "treatments": []
   },
   {
+    "id": "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+    "sourceId": "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+    "sourceUrl": "https://cyberpunktcg.com/cards/rebecca-having-a-moment?printing=d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+    "cardId": "rebecca-having-a-moment",
+    "setId": "set-1-promos",
+    "variantKey": "set-1-promos-001-asano",
+    "number": "001",
+    "rarity": "Nova Rare",
+    "language": "EN",
+    "finish": "Foil",
+    "imageUrl": "/cards/set-1-promos/d2b3f59f-6cc8-444f-96a5-20cee87c6bae.webp",
+    "artist": "ASANO",
+    "status": "active",
+    "treatments": [
+      "Full Art",
+      "Textless"
+    ]
+  },
+  {
+    "id": "373eb249-d39a-4705-a15a-8b150c297ee4",
+    "sourceId": "373eb249-d39a-4705-a15a-8b150c297ee4",
+    "sourceUrl": "https://cyberpunktcg.com/cards/v-streetkid?printing=373eb249-d39a-4705-a15a-8b150c297ee4",
+    "cardId": "v-streetkid",
+    "setId": "set-1-promos",
+    "variantKey": "set-1-promos-002-marta-dettlaff",
+    "number": "002",
+    "rarity": "Nova Rare",
+    "language": "EN",
+    "finish": "Foil",
+    "imageUrl": "/cards/set-1-promos/373eb249-d39a-4705-a15a-8b150c297ee4.webp",
+    "artist": "MARTA DETTLAFF",
+    "status": "active",
+    "treatments": [
+      "Full Art",
+      "Textless"
+    ]
+  },
+  {
+    "id": "327e8f40-89c0-4311-ab47-bb3f021c417e",
+    "sourceId": "327e8f40-89c0-4311-ab47-bb3f021c417e",
+    "sourceUrl": "https://cyberpunktcg.com/cards/david-martinez-built-different?printing=327e8f40-89c0-4311-ab47-bb3f021c417e",
+    "cardId": "david-martinez-built-different",
+    "setId": "set-1-promos",
+    "variantKey": "set-1-promos-003-pandart-studio",
+    "number": "003",
+    "rarity": "Nova Rare",
+    "language": "EN",
+    "finish": "Foil",
+    "imageUrl": "/cards/set-1-promos/327e8f40-89c0-4311-ab47-bb3f021c417e.webp",
+    "artist": "PANDART STUDIO",
+    "status": "active",
+    "treatments": [
+      "Full Art",
+      "Textless"
+    ]
+  },
+  {
     "id": "9b4231da-b5e9-44ee-9de9-75ba6a6e6de6",
     "sourceId": "9b4231da-b5e9-44ee-9de9-75ba6a6e6de6",
     "sourceUrl": "https://cyberpunktcg.com/cards/lucyna-kushinada-fresh-beginnings?printing=9b4231da-b5e9-44ee-9de9-75ba6a6e6de6",

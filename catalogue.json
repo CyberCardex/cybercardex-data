@@ -52,29 +52,62 @@
       ]
     },
     {
-      "base": "3e4d1e9959032c09",
-      "revision": 3,
-      "minApp": 30001,
+      "base": "5aa6f2bc82ff4689",
+      "revision": 1,
+      "minApp": 30002,
       "title": {
         "fr": "Guts et Lucyna, Edgerunner Open S1",
         "en": "Guts and Lucyna, Edgerunner Open S1"
       },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/3e4d1e9959032c09-r3/3e4d1e9959032c09-r3.zip",
-      "size": 12234569,
-      "sha256": "1d7e89cf2850c9a6028f7907ee6f0f6e9a8eadef0f5d107938fb6d2388d6aa0e",
-      "unpacked": 12177705,
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r1/5aa6f2bc82ff4689-r1.zip",
+      "size": 227380,
+      "sha256": "0f913f826236cb910065da6c9ca18c0b66d769a803ffbf53353a0b79b453c6e2",
+      "unpacked": 226420,
       "changes": {
         "added": 2,
         "corrected": 0,
         "updated": 0
       },
-      "files": 249,
+      "files": 5,
+      "printings": [
+        "b019beca-f6fb-4b00-9c11-82b885993069",
+        "61455e31-431b-4da8-b974-03ce9c8f9d25"
+      ],
+      "cardIds": [
+        "lucyna-kushinada-fresh-beginnings",
+        "guts-rebecca-s-carnage"
+      ],
+      "sets": [
+        "Edgerunner Open S1 Event"
+      ]
+    },
+    {
+      "base": "3e4d1e9959032c09",
+      "revision": 4,
+      "minApp": 30001,
+      "title": {
+        "fr": "Promos Set 1 : Rebecca, V et David",
+        "en": "Set 1 Promos: Rebecca, V and David"
+      },
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/3e4d1e9959032c09-r4/3e4d1e9959032c09-r4.zip",
+      "size": 12527108,
+      "sha256": "f47e520b387087dd9ddc33e267b3c552aae3d63f0057760eab966be053c94396",
+      "unpacked": 12469062,
+      "changes": {
+        "added": 3,
+        "corrected": 0,
+        "updated": 0
+      },
+      "files": 255,
       "printings": [
         "cb12d8c4-64b1-4e53-898e-8fd46aeac6bf",
         "7d1960a6-2d90-4278-937c-1e6905a3a396",
         "b019beca-f6fb-4b00-9c11-82b885993069",
         "b6f81fe8-d0ed-4dcb-b025-058559d0cf98",
         "61455e31-431b-4da8-b974-03ce9c8f9d25",
+        "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+        "373eb249-d39a-4705-a15a-8b150c297ee4",
+        "327e8f40-89c0-4311-ab47-bb3f021c417e",
         "9b4231da-b5e9-44ee-9de9-75ba6a6e6de6",
         "0cf807a8-4131-426a-a67d-4d03e372b05e",
         "dfd5d1df-2b47-4ddd-9d6a-35430a892cfc",
@@ -201,6 +234,9 @@
         "lucyna-kushinada-fresh-beginnings",
         "johnny-silverhand-rocking-renegade",
         "guts-rebecca-s-carnage",
+        "rebecca-having-a-moment",
+        "v-streetkid",
+        "david-martinez-built-different",
         "lucyna-kushinada-fresh-beginnings",
         "lucyna-kushinada-fresh-beginnings",
         "nocturne-op55-n1",
@@ -330,36 +366,6 @@
         "Embracing Power Retail Starter Deck",
         "The Heist Retail Starter Deck"
       ]
-    },
-    {
-      "base": "5aa6f2bc82ff4689",
-      "revision": 1,
-      "minApp": 30002,
-      "title": {
-        "fr": "Guts et Lucyna, Edgerunner Open S1",
-        "en": "Guts and Lucyna, Edgerunner Open S1"
-      },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r1/5aa6f2bc82ff4689-r1.zip",
-      "size": 227380,
-      "sha256": "0f913f826236cb910065da6c9ca18c0b66d769a803ffbf53353a0b79b453c6e2",
-      "unpacked": 226420,
-      "changes": {
-        "added": 2,
-        "corrected": 0,
-        "updated": 0
-      },
-      "files": 5,
-      "printings": [
-        "b019beca-f6fb-4b00-9c11-82b885993069",
-        "61455e31-431b-4da8-b974-03ce9c8f9d25"
-      ],
-      "cardIds": [
-        "lucyna-kushinada-fresh-beginnings",
-        "guts-rebecca-s-carnage"
-      ],
-      "sets": [
-        "Edgerunner Open S1 Event"
-      ]
     }
   ],
   "withdrawnMessages": [
@@ -367,5 +373,5 @@
     "test-2026-10-19",
     "la-3-0-est-la-2026-10-27"
   ],
-  "updatedAt": "2026-11-27T00:36:16.240Z"
+  "updatedAt": "2026-11-30T22:51:32.258Z"
 }
