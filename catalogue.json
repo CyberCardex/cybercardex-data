@@ -52,43 +52,6 @@
       ]
     },
     {
-      "base": "5aa6f2bc82ff4689",
-      "revision": 2,
-      "minApp": 30002,
-      "title": {
-        "fr": "Promos Set 1 : Rebecca, V et David",
-        "en": "Set 1 Promos: Rebecca, V and David"
-      },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r2/5aa6f2bc82ff4689-r2.zip",
-      "size": 519919,
-      "sha256": "96f7e9834b3379be1a497620d971d7590eb05dabacac2c3a6c10ea63a42581b8",
-      "unpacked": 517777,
-      "changes": {
-        "added": 3,
-        "corrected": 0,
-        "updated": 0
-      },
-      "files": 11,
-      "printings": [
-        "b019beca-f6fb-4b00-9c11-82b885993069",
-        "61455e31-431b-4da8-b974-03ce9c8f9d25",
-        "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
-        "373eb249-d39a-4705-a15a-8b150c297ee4",
-        "327e8f40-89c0-4311-ab47-bb3f021c417e"
-      ],
-      "cardIds": [
-        "lucyna-kushinada-fresh-beginnings",
-        "guts-rebecca-s-carnage",
-        "rebecca-having-a-moment",
-        "v-streetkid",
-        "david-martinez-built-different"
-      ],
-      "sets": [
-        "Edgerunner Open S1 Event",
-        "Set 1 Promos Promo"
-      ]
-    },
-    {
       "base": "3e4d1e9959032c09",
       "revision": 5,
       "minApp": 30001,
@@ -386,6 +349,56 @@
         "Embracing Power Retail Starter Deck",
         "The Heist Retail Starter Deck"
       ]
+    },
+    {
+      "base": "5aa6f2bc82ff4689",
+      "revision": 3,
+      "minApp": 30002,
+      "title": {
+        "fr": "Edgerunners: Burn Bright",
+        "en": "Edgerunners: Burn Bright"
+      },
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r3/5aa6f2bc82ff4689-r3.zip",
+      "size": 1098092,
+      "sha256": "a9e509e3a9d468bd76ccf838bf0991b207f3c29cfea708f3f702587215fb36ec",
+      "unpacked": 1093322,
+      "changes": {
+        "added": 6,
+        "corrected": 0,
+        "updated": 0
+      },
+      "files": 23,
+      "printings": [
+        "b019beca-f6fb-4b00-9c11-82b885993069",
+        "61455e31-431b-4da8-b974-03ce9c8f9d25",
+        "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+        "373eb249-d39a-4705-a15a-8b150c297ee4",
+        "327e8f40-89c0-4311-ab47-bb3f021c417e",
+        "6b360e67-f215-4f28-8532-c190bee07c70",
+        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
+        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
+        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
+        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
+        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200"
+      ],
+      "cardIds": [
+        "lucyna-kushinada-fresh-beginnings",
+        "guts-rebecca-s-carnage",
+        "rebecca-having-a-moment",
+        "v-streetkid",
+        "david-martinez-built-different",
+        "rebecca-guns-and-giggles",
+        "zhuo-maine-s-answer",
+        "gloria-martinez-on-the-clock",
+        "wired-reaver",
+        "dorio-gunnarsdo-ttir-cold-steel",
+        "lucyna-kushinada-arasaka-prodigy"
+      ],
+      "sets": [
+        "Edgerunner Open S1 Event",
+        "Set 1 Promos Promo",
+        "Edgerunners: Burn Bright Retail"
+      ]
     }
   ],
   "withdrawnMessages": [
@@ -393,5 +406,5 @@
     "test-2026-10-19",
     "la-3-0-est-la-2026-10-27"
   ],
-  "updatedAt": "2026-12-14T12:06:35.198Z"
+  "updatedAt": "2026-12-14T12:07:13.812Z"
 }
