@@ -142,6 +142,23 @@
     "eddiable": false
   },
   {
+    "id": "rebecca-guns-and-giggles",
+    "name": "REBECCA",
+    "subtitle": "Guns and Giggles",
+    "color": "Red",
+    "cardType": "Unit",
+    "cost": 3,
+    "power": 4,
+    "ram": 2,
+    "rulesText": "[CHROME 2] When this Unit wins a fight, you may discard a MAINE'S CREW or WEAPON card to ready this Unit.",
+    "classifications": [
+      "Maine's Crew",
+      "Merc"
+    ],
+    "eddiable": false,
+    "errata": true
+  },
+  {
     "id": "swordwise-huscle",
     "name": "SWORDWISE HUSCLE",
     "color": "Red",
@@ -448,6 +465,22 @@
     "eddiable": true
   },
   {
+    "id": "zhuo-maine-s-answer",
+    "name": "ZHUO",
+    "subtitle": "Maine's Answer",
+    "color": "Red",
+    "cardType": "Gear",
+    "cost": 4,
+    "power": 2,
+    "ram": 4,
+    "rulesText": "(Equip to a friendly Unit or face-up Legend.)\n[CHROME 2] When you play \"ZHUO: MAINE'S ANSWER\" to this Unit or Legend, this Unit may attack ready Units the first time it attacks this turn.",
+    "classifications": [
+      "Kang Tao",
+      "Weapon"
+    ],
+    "eddiable": true
+  },
+  {
     "id": "all-is-lost",
     "name": "ALL IS LOST",
     "color": "Red",
@@ -650,6 +683,21 @@
     "eddiable": true
   },
   {
+    "id": "gloria-martinez-on-the-clock",
+    "name": "GLORIA MARTINEZ",
+    "subtitle": "On the Clock",
+    "color": "Yellow",
+    "cardType": "Unit",
+    "cost": 2,
+    "power": 0,
+    "ram": 2,
+    "rulesText": "When you reveal a Gear to sell it, give another friendly Unit +2 power this turn.\n{Defeated} Give another Unit with cost 3 or less {Adrenaline} this turn. (A Unit with Adrenaline can attack the turn it's played.)",
+    "classifications": [
+      "Medtech"
+    ],
+    "eddiable": false
+  },
+  {
     "id": "secondhand-bombus",
     "name": "SECONDHAND BOMBUS",
     "color": "Yellow",
@@ -800,6 +848,21 @@
     "classifications": [
       "Merc",
       "Netrunner"
+    ],
+    "eddiable": false
+  },
+  {
+    "id": "wired-reaver",
+    "name": "WIRED REAVER",
+    "color": "Yellow",
+    "cardType": "Unit",
+    "cost": 4,
+    "power": 5,
+    "ram": 3,
+    "rulesText": "{Spend} [BREACH] If you do, a Rival discards 1. If the card's cost equals the value of a friendly Gig, that Rival discards 1 more. (This Unit steals a Gig with value equal to its power.)",
+    "classifications": [
+      "Ganger",
+      "Maelstrom"
     ],
     "eddiable": false
   },
@@ -1361,6 +1424,22 @@
     "eddiable": false
   },
   {
+    "id": "dorio-gunnarsdo-ttir-cold-steel",
+    "name": "DORIO GUNNARSDÓTTIR",
+    "subtitle": "Cold Steel",
+    "color": "Green",
+    "cardType": "Unit",
+    "cost": 5,
+    "power": 5,
+    "ram": 2,
+    "rulesText": "{Play} If a Rival controls at least 2 more Gigs than you, defeat a spent rival Unit with power equal to a rival Gig.\n{Blocker}",
+    "classifications": [
+      "Maine's Crew",
+      "Merc"
+    ],
+    "eddiable": false
+  },
+  {
     "id": "maxtac-av",
     "name": "MAXTAC AV",
     "color": "Green",
@@ -1813,6 +1892,22 @@
     "classifications": [
       "Netrunner",
       "Voodoo Boys"
+    ],
+    "eddiable": false
+  },
+  {
+    "id": "lucyna-kushinada-arasaka-prodigy",
+    "name": "LUCYNA KUSHINADA",
+    "subtitle": "Arasaka Prodigy",
+    "color": "Blue",
+    "cardType": "Unit",
+    "cost": 2,
+    "power": 1,
+    "ram": 1,
+    "rulesText": "This Unit can't attack.\n{Spend} [BREACH] If you do, draw 1. Then, discard 1. (This Unit steals a Gig with value equal to its power.)",
+    "classifications": [
+      "Arasaka",
+      "Netrunner"
     ],
     "eddiable": false
   },

@@ -142,5 +142,13 @@
     "edition": "WNC",
     "releaseYear": 2026,
     "releaseType": "promo"
+  },
+  {
+    "id": "edgerunners-burn-bright",
+    "code": "EBB",
+    "name": "Edgerunners: Burn Bright",
+    "edition": "Retail",
+    "releaseYear": 2027,
+    "releaseType": "set"
   }
 ]
