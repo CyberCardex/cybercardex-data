@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:42:41+0100",
+  "updatedAt": "2026-12-19T02:44:44+0100",
   "products": {
     "12337d92-713c-4c7c-8a16-595a7b4717f1": {
       "id": 905031,
@@ -11,36 +11,36 @@
     "a33c6299-f1ee-404e-9197-cad5f7e84fce": {
       "id": 905032,
       "trend": 17.4,
-      "low": 15.5,
-      "trendFoil": 15.42,
-      "lowFoil": 15.5
+      "low": 18,
+      "trendFoil": 14.95,
+      "lowFoil": 18
     },
     "15430373-fafd-479c-84d4-5737c71d0850": {
       "id": 905033,
       "trend": 0,
-      "low": 13.79,
-      "trendFoil": 12.95,
-      "lowFoil": 13.79
+      "low": 8,
+      "trendFoil": 13.04,
+      "lowFoil": 8
     },
     "0cb4ae83-a7ca-4ca6-9c83-6c0581baae57": {
       "id": 905034,
       "trend": 0,
       "low": 18,
-      "trendFoil": 18.58,
+      "trendFoil": 18.62,
       "lowFoil": 18
     },
     "328cd3e4-4177-4d6a-86c0-00d1a5a12b38": {
       "id": 905035,
       "trend": 0,
       "low": 20,
-      "trendFoil": 22.46,
+      "trendFoil": 20.32,
       "lowFoil": 20
     },
     "e44580df-d78d-4b09-bb53-edb1ee32ac96": {
       "id": 905036,
       "trend": 0,
       "low": 14.99,
-      "trendFoil": 17.31,
+      "trendFoil": 17.28,
       "lowFoil": 14.99
     },
     "10ca370b-deb7-4c58-a9f9-faf4f9708f6d": {
@@ -81,9 +81,9 @@
     "ff7b01fc-d9fd-4ae7-b141-01f514dee280": {
       "id": 905042,
       "trend": 0,
-      "low": 5.99,
+      "low": 5.98,
       "trendFoil": 8.18,
-      "lowFoil": 5.99
+      "lowFoil": 5.98
     },
     "5620aa1a-94e9-43c4-b89e-fea304e4257c": {
       "id": 905043,
@@ -96,7 +96,7 @@
       "id": 905044,
       "trend": 0,
       "low": 9,
-      "trendFoil": 9.48,
+      "trendFoil": 9.35,
       "lowFoil": 9
     },
     "32d12432-acad-4a11-b8eb-1dd8fb2297f3": {
@@ -117,7 +117,7 @@
       "id": 905047,
       "trend": 0,
       "low": 11.7,
-      "trendFoil": 11.88,
+      "trendFoil": 11.89,
       "lowFoil": 11.7
     },
     "362bef23-c935-4729-a13b-dc3bc646d9b3": {
@@ -134,7 +134,7 @@
     },
     "a8dd2d7b-88b8-4b15-b4dd-e3aa3757bb25": {
       "id": 905050,
-      "trend": 5,
+      "trend": 5.11,
       "low": 4
     },
     "9c59c8d2-586a-4845-b969-43be1fd3b388": {
@@ -176,14 +176,14 @@
       "id": 905058,
       "trend": 0,
       "low": 0.03,
-      "trendFoil": 0.14,
+      "trendFoil": 0.16,
       "lowFoil": 0.03
     },
     "25b09451-8cc8-4581-898d-3b5ee6ff6b14": {
       "id": 905059,
       "trend": 0,
       "low": 2.99,
-      "trendFoil": 3.38,
+      "trendFoil": 3.23,
       "lowFoil": 2.99
     },
     "54136fbd-ce97-4d23-a8e8-f876e3e64819": {
@@ -210,7 +210,7 @@
     },
     "fb45ca8c-cb8a-4de9-8cf4-04a697c3fdfd": {
       "id": 905064,
-      "trend": 6.62,
+      "trend": 6.54,
       "low": 5.99
     },
     "5a28466e-e4e1-408d-9d84-2ce48e95d89d": {
@@ -237,7 +237,7 @@
     },
     "f9c512f2-a41f-4114-9500-cee3f8d8cc35": {
       "id": 905069,
-      "trend": 12.45,
+      "trend": 12.66,
       "low": 12
     },
     "aebf807a-2fbb-4b60-ae4b-36783314871f": {
@@ -272,7 +272,7 @@
     },
     "e38dee5b-9f4a-4323-a18f-aff42256b158": {
       "id": 905076,
-      "trend": 0.1,
+      "trend": 0.08,
       "low": 0.02
     },
     "a8dcad7d-7b45-427d-8123-3140b30ac612": {
@@ -290,9 +290,9 @@
     "a6511c82-3a16-41b3-a39a-5194897c8648": {
       "id": 905079,
       "trend": 0,
-      "low": 2,
-      "trendFoil": 2.82,
-      "lowFoil": 2
+      "low": 1.99,
+      "trendFoil": 2.72,
+      "lowFoil": 1.99
     },
     "a6bc4a11-ed78-49dc-999b-68b7fe50aefd": {
       "id": 905080,
@@ -306,7 +306,7 @@
     },
     "d4a627d7-2ea9-4080-9f54-435a7d77fb27": {
       "id": 905082,
-      "trend": 6.94,
+      "trend": 6.89,
       "low": 5
     },
     "e2fe4b47-4d66-4989-bab7-16143f7256ac": {
@@ -340,14 +340,14 @@
       "id": 905088,
       "trend": 0,
       "low": 0.2,
-      "trendFoil": 0.84,
+      "trendFoil": 0.97,
       "lowFoil": 0.2
     },
     "74c794ed-2ca7-4318-bcdd-8e3fe5a11f4e": {
       "id": 905229,
       "trend": 0,
       "low": 135,
-      "trendFoil": 150.99,
+      "trendFoil": 153.77,
       "lowFoil": 135
     },
     "f4ff466c-22ad-4c50-9f4c-29933e51f739": {
@@ -361,15 +361,15 @@
       "id": 905230,
       "trend": 0,
       "low": 40,
-      "trendFoil": 43.72,
+      "trendFoil": 43.58,
       "lowFoil": 40
     },
     "1159e69c-614f-4a8e-be76-d69ee734bd22": {
       "id": 905090,
       "trend": 26.5,
-      "low": 20,
-      "trendFoil": 21.44,
-      "lowFoil": 20
+      "low": 19,
+      "trendFoil": 21.62,
+      "lowFoil": 19
     },
     "4f8fbab4-7aad-4271-8dd6-8cdf68654c5e": {
       "id": 905257,
@@ -396,14 +396,14 @@
       "id": 905092,
       "trend": 0,
       "low": 0.1,
-      "trendFoil": 0.32,
+      "trendFoil": 0.26,
       "lowFoil": 0.1
     },
     "e6dbfd52-85c5-4fd4-a77c-ca829e827d8a": {
       "id": 905093,
       "trend": 0.1,
       "low": 0.2,
-      "trendFoil": 0.65,
+      "trendFoil": 0.57,
       "lowFoil": 0.2
     },
     "20debd66-ff1c-42c3-9869-928cba33ccb5": {
@@ -420,7 +420,7 @@
     },
     "81364914-7121-43fc-9610-f2f9736866d1": {
       "id": 905095,
-      "trend": 0.08,
+      "trend": 0.07,
       "low": 0.02
     },
     "d6dd0114-fdd5-452a-b752-3e58a2e137f5": {
@@ -432,7 +432,7 @@
       "id": 905097,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.08,
+      "trendFoil": 0.07,
       "lowFoil": 0.02
     },
     "fa9d3c0c-5634-42a1-a665-9173c045fa30": {
@@ -443,20 +443,20 @@
     "975957a0-9c72-4a67-8260-f86c1c70bfb5": {
       "id": 905099,
       "trend": 0,
-      "low": 17.4,
-      "trendFoil": 17.39,
-      "lowFoil": 17.4
+      "low": 15,
+      "trendFoil": 16.63,
+      "lowFoil": 15
     },
     "7b113940-7325-4304-b07a-61719b47a49c": {
       "id": 905248,
       "trend": 0,
-      "low": 58.9,
-      "trendFoil": 61.98,
-      "lowFoil": 58.9
+      "low": 52,
+      "trendFoil": 62.06,
+      "lowFoil": 52
     },
     "1a986e5a-fe97-408c-81e9-b675c64bdcf9": {
       "id": 905100,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "91e553d4-ac26-4135-bcd9-9fc2661d3e90": {
@@ -468,12 +468,12 @@
       "id": 905102,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.34,
+      "trendFoil": 0.39,
       "lowFoil": 0.02
     },
     "3b8c035e-161d-4a84-bdc8-f76899e8244f": {
       "id": 905103,
-      "trend": 0.04,
+      "trend": 0.03,
       "low": 0.02
     },
     "a4276d5e-cdf1-42cb-a6c3-8722d8c7c595": {
@@ -500,12 +500,12 @@
       "id": 905108,
       "trend": 0,
       "low": 1,
-      "trendFoil": 1.81,
+      "trendFoil": 1.73,
       "lowFoil": 1
     },
     "8d236321-e94e-41b1-8cb9-c2a533afc112": {
       "id": 905109,
-      "trend": 0.11,
+      "trend": 0.1,
       "low": 0.02
     },
     "19ef8a11-606b-44f3-b20e-08800c9d6cc2": {
@@ -537,12 +537,12 @@
     },
     "27a2fceb-5c37-4cfa-8efb-1e4618d22401": {
       "id": 905115,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "d2aed299-7c88-484a-aa8a-e2e2f09bf8a8": {
       "id": 905116,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "2ca6ae1f-b10c-439d-a929-cd82c3b1158c": {
@@ -586,7 +586,7 @@
       "id": 905124,
       "trend": 0,
       "low": 0.1,
-      "trendFoil": 0.23,
+      "trendFoil": 0.28,
       "lowFoil": 0.1
     },
     "b3b78f89-424e-41b6-9fa9-aea256568dcc": {
@@ -600,7 +600,7 @@
       "id": 905125,
       "trend": 0,
       "low": 0.05,
-      "trendFoil": 0.34,
+      "trendFoil": 0.36,
       "lowFoil": 0.05
     },
     "5ade304e-8e0e-4484-944a-18d8d08caf9f": {
@@ -614,28 +614,28 @@
       "id": 905126,
       "trend": 0,
       "low": 0.04,
-      "trendFoil": 0.36,
+      "trendFoil": 0.34,
       "lowFoil": 0.04
     },
     "2e06439f-fab6-4a65-a1fc-e5f4afc84eb0": {
       "id": 905235,
       "trend": 0,
       "low": 60,
-      "trendFoil": 61.96,
+      "trendFoil": 62.94,
       "lowFoil": 60
     },
     "b217ae88-52a6-44b3-b021-964db4534dbd": {
       "id": 905127,
       "trend": 0,
       "low": 0.2,
-      "trendFoil": 0.49,
+      "trendFoil": 0.51,
       "lowFoil": 0.2
     },
     "e59b67b3-a388-4228-94a3-84ee12e68937": {
       "id": 905236,
       "trend": 0,
       "low": 100,
-      "trendFoil": 110.27,
+      "trendFoil": 107.59,
       "lowFoil": 100
     },
     "dd2f97c2-5ea6-4564-8b39-4f21ad0a7885": {
@@ -656,15 +656,15 @@
       "id": 905129,
       "trend": 0,
       "low": 1.5,
-      "trendFoil": 2.44,
+      "trendFoil": 2.38,
       "lowFoil": 1.5
     },
     "59d1ce5c-d616-45d5-9816-576f5f1509f3": {
       "id": 905249,
       "trend": 0,
-      "low": 38,
-      "trendFoil": 39.81,
-      "lowFoil": 38
+      "low": 37,
+      "trendFoil": 40,
+      "lowFoil": 37
     },
     "3d3e0e55-fa7a-40ba-bf30-0204cca88612": {
       "id": 905130,
@@ -677,19 +677,19 @@
       "id": 905250,
       "trend": 0,
       "low": 10,
-      "trendFoil": 11.95,
+      "trendFoil": 11.9,
       "lowFoil": 10
     },
     "28973c43-529c-487e-aa05-ac99280d66c3": {
       "id": 905131,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "20cd09ad-b0c6-4ffe-9036-04ff24d8fe59": {
       "id": 905132,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.16,
+      "trendFoil": 0.17,
       "lowFoil": 0.02
     },
     "cbbcb49e-6c6f-436c-91cf-e9716f6a30af": {
@@ -701,14 +701,14 @@
       "id": 905134,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.13,
+      "trendFoil": 0.12,
       "lowFoil": 0.02
     },
     "005dfb9e-7bdd-4cc1-ade2-08dd28ed5998": {
       "id": 905251,
       "trend": 0,
       "low": 20,
-      "trendFoil": 20.91,
+      "trendFoil": 20.75,
       "lowFoil": 20
     },
     "2a6b5b50-b007-40f4-bbdc-90f6bdc3761a": {
@@ -720,7 +720,7 @@
       "id": 905136,
       "trend": 0,
       "low": 3.89,
-      "trendFoil": 5.66,
+      "trendFoil": 5.39,
       "lowFoil": 3.89
     },
     "42236397-716c-422c-8868-9f33dd33b089": {
@@ -730,27 +730,27 @@
     },
     "03849cd8-c3d8-4741-ae9e-d85cd9bb488d": {
       "id": 905138,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "37066158-f899-42c6-abd7-4dcd882a75cd": {
       "id": 905139,
-      "trend": 0.03,
+      "trend": 0.02,
       "low": 0.02
     },
     "58cffb40-0914-4c6b-81cf-cdd8b2b83f17": {
       "id": 905140,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "6a8e2aae-694a-43ea-8e3a-0482046a90c5": {
       "id": 905141,
-      "trend": 0.08,
+      "trend": 0.07,
       "low": 0.02
     },
     "78b601e2-3dd5-4802-b0e2-5258a4a63363": {
       "id": 905142,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "f3ca6b06-28da-42be-8526-743f22dc56b3": {
@@ -760,29 +760,29 @@
     },
     "df879b77-ca97-4e3d-8879-ecd73ceebf21": {
       "id": 905144,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "ade4a2d5-df74-44fe-ab5f-222dc6e2ce27": {
       "id": 905145,
       "trend": 0,
-      "low": 1,
-      "trendFoil": 1.65,
-      "lowFoil": 1
+      "low": 1.3,
+      "trendFoil": 1.78,
+      "lowFoil": 1.3
     },
     "e3005cf1-4dbc-4f4e-922b-af81d6086015": {
       "id": 905146,
-      "trend": 0.08,
+      "trend": 0.07,
       "low": 0.02
     },
     "ccb79cf1-fc2d-4b52-bea5-b427583bfe1b": {
       "id": 905147,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "73b6b3d3-6a7f-44ed-a267-add6ae389b5a": {
       "id": 905148,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "d35720e4-f307-4732-ae3d-8f47f1351549": {
@@ -799,49 +799,49 @@
       "id": 905151,
       "trend": 0,
       "low": 2,
-      "trendFoil": 2.99,
+      "trendFoil": 3.01,
       "lowFoil": 2
     },
     "9a4fafb2-b27b-4b3e-9f57-502040898b0f": {
       "id": 905252,
       "trend": 0,
-      "low": 14,
-      "trendFoil": 16.5,
-      "lowFoil": 14
+      "low": 13,
+      "trendFoil": 16.6,
+      "lowFoil": 13
     },
     "25077971-70cc-4524-b7cf-cd8258abc28c": {
       "id": 905152,
-      "trend": 0.09,
+      "trend": 0.08,
       "low": 0.02
     },
     "5adb7a6a-de7b-4f00-9d5a-2cccfaf4f19d": {
       "id": 905153,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "20c23b0f-187d-41d8-9670-b8e603049b3d": {
       "id": 905154,
-      "trend": 0.07,
+      "trend": 0.02,
       "low": 0.02
     },
     "b3329aae-77de-4c61-b400-114f51bbae5a": {
       "id": 905155,
-      "trend": 0.08,
+      "trend": 0.06,
       "low": 0.02
     },
     "b2d6aeff-8fa3-4151-9e67-a83188a78197": {
       "id": 905156,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "af696a54-97bf-475b-b721-9a8bb86227a0": {
       "id": 905157,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "709ec425-eda5-4621-b907-94a507a20351": {
       "id": 905158,
-      "trend": 0.03,
+      "trend": 0.05,
       "low": 0.02
     },
     "5f3c905b-0834-46a2-be33-ea46e59d4c7f": {
@@ -862,21 +862,21 @@
       "id": 905160,
       "trend": 0,
       "low": 0.5,
-      "trendFoil": 0.92,
+      "trendFoil": 0.86,
       "lowFoil": 0.5
     },
     "cc3ed2c4-6e6d-47aa-b358-152c56b24bad": {
       "id": 905239,
       "trend": 0,
       "low": 159,
-      "trendFoil": 165.12,
+      "trendFoil": 165.17,
       "lowFoil": 159
     },
     "c1f9ae1a-841f-431f-919a-429de14be070": {
       "id": 905161,
       "trend": 0,
       "low": 0.1,
-      "trendFoil": 0.45,
+      "trendFoil": 0.44,
       "lowFoil": 0.1
     },
     "aadd8dc4-bb37-4901-8200-39b8904268a8": {
@@ -890,7 +890,7 @@
       "id": 905162,
       "trend": 0,
       "low": 0.15,
-      "trendFoil": 0.37,
+      "trendFoil": 0.36,
       "lowFoil": 0.15
     },
     "abd75b6c-0205-4909-a990-237b4bed70e5": {
@@ -904,14 +904,14 @@
       "id": 905163,
       "trend": 0,
       "low": 0.03,
-      "trendFoil": 0.46,
+      "trendFoil": 0.45,
       "lowFoil": 0.03
     },
     "20c0d91e-76d5-4904-82e8-53907537aee3": {
       "id": 905242,
       "trend": 0,
       "low": 90.5,
-      "trendFoil": 88.15,
+      "trendFoil": 90.16,
       "lowFoil": 90.5
     },
     "19737e35-546d-406f-af5f-2fe6865cdd93": {
@@ -936,7 +936,7 @@
     },
     "27c1bf13-5f6b-4421-aa76-5789a94c9c1b": {
       "id": 905168,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "0f60c84e-e84f-49a3-b913-0039d8262371": {
@@ -951,7 +951,7 @@
     },
     "8cb7b93c-e281-4d94-a4b0-bb0cb5d0fa16": {
       "id": 905171,
-      "trend": 0.07,
+      "trend": 0.08,
       "low": 0.02
     },
     "5131f2e5-fe1b-4a49-b0ba-b85d04c9cd1b": {
@@ -970,7 +970,7 @@
       "id": 905259,
       "trend": 0,
       "low": 599,
-      "trendFoil": 1016.56,
+      "trendFoil": 905.95,
       "lowFoil": 599
     },
     "786d5ce2-bfc0-4648-9c7d-323e939a1d34": {
@@ -987,26 +987,26 @@
       "id": 905176,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.1,
+      "trendFoil": 0.09,
       "lowFoil": 0.02
     },
     "b1db8654-6197-4e80-9555-8917dcba6dc7": {
       "id": 905253,
       "trend": 0,
       "low": 11,
-      "trendFoil": 12.92,
+      "trendFoil": 12.61,
       "lowFoil": 11
     },
     "ce429abf-a099-48bf-a158-e32adc73b42e": {
       "id": 905177,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.18,
+      "trendFoil": 0.19,
       "lowFoil": 0.02
     },
     "4b7d734b-5cc2-4c57-9bcf-7e3b5a0f1f9f": {
       "id": 905178,
-      "trend": 0.04,
+      "trend": 0.03,
       "low": 0.02
     },
     "c828bc68-23a3-41ef-878b-00b13ccf0cdc": {
@@ -1016,21 +1016,21 @@
     },
     "89c5ec5e-dcc1-4ce4-970d-28b0226272b1": {
       "id": 905180,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "0f825d0d-be91-4f42-9e97-5d87488ee2fc": {
       "id": 905181,
       "trend": 0,
-      "low": 1.8,
-      "trendFoil": 4.23,
-      "lowFoil": 1.8
+      "low": 3,
+      "trendFoil": 4.45,
+      "lowFoil": 3
     },
     "775e7d6b-b9d9-48cf-a34d-00ba2b1c0a43": {
       "id": 905254,
       "trend": 0,
       "low": 15,
-      "trendFoil": 18.5,
+      "trendFoil": 18.83,
       "lowFoil": 15
     },
     "fa711a0e-06bb-429b-a43a-89c50fb9d590": {
@@ -1045,7 +1045,7 @@
     },
     "36735ea2-1489-4e7a-810f-20dab24d503b": {
       "id": 905184,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "539138ff-af5a-47e3-abf0-cc772eaa8b9e": {
@@ -1057,19 +1057,19 @@
       "id": 905186,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.22,
+      "trendFoil": 0.18,
       "lowFoil": 0.02
     },
     "04511c2f-c766-4d1a-9176-66f913789667": {
       "id": 905187,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.15,
+      "trendFoil": 0.13,
       "lowFoil": 0.02
     },
     "7a8c2032-e753-43ab-9c3b-adefb4281241": {
       "id": 905188,
-      "trend": 0.23,
+      "trend": 0.21,
       "low": 0.02
     },
     "2cff513f-6a75-40f0-8e70-e1491d340472": {
@@ -1079,7 +1079,7 @@
     },
     "535cec6e-269d-4c2d-860c-5c8eff999c21": {
       "id": 905190,
-      "trend": 0.17,
+      "trend": 0.16,
       "low": 0.02
     },
     "a7a49ccf-4b85-4997-b08c-16e8e80d9aa8": {
@@ -1094,7 +1094,7 @@
     },
     "bc78db9f-337e-437e-b247-f1aa798c48d0": {
       "id": 905193,
-      "trend": 0.1,
+      "trend": 0.09,
       "low": 0.02
     },
     "873656f0-c32a-46fb-856f-8a5ee44b8d21": {
@@ -1107,29 +1107,29 @@
     "7a6a5336-2b6c-4d8a-b1f0-595a787255ce": {
       "id": 905243,
       "trend": 0,
-      "low": 164.99,
-      "trendFoil": 172.25,
-      "lowFoil": 164.99
+      "low": 160,
+      "trendFoil": 170.41,
+      "lowFoil": 160
     },
     "080b22ac-9c3d-48ee-ad4f-4e9579f22adc": {
       "id": 905195,
       "trend": 0,
       "low": 0.04,
-      "trendFoil": 0.41,
+      "trendFoil": 0.43,
       "lowFoil": 0.04
     },
     "22fe9365-6f33-4aeb-b3a4-a78ab563cbe9": {
       "id": 905244,
       "trend": 0,
       "low": 59.99,
-      "trendFoil": 63.73,
+      "trendFoil": 63.59,
       "lowFoil": 59.99
     },
     "d74468ab-6024-4ae6-b69a-ac41f6e9cfce": {
       "id": 905196,
       "trend": 0,
       "low": 0.24,
-      "trendFoil": 1.21,
+      "trendFoil": 1.15,
       "lowFoil": 0.24
     },
     "0324e335-2f17-496c-9789-59f93ed6d31e": {
@@ -1143,21 +1143,21 @@
       "id": 905197,
       "trend": 0,
       "low": 15,
-      "trendFoil": 18.24,
+      "trendFoil": 18.09,
       "lowFoil": 15
     },
     "146d6391-3b35-4e74-b270-cef69d8f2a91": {
       "id": 905258,
       "trend": 0,
       "low": 799.95,
-      "trendFoil": 1109.03,
+      "trendFoil": 1041.98,
       "lowFoil": 799.95
     },
     "33ee09a3-4591-4302-9052-6dd5130861c6": {
       "id": 905198,
       "trend": 0,
       "low": 0.1,
-      "trendFoil": 0.27,
+      "trendFoil": 0.26,
       "lowFoil": 0.1
     },
     "16e04a94-086a-4c20-b788-88ac016ec59b": {
@@ -1202,9 +1202,9 @@
     "2c0d6f48-0804-4d5f-83c2-f28367ce26d5": {
       "id": 905260,
       "trend": 0,
-      "low": 645,
+      "low": 600,
       "trendFoil": 857.37,
-      "lowFoil": 645
+      "lowFoil": 600
     },
     "929b5e98-ab82-4e36-bb72-a00a223ded77": {
       "id": 905205,
@@ -1222,17 +1222,17 @@
       "id": 905207,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.06,
+      "trendFoil": 0.08,
       "lowFoil": 0.02
     },
     "ee22b73e-8b14-4225-9c86-428cfada892f": {
       "id": 905208,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "2b247956-465f-4b39-8091-a95c90bc8b70": {
       "id": 905209,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "859345fa-c791-49dc-9258-505982b5adea": {
@@ -1244,7 +1244,7 @@
       "id": 905211,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.24,
+      "trendFoil": 0.26,
       "lowFoil": 0.02
     },
     "61118bbb-c1f6-4b1d-8d46-4f33f0a135b1": {
@@ -1261,15 +1261,15 @@
       "id": 905214,
       "trend": 0,
       "low": 0.95,
-      "trendFoil": 1.23,
+      "trendFoil": 1.21,
       "lowFoil": 0.95
     },
     "807c871c-bebe-4343-9b68-1f89af5ed0da": {
       "id": 905255,
       "trend": 0,
-      "low": 11,
-      "trendFoil": 11.92,
-      "lowFoil": 11
+      "low": 10,
+      "trendFoil": 11.59,
+      "lowFoil": 10
     },
     "1e2413a0-aa80-4883-806a-d8e9ed32bbca": {
       "id": 905215,
@@ -1290,7 +1290,7 @@
     },
     "74eb81ab-aa0a-4b09-8cfe-94dddd70f4b1": {
       "id": 905218,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "0be394e3-ce41-4f16-a95b-33ec951bf43c": {
@@ -1305,26 +1305,26 @@
     },
     "7e86c639-5225-4a91-be33-6ab86c9adfe2": {
       "id": 905221,
-      "trend": 0.1,
+      "trend": 0.05,
       "low": 0.02
     },
     "dfd5d1df-2b47-4ddd-9d6a-35430a892cfc": {
       "id": 905222,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.29,
+      "trendFoil": 0.25,
       "lowFoil": 0.02
     },
     "bab79ef1-57fb-4b24-b50a-e08899699862": {
       "id": 905223,
       "trend": 0,
       "low": 0.03,
-      "trendFoil": 0.32,
+      "trendFoil": 0.26,
       "lowFoil": 0.03
     },
     "06570cd2-25fc-4c5e-86e1-cba8000edc97": {
       "id": 905224,
-      "trend": 0.02,
+      "trend": 0.04,
       "low": 0.02
     },
     "0449bc78-983b-4681-b062-0738de3c487b": {
@@ -1336,19 +1336,19 @@
       "id": 905226,
       "trend": 9.99,
       "low": 9,
-      "trendFoil": 9.9,
+      "trendFoil": 9.95,
       "lowFoil": 9
     },
     "4d8a1ccb-6d46-45b1-839a-fd3b7fa84b72": {
       "id": 905256,
       "trend": 0,
       "low": 22,
-      "trendFoil": 22.99,
+      "trendFoil": 23.23,
       "lowFoil": 22
     },
     "f9a81013-9c64-4e48-8d1d-cd1b41b72ee0": {
       "id": 905227,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "54575eba-9d21-43fe-b6df-7cd2564dd37b": {
@@ -1396,7 +1396,7 @@
     },
     "13ba5cd2-5000-4cf8-bcfc-6f1b8afe44ca": {
       "id": 905008,
-      "trend": 3.19,
+      "trend": 3.15,
       "low": 2.5
     },
     "c165a5eb-3338-4a80-8fb9-b7e39b412e5b": {
@@ -1425,8 +1425,8 @@
     },
     "2344e8d6-3aed-415b-ab6e-f1d634b5ba18": {
       "id": 905014,
-      "trend": 1.76,
-      "low": 1.9
+      "trend": 1.57,
+      "low": 1.95
     },
     "daabe14b-dc95-413f-b91a-d3e32937bfd2": {
       "id": 905015,
@@ -1459,7 +1459,7 @@
     "20bd1c78-1773-486e-bf45-4075fd4f2a3f": {
       "id": 905021,
       "trend": 2.29,
-      "low": 1.8
+      "low": 1
     },
     "e15c07b6-f563-4825-aad4-6b3068c1ab85": {
       "id": 905022,
@@ -1482,7 +1482,7 @@
     "dd423c67-68f4-4da8-884c-cbeb91554c0d": {
       "id": 905026,
       "trend": 0.13,
-      "low": 0.1
+      "low": 0.2
     },
     "9d62921e-382e-4e93-85d8-aa628566ccd7": {
       "id": 905027,
@@ -1497,71 +1497,71 @@
       "id": 920398,
       "trend": 0,
       "low": 0.3,
-      "trendFoil": 1.01,
+      "trendFoil": 1.17,
       "lowFoil": 0.3
     },
     "e8a372eb-313d-43a0-a972-cf742a97baef": {
       "id": 920398,
       "trend": 0,
       "low": 0.3,
-      "trendFoil": 1.01,
+      "trendFoil": 1.17,
       "lowFoil": 0.3
     },
     "828f575e-012d-4287-8b35-b0d8e5a4464c": {
       "id": 920648,
       "trend": 0,
       "low": 60,
-      "trendFoil": 66.13,
+      "trendFoil": 66.01,
       "lowFoil": 60
     },
     "34b9a5b6-8c89-4f62-89a4-26a774e2b3d7": {
       "id": 920648,
       "trend": 0,
       "low": 60,
-      "trendFoil": 66.13,
+      "trendFoil": 66.01,
       "lowFoil": 60
     },
     "9a298f42-3a9f-4510-b2fd-9cf1b34ade27": {
       "id": 920419,
       "trend": 0,
       "low": 0.04,
-      "trendFoil": 0.19,
+      "trendFoil": 0.18,
       "lowFoil": 0.04
     },
     "b252fb71-5adf-40d7-98a7-5199b453427a": {
       "id": 920419,
       "trend": 0,
       "low": 0.04,
-      "trendFoil": 0.19,
+      "trendFoil": 0.18,
       "lowFoil": 0.04
     },
     "3723dc4c-52e1-4091-80c6-38c4175f7145": {
       "id": 920649,
       "trend": 0,
-      "low": 21.95,
-      "trendFoil": 26.75,
-      "lowFoil": 21.95
+      "low": 22,
+      "trendFoil": 26.26,
+      "lowFoil": 22
     },
     "dd73b839-6199-4f09-bb81-8d6237e72d20": {
       "id": 920649,
       "trend": 0,
-      "low": 21.95,
-      "trendFoil": 26.75,
-      "lowFoil": 21.95
+      "low": 22,
+      "trendFoil": 26.26,
+      "lowFoil": 22
     },
     "a8a7d286-0c66-4f01-aca7-45570474d9e4": {
       "id": 920420,
       "trend": 0,
-      "low": 14,
-      "trendFoil": 16.78,
-      "lowFoil": 14
+      "low": 13.99,
+      "trendFoil": 16.39,
+      "lowFoil": 13.99
     },
     "7f03795b-029a-4347-a685-d67dcd879a93": {
       "id": 920420,
       "trend": 0,
-      "low": 14,
-      "trendFoil": 16.78,
-      "lowFoil": 14
+      "low": 13.99,
+      "trendFoil": 16.39,
+      "lowFoil": 13.99
     },
     "cb12d8c4-64b1-4e53-898e-8fd46aeac6bf": {
       "id": 920675,
@@ -1581,42 +1581,42 @@
       "id": 920421,
       "trend": 0,
       "low": 0.04,
-      "trendFoil": 0.18,
+      "trendFoil": 0.17,
       "lowFoil": 0.04
     },
     "050e927a-f815-4aea-ac32-6d727d2b895a": {
       "id": 920421,
       "trend": 0,
       "low": 0.04,
-      "trendFoil": 0.18,
+      "trendFoil": 0.17,
       "lowFoil": 0.04
     },
     "181a18f4-f6ba-4b23-bc56-ca43bd7d0843": {
       "id": 920650,
       "trend": 0,
       "low": 24,
-      "trendFoil": 26.6,
+      "trendFoil": 26.38,
       "lowFoil": 24
     },
     "e3775ed6-d3c1-47f1-a3f4-835003900d8d": {
       "id": 920650,
       "trend": 0,
       "low": 24,
-      "trendFoil": 26.6,
+      "trendFoil": 26.38,
       "lowFoil": 24
     },
     "3fc63c58-5954-4744-a5af-047bfc5cb159": {
       "id": 920422,
       "trend": 0,
       "low": 0.05,
-      "trendFoil": 0.26,
+      "trendFoil": 0.24,
       "lowFoil": 0.05
     },
     "1c3de235-c8a3-4d05-8f8a-7e9c12b799b2": {
       "id": 920422,
       "trend": 0,
       "low": 0.05,
-      "trendFoil": 0.26,
+      "trendFoil": 0.24,
       "lowFoil": 0.05
     },
     "c2d0e2a7-470f-4498-b6d5-5df1e3ecc3ef": {
@@ -1649,12 +1649,12 @@
     },
     "756f3e53-9ff3-4c01-9f33-bb27a1cd5957": {
       "id": 920424,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "b605906d-4976-4997-8e8f-cabe675a696a": {
       "id": 920424,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "7514dd38-6e2d-43dd-9715-6b3a32615382": {
@@ -1705,14 +1705,14 @@
       "id": 920442,
       "trend": 0,
       "low": 15,
-      "trendFoil": 18.28,
+      "trendFoil": 18.17,
       "lowFoil": 15
     },
     "5fcbe583-4a7e-4024-b6ad-e52a147d2c52": {
       "id": 920442,
       "trend": 0,
       "low": 15,
-      "trendFoil": 18.28,
+      "trendFoil": 18.17,
       "lowFoil": 15
     },
     "41e87b8f-9d0a-4955-a9ec-d1f2fd49f532": {
@@ -1741,26 +1741,26 @@
     },
     "e3d1d8a0-1d53-4c85-84ca-66439fd3639a": {
       "id": 920449,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "522dc1b9-d800-4107-a06a-b4204e02429c": {
       "id": 920449,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "5939771d-bdcc-4b42-aea4-376311189e93": {
       "id": 920452,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.21,
+      "trendFoil": 0.22,
       "lowFoil": 0.02
     },
     "7f298e5f-61b5-489e-b24b-de1a3faeca3e": {
       "id": 920452,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.21,
+      "trendFoil": 0.22,
       "lowFoil": 0.02
     },
     "089df0e6-0000-4e6c-b6d3-d9119466b624": {
@@ -1775,12 +1775,12 @@
     },
     "b749ce16-1b44-47d8-bce4-4fd373007a5c": {
       "id": 920454,
-      "trend": 0.07,
+      "trend": 0.08,
       "low": 0.02
     },
     "bc713843-2985-49b8-bc30-b87660918516": {
       "id": 920454,
-      "trend": 0.07,
+      "trend": 0.08,
       "low": 0.02
     },
     "e1b674d0-4ac7-4523-be19-809308871d49": {
@@ -1795,12 +1795,12 @@
     },
     "a7117b0f-74ab-44b5-87fb-de267d0f2164": {
       "id": 920456,
-      "trend": 0.08,
+      "trend": 0.07,
       "low": 0.02
     },
     "e5eb7010-8f5b-4243-8016-9e46fd19d5b5": {
       "id": 920456,
-      "trend": 0.08,
+      "trend": 0.07,
       "low": 0.02
     },
     "1c053198-187e-49ab-a9e0-0661b4c3b337": {
@@ -1816,16 +1816,16 @@
     "c1747b7d-de5c-43eb-a4ed-b632f1861712": {
       "id": 920458,
       "trend": 0,
-      "low": 0.45,
-      "trendFoil": 1.17,
-      "lowFoil": 0.45
+      "low": 0.5,
+      "trendFoil": 1.15,
+      "lowFoil": 0.5
     },
     "bcef1f08-e492-48ef-9411-18608f86512c": {
       "id": 920458,
       "trend": 0,
-      "low": 0.45,
-      "trendFoil": 1.17,
-      "lowFoil": 0.45
+      "low": 0.5,
+      "trendFoil": 1.15,
+      "lowFoil": 0.5
     },
     "67b82386-5cb0-4ae7-b940-ac0d982b773c": {
       "id": 920459,
@@ -1841,24 +1841,24 @@
       "id": 920460,
       "trend": 0,
       "low": 0.1,
-      "trendFoil": 0.41,
+      "trendFoil": 0.4,
       "lowFoil": 0.1
     },
     "d475217c-1c16-4145-bea7-6c4089bc2fe7": {
       "id": 920460,
       "trend": 0,
       "low": 0.1,
-      "trendFoil": 0.41,
+      "trendFoil": 0.4,
       "lowFoil": 0.1
     },
     "d2da65d5-fdaf-44f4-a692-a5672d2c1cca": {
       "id": 920461,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "5f83de86-7aae-4f82-9372-28b264126a40": {
       "id": 920461,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "32957075-42ff-47e3-8252-e78877ef61f7": {
@@ -1873,12 +1873,12 @@
     },
     "7ffa8ba4-f187-4ba0-a719-fa8ebf45a03b": {
       "id": 920463,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "776e4925-c3fe-4486-889b-47508bfe2281": {
       "id": 920463,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "11a8fed4-5401-4cfc-901b-ab9b5b94d0ab": {
@@ -1893,12 +1893,12 @@
     },
     "d1a3c0e0-e0e7-418d-afb4-e6e43400c42e": {
       "id": 920465,
-      "trend": 0.02,
+      "trend": 0.03,
       "low": 0.02
     },
     "2a126574-6fa8-4fd4-81c0-7b210acf9140": {
       "id": 920465,
-      "trend": 0.02,
+      "trend": 0.03,
       "low": 0.02
     },
     "f274789d-69f2-4acf-a511-f728c67d1a13": {
@@ -1933,32 +1933,32 @@
     },
     "bec995b7-b76b-4605-9c36-3d7697cdd4f5": {
       "id": 920469,
-      "trend": 0.07,
+      "trend": 0.08,
       "low": 0.02
     },
     "28361642-44c6-4cda-8159-138f3f8c9ca4": {
       "id": 920469,
-      "trend": 0.07,
+      "trend": 0.08,
       "low": 0.02
     },
     "efc5dfdd-f393-4bbe-a7bc-ac959ba1e6bc": {
       "id": 920470,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "4b69c5fd-0c32-46f8-9dc5-9b00a7b992db": {
       "id": 920470,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "9103b5db-bf95-4385-8941-308cb0353c9a": {
       "id": 920471,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "7aa164ad-6d15-4177-862d-77c44662eda0": {
       "id": 920471,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "f1cf4133-45ef-4de5-abfc-757de1613731": {
@@ -1975,14 +1975,14 @@
       "id": 920473,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.09,
+      "trendFoil": 0.08,
       "lowFoil": 0.02
     },
     "7fc9d781-e615-418b-a85e-0a15d1870df0": {
       "id": 920473,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.09,
+      "trendFoil": 0.08,
       "lowFoil": 0.02
     },
     "aaac486c-dbfd-4137-b373-24a2df29522c": {
@@ -2003,98 +2003,98 @@
       "id": 920652,
       "trend": 0,
       "low": 25,
-      "trendFoil": 26.38,
+      "trendFoil": 26.71,
       "lowFoil": 25
     },
     "0a49bd60-2457-49b2-9574-fcbca496d76e": {
       "id": 920652,
       "trend": 0,
       "low": 25,
-      "trendFoil": 26.38,
+      "trendFoil": 26.71,
       "lowFoil": 25
     },
     "e54e06c0-3f9c-412a-8dea-942eebecd687": {
       "id": 920475,
       "trend": 0,
-      "low": 0.02,
+      "low": 0.03,
       "trendFoil": 0.18,
-      "lowFoil": 0.02
+      "lowFoil": 0.03
     },
     "f4d379a4-7279-4ea7-a38a-86aafc4e5351": {
       "id": 920475,
       "trend": 0,
-      "low": 0.02,
+      "low": 0.03,
       "trendFoil": 0.18,
-      "lowFoil": 0.02
+      "lowFoil": 0.03
     },
     "ad827e14-e431-4412-a6c0-b54168d45ab3": {
       "id": 920653,
       "trend": 0,
       "low": 24,
-      "trendFoil": 22.13,
+      "trendFoil": 22.24,
       "lowFoil": 24
     },
     "00ed9e66-3416-4547-8fdc-a3d1c7d381af": {
       "id": 920653,
       "trend": 0,
       "low": 24,
-      "trendFoil": 22.13,
+      "trendFoil": 22.24,
       "lowFoil": 24
     },
     "dbbf4a6c-340d-4356-81ad-776940a7ee32": {
       "id": 920476,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.25,
+      "trendFoil": 0.24,
       "lowFoil": 0.02
     },
     "cccf3bd9-d7c1-4950-a7c7-9167c197a2f3": {
       "id": 920476,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.25,
+      "trendFoil": 0.24,
       "lowFoil": 0.02
     },
     "c3dd649e-92ce-4cc1-8c14-63dda16f5fc1": {
       "id": 920654,
       "trend": 0,
       "low": 24,
-      "trendFoil": 27.62,
+      "trendFoil": 26.93,
       "lowFoil": 24
     },
     "2a97c490-1fe2-4678-9e65-44f4b122059c": {
       "id": 920654,
       "trend": 0,
       "low": 24,
-      "trendFoil": 27.62,
+      "trendFoil": 26.93,
       "lowFoil": 24
     },
     "b3895f75-e147-49b0-a6d8-6fb35b356b2e": {
       "id": 920477,
       "trend": 0,
-      "low": 0.07,
-      "trendFoil": 0.49,
-      "lowFoil": 0.07
+      "low": 0.1,
+      "trendFoil": 0.52,
+      "lowFoil": 0.1
     },
     "ca4226eb-715f-4b3b-89a6-07a3208e3a90": {
       "id": 920477,
       "trend": 0,
-      "low": 0.07,
-      "trendFoil": 0.49,
-      "lowFoil": 0.07
+      "low": 0.1,
+      "trendFoil": 0.52,
+      "lowFoil": 0.1
     },
     "ef33c0b9-0e13-438e-952b-5d834485b0aa": {
       "id": 920655,
       "trend": 0,
       "low": 39,
-      "trendFoil": 44.42,
+      "trendFoil": 45.89,
       "lowFoil": 39
     },
     "63d6bb86-2384-4fc1-bb78-e753adee6dfb": {
       "id": 920655,
       "trend": 0,
       "low": 39,
-      "trendFoil": 44.42,
+      "trendFoil": 45.89,
       "lowFoil": 39
     },
     "2dd7547d-5098-4082-a98b-f39a583a222f": {
@@ -2115,80 +2115,80 @@
       "id": 920656,
       "trend": 0,
       "low": 35,
-      "trendFoil": 40.49,
+      "trendFoil": 40.18,
       "lowFoil": 35
     },
     "220f1ab0-0791-4ac4-83df-e6cac5b89a66": {
       "id": 920656,
       "trend": 0,
       "low": 35,
-      "trendFoil": 40.49,
+      "trendFoil": 40.18,
       "lowFoil": 35
     },
     "d23e322f-ad60-431d-b33e-1e8a813248ff": {
       "id": 920479,
       "trend": 0,
       "low": 1,
-      "trendFoil": 2.06,
+      "trendFoil": 1.99,
       "lowFoil": 1
     },
     "d1f3d458-0bc4-4576-aa5d-2c1483986dbf": {
       "id": 920479,
       "trend": 0,
       "low": 1,
-      "trendFoil": 2.06,
+      "trendFoil": 1.99,
       "lowFoil": 1
     },
     "726b13d2-0d74-42db-a5e9-b8b852224a16": {
       "id": 920667,
       "trend": 0,
       "low": 13,
-      "trendFoil": 13.13,
+      "trendFoil": 13.02,
       "lowFoil": 13
     },
     "df2434e1-4942-44fe-ad89-ca7fc2f50966": {
       "id": 920667,
       "trend": 0,
       "low": 13,
-      "trendFoil": 13.13,
+      "trendFoil": 13.02,
       "lowFoil": 13
     },
     "e782dd02-a136-4bf8-b04b-328c65b84f19": {
       "id": 920480,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.08,
+      "trendFoil": 0.09,
       "lowFoil": 0.02
     },
     "680e6016-aa9e-4a95-b82e-4098aaaddf86": {
       "id": 920480,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.08,
+      "trendFoil": 0.09,
       "lowFoil": 0.02
     },
     "7b20d318-5d0c-41fd-8a50-2b53b944e9bc": {
       "id": 920668,
       "trend": 0,
-      "low": 10.94,
-      "trendFoil": 11.36,
-      "lowFoil": 10.94
+      "low": 11,
+      "trendFoil": 11.31,
+      "lowFoil": 11
     },
     "3a2a23fa-a0d7-46c6-9a99-a131b0a987ed": {
       "id": 920668,
       "trend": 0,
-      "low": 10.94,
-      "trendFoil": 11.36,
-      "lowFoil": 10.94
+      "low": 11,
+      "trendFoil": 11.31,
+      "lowFoil": 11
     },
     "a195323a-e29e-4c05-8e6c-7f1638c8264c": {
       "id": 920481,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "14a66e56-2567-452d-b4e7-d3d4fde3dec8": {
       "id": 920481,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "4b5dc479-0db1-46dd-859f-e7dc34d50f03": {
@@ -2232,39 +2232,39 @@
     "1a13a5a8-c1d4-4d36-88be-7a6e3cb78c90": {
       "id": 920669,
       "trend": 0,
-      "low": 13.99,
-      "trendFoil": 15.29,
-      "lowFoil": 13.99
+      "low": 14.89,
+      "trendFoil": 15.06,
+      "lowFoil": 14.89
     },
     "fb1bc28c-21ac-4f41-855d-a0a4c63d5957": {
       "id": 920669,
       "trend": 0,
-      "low": 13.99,
-      "trendFoil": 15.29,
-      "lowFoil": 13.99
+      "low": 14.89,
+      "trendFoil": 15.06,
+      "lowFoil": 14.89
     },
     "2fc5ac93-dae5-4af5-a813-77abc0cc8dfd": {
       "id": 920485,
-      "trend": 0.09,
+      "trend": 0.08,
       "low": 0.02
     },
     "cd054721-da37-4bc4-ba1d-1847b6fc7032": {
       "id": 920485,
-      "trend": 0.09,
+      "trend": 0.08,
       "low": 0.02
     },
     "12d44604-ad7b-4e82-b517-9edb0be44427": {
       "id": 920486,
       "trend": 0,
       "low": 2.5,
-      "trendFoil": 3.97,
+      "trendFoil": 3.93,
       "lowFoil": 2.5
     },
     "cde99261-b242-4a30-acd3-74081653154a": {
       "id": 920486,
       "trend": 0,
       "low": 2.5,
-      "trendFoil": 3.97,
+      "trendFoil": 3.93,
       "lowFoil": 2.5
     },
     "e14bdd12-1214-4104-bfdd-ae023c21527c": {
@@ -2289,12 +2289,12 @@
     },
     "fbefb447-34a3-4d53-9b23-d1bf141f8eec": {
       "id": 920489,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "315e7022-bac3-44c1-84a5-2ee5e4dc8d8c": {
       "id": 920489,
-      "trend": 0.05,
+      "trend": 0.04,
       "low": 0.02
     },
     "07aaea5c-5aef-466e-956a-2e68930669c0": {
@@ -2319,12 +2319,12 @@
     },
     "12f0398c-bcc3-4944-af72-ac2ae9f36761": {
       "id": 920492,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "43e12ad7-f28e-4b1a-8abe-12307b0ace17": {
       "id": 920492,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "e2e3d98d-0159-4a79-b543-e37264f23118": {
@@ -2339,27 +2339,27 @@
     },
     "0d6c1f36-628b-4631-a96d-2000f6fb054e": {
       "id": 920494,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "a0a817f5-eeb0-4e95-bc28-43ec336204d4": {
       "id": 920494,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "2285cd3a-7010-4ba4-b23a-ba40aba296f9": {
       "id": 920495,
       "trend": 0,
-      "low": 0.49,
-      "trendFoil": 1.28,
-      "lowFoil": 0.49
+      "low": 0.5,
+      "trendFoil": 1.26,
+      "lowFoil": 0.5
     },
     "cd6a4ee0-6bf2-443e-a9d7-5205eabaa68c": {
       "id": 920495,
       "trend": 0,
-      "low": 0.49,
-      "trendFoil": 1.28,
-      "lowFoil": 0.49
+      "low": 0.5,
+      "trendFoil": 1.26,
+      "lowFoil": 0.5
     },
     "4eca7fcd-85c1-43d0-8a07-4227312ab0db": {
       "id": 920496,
@@ -2383,22 +2383,22 @@
     },
     "e1959b9e-d32d-43be-94c3-a595809e0c28": {
       "id": 920498,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "f6a5ea4d-32d6-438d-b14b-83a743d90244": {
       "id": 920498,
-      "trend": 0.06,
+      "trend": 0.05,
       "low": 0.02
     },
     "ec3368a9-79f1-4dfc-9cf7-1cb464ec1c88": {
       "id": 920499,
-      "trend": 0.03,
+      "trend": 0.04,
       "low": 0.02
     },
     "9804e923-c2fd-4332-a615-8fd4faf66210": {
       "id": 920499,
-      "trend": 0.03,
+      "trend": 0.04,
       "low": 0.02
     },
     "219b7a29-0f8b-4750-bc46-0f39eec6721b": {
@@ -2415,14 +2415,14 @@
       "id": 920501,
       "trend": 0,
       "low": 1.5,
-      "trendFoil": 2.64,
+      "trendFoil": 2.59,
       "lowFoil": 1.5
     },
     "76c60422-074b-45e0-95a9-f64ebe2c86fe": {
       "id": 920501,
       "trend": 0,
       "low": 1.5,
-      "trendFoil": 2.64,
+      "trendFoil": 2.59,
       "lowFoil": 1.5
     },
     "12ff7ae7-9d19-42ec-af5d-45ea0b720d41": {
@@ -2501,26 +2501,26 @@
     },
     "a1e2c25e-fb27-458f-984d-df422f879664": {
       "id": 920508,
-      "trend": 0.07,
+      "trend": 0.08,
       "low": 0.02
     },
     "d7a3f329-78eb-4b27-8350-e6a936ffa275": {
       "id": 920508,
-      "trend": 0.07,
+      "trend": 0.08,
       "low": 0.02
     },
     "0f6e52f0-511f-4ae9-a380-5e718b26e58a": {
       "id": 920509,
       "trend": 0,
       "low": 0.05,
-      "trendFoil": 0.17,
+      "trendFoil": 0.18,
       "lowFoil": 0.05
     },
     "f90ac948-1be9-48eb-bfe5-3e881bc82472": {
       "id": 920509,
       "trend": 0,
       "low": 0.05,
-      "trendFoil": 0.17,
+      "trendFoil": 0.18,
       "lowFoil": 0.05
     },
     "a420db68-9911-42d8-a56c-7bb7d7e9849f": {
@@ -2541,14 +2541,14 @@
       "id": 920510,
       "trend": 0,
       "low": 0.19,
-      "trendFoil": 0.46,
+      "trendFoil": 0.48,
       "lowFoil": 0.19
     },
     "ddd811ff-4965-455b-92c8-31f8eff14c28": {
       "id": 920510,
       "trend": 0,
       "low": 0.19,
-      "trendFoil": 0.46,
+      "trendFoil": 0.48,
       "lowFoil": 0.19
     },
     "79307857-811d-4436-b1d9-1190d9376ea0": {
@@ -2583,14 +2583,14 @@
       "id": 920659,
       "trend": 0,
       "low": 30,
-      "trendFoil": 32.78,
+      "trendFoil": 32.72,
       "lowFoil": 30
     },
     "c0a1b672-c55b-4d4f-9455-4075e68ad197": {
       "id": 920659,
       "trend": 0,
       "low": 30,
-      "trendFoil": 32.78,
+      "trendFoil": 32.72,
       "lowFoil": 30
     },
     "c7f0583f-2493-4e1f-9967-977bc0c6fa15": {
@@ -2611,43 +2611,43 @@
       "id": 920660,
       "trend": 0,
       "low": 30,
-      "trendFoil": 37.56,
+      "trendFoil": 37.58,
       "lowFoil": 30
     },
     "6cb43d36-4c6c-414a-9303-af428a0bd771": {
       "id": 920660,
       "trend": 0,
       "low": 30,
-      "trendFoil": 37.56,
+      "trendFoil": 37.58,
       "lowFoil": 30
     },
     "6e4ee31b-82d1-421c-b658-ba3f79520365": {
       "id": 920575,
       "trend": 0,
-      "low": 0.09,
-      "trendFoil": 0.4,
-      "lowFoil": 0.09
+      "low": 0.1,
+      "trendFoil": 0.38,
+      "lowFoil": 0.1
     },
     "7e20652d-4525-4c71-9fca-7e22156748e4": {
       "id": 920575,
       "trend": 0,
-      "low": 0.09,
-      "trendFoil": 0.4,
-      "lowFoil": 0.09
+      "low": 0.1,
+      "trendFoil": 0.38,
+      "lowFoil": 0.1
     },
     "4337408e-5b98-4860-88f1-5d8ce63cf136": {
       "id": 920661,
       "trend": 0,
-      "low": 48,
-      "trendFoil": 48.01,
-      "lowFoil": 48
+      "low": 47,
+      "trendFoil": 48.71,
+      "lowFoil": 47
     },
     "3837e490-0121-402e-8a5a-6a01a98c1842": {
       "id": 920661,
       "trend": 0,
-      "low": 48,
-      "trendFoil": 48.01,
-      "lowFoil": 48
+      "low": 47,
+      "trendFoil": 48.71,
+      "lowFoil": 47
     },
     "80dcc139-d31d-4b89-86ff-cdbdd2664953": {
       "id": 920577,
@@ -2701,12 +2701,12 @@
     },
     "060f0c56-cbb7-45fd-a0cd-9c7b9d0f8103": {
       "id": 920582,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "ead2defb-8fe6-4c02-a3dd-c9294c12d0ab": {
       "id": 920582,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "22b276f4-7cf6-4b14-a220-8368a0839287": {
@@ -2731,26 +2731,26 @@
     },
     "b43f5006-7388-4189-81ff-343b5428305b": {
       "id": 920591,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "55d01d37-0b84-4114-9c9d-69ffddb81c7a": {
       "id": 920591,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "9231f9ff-1ba5-4c4f-bd78-70e0780b58e5": {
       "id": 920592,
       "trend": 0,
       "low": 4.99,
-      "trendFoil": 9.17,
+      "trendFoil": 9.15,
       "lowFoil": 4.99
     },
     "56e9657c-6f2c-4a72-9d8e-8e9e332117b1": {
       "id": 920592,
       "trend": 0,
       "low": 4.99,
-      "trendFoil": 9.17,
+      "trendFoil": 9.15,
       "lowFoil": 4.99
     },
     "5632d773-b6c8-402d-a162-364767d3d21e": {
@@ -2769,12 +2769,12 @@
     },
     "0de81196-f1d3-4fd0-ae6a-062dae3f3f2c": {
       "id": 920593,
-      "trend": 0.16,
+      "trend": 0.17,
       "low": 0.02
     },
     "6c3a0587-0069-47a8-845f-fab4aba7c36b": {
       "id": 920593,
-      "trend": 0.16,
+      "trend": 0.17,
       "low": 0.02
     },
     "1ee3ba07-86b0-4309-be55-4b4698f700b8": {
@@ -2791,42 +2791,42 @@
       "id": 920595,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.1,
+      "trendFoil": 0.11,
       "lowFoil": 0.02
     },
     "5168d0e9-9bca-4791-967a-319030704cb1": {
       "id": 920595,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.1,
+      "trendFoil": 0.11,
       "lowFoil": 0.02
     },
     "6ceb8ace-8b73-4b12-ba75-ee867b936e5c": {
       "id": 920671,
       "trend": 0,
       "low": 7.5,
-      "trendFoil": 8.13,
+      "trendFoil": 8.32,
       "lowFoil": 7.5
     },
     "ec17ec9d-88dd-416d-92a5-7eb8c5076603": {
       "id": 920671,
       "trend": 0,
       "low": 7.5,
-      "trendFoil": 8.13,
+      "trendFoil": 8.32,
       "lowFoil": 7.5
     },
     "60e476b4-51ab-4b10-8861-a8362b4232d7": {
       "id": 920596,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.1,
+      "trendFoil": 0.09,
       "lowFoil": 0.02
     },
     "b6132a1a-4c81-4186-92e7-a7b573b205a8": {
       "id": 920596,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.1,
+      "trendFoil": 0.09,
       "lowFoil": 0.02
     },
     "28267ce7-17dc-42c4-b8c4-4235a7f3c3df": {
@@ -2841,51 +2841,51 @@
     },
     "dc15db71-3443-4de0-b988-c62601bae5e1": {
       "id": 920598,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "8dac425e-3141-4fad-8f3e-4ef6de2d22c5": {
       "id": 920598,
-      "trend": 0.05,
+      "trend": 0.06,
       "low": 0.02
     },
     "0944037e-5b14-4332-b345-7935924c2125": {
       "id": 920599,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "2a518740-19e5-4436-8259-070cb664b20e": {
       "id": 920599,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "336131d1-3bc8-4b39-b893-5fce9be8ce7f": {
       "id": 920600,
       "trend": 0,
       "low": 2.48,
-      "trendFoil": 4.8,
+      "trendFoil": 5.05,
       "lowFoil": 2.48
     },
     "809a9921-cc08-4fa8-a3b5-9559cdb82a07": {
       "id": 920600,
       "trend": 0,
       "low": 2.48,
-      "trendFoil": 4.8,
+      "trendFoil": 5.05,
       "lowFoil": 2.48
     },
     "768ac843-133b-4c01-b4d9-c1bc9c28470d": {
       "id": 920672,
       "trend": 0,
-      "low": 10,
-      "trendFoil": 13.32,
-      "lowFoil": 10
+      "low": 11.5,
+      "trendFoil": 13.44,
+      "lowFoil": 11.5
     },
     "220a69ab-4470-49f6-b0c3-d97036ac549b": {
       "id": 920672,
       "trend": 0,
-      "low": 10,
-      "trendFoil": 13.32,
-      "lowFoil": 10
+      "low": 11.5,
+      "trendFoil": 13.44,
+      "lowFoil": 11.5
     },
     "ce570725-0de7-438a-a9c8-33074a7180ba": {
       "id": 920601,
@@ -2899,46 +2899,46 @@
     },
     "97de62e2-3fea-4324-8367-87d1f1d674ed": {
       "id": 920602,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "82f5644f-094d-454d-a35a-57f61de3bd14": {
       "id": 920602,
-      "trend": 0.07,
+      "trend": 0.06,
       "low": 0.02
     },
     "8b8bcfcd-37c8-4bca-8c25-17a3b3363349": {
       "id": 920603,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "03899fa6-4c62-4fb0-9fcb-00bffc0cfdc8": {
       "id": 920603,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "d3dc7194-a545-4588-9702-b094c27ce359": {
       "id": 920604,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "330a8aab-a7f4-4906-a920-44e8f6e716a7": {
       "id": 920604,
-      "trend": 0.06,
+      "trend": 0.07,
       "low": 0.02
     },
     "e96d3167-5115-4c82-9b35-546cba0aaead": {
       "id": 920605,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.16,
+      "trendFoil": 0.15,
       "lowFoil": 0.02
     },
     "1a7081e4-9b58-4b8a-85ae-56b5e3cea502": {
       "id": 920605,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.16,
+      "trendFoil": 0.15,
       "lowFoil": 0.02
     },
     "7751b719-978b-44b1-a82f-b2881d3a416e": {
@@ -3019,29 +3019,29 @@
       "id": 920613,
       "trend": 0,
       "low": 0.09,
-      "trendFoil": 0.31,
+      "trendFoil": 0.3,
       "lowFoil": 0.09
     },
     "6717efc6-00fa-4c74-b3d5-c1cbb81b63a3": {
       "id": 920613,
       "trend": 0,
       "low": 0.09,
-      "trendFoil": 0.31,
+      "trendFoil": 0.3,
       "lowFoil": 0.09
     },
     "1d4ce13a-20de-4f4f-8145-0c8e9892f52c": {
       "id": 920662,
       "trend": 0,
-      "low": 73,
-      "trendFoil": 81.93,
-      "lowFoil": 73
+      "low": 70,
+      "trendFoil": 80.98,
+      "lowFoil": 70
     },
     "e478f902-936a-41e4-896a-2a73d812c4ea": {
       "id": 920662,
       "trend": 0,
-      "low": 73,
-      "trendFoil": 81.93,
-      "lowFoil": 73
+      "low": 70,
+      "trendFoil": 80.98,
+      "lowFoil": 70
     },
     "ba766c1d-d929-4a22-bc91-7400784536c8": {
       "id": 920614,
@@ -3075,14 +3075,14 @@
       "id": 920615,
       "trend": 0,
       "low": 0.17,
-      "trendFoil": 0.38,
+      "trendFoil": 0.36,
       "lowFoil": 0.17
     },
     "4ea89508-1831-4e21-b4b0-b61771722686": {
       "id": 920615,
       "trend": 0,
       "low": 0.17,
-      "trendFoil": 0.38,
+      "trendFoil": 0.36,
       "lowFoil": 0.17
     },
     "9c8b2cab-c07e-44e7-bcfd-277100688d17": {
@@ -3102,43 +3102,43 @@
     "2647f881-5a7e-4ffb-b231-6574dc531f43": {
       "id": 920616,
       "trend": 0,
-      "low": 14,
-      "trendFoil": 13.08,
-      "lowFoil": 14
+      "low": 13.4,
+      "trendFoil": 13.49,
+      "lowFoil": 13.4
     },
     "f1e5930a-987d-4b9b-b2f6-7e428df3c302": {
       "id": 920616,
       "trend": 0,
-      "low": 14,
-      "trendFoil": 13.08,
-      "lowFoil": 14
+      "low": 13.4,
+      "trendFoil": 13.49,
+      "lowFoil": 13.4
     },
     "307de3c6-6bbd-4e44-8dde-07f4fac45db0": {
       "id": 920676,
       "trend": 0,
       "low": 265,
-      "trendFoil": 221.88,
+      "trendFoil": 205.51,
       "lowFoil": 265
     },
     "e13a5895-c065-40ad-9f33-901e457e3766": {
       "id": 920676,
       "trend": 0,
       "low": 265,
-      "trendFoil": 221.88,
+      "trendFoil": 205.51,
       "lowFoil": 265
     },
     "8f7a7d0b-5935-4732-a9ba-76b19467d5a0": {
       "id": 920617,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.17,
+      "trendFoil": 0.18,
       "lowFoil": 0.02
     },
     "69380cd8-83e0-4802-bfe1-54e7d214d30d": {
       "id": 920617,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.17,
+      "trendFoil": 0.18,
       "lowFoil": 0.02
     },
     "94a8e8c1-f953-4ca8-b124-99c7350663b4": {
@@ -3266,12 +3266,12 @@
     },
     "50e8101a-3d0e-45ea-9444-22007f7f9cb0": {
       "id": 920627,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "a3e0847f-773d-43a2-a028-a5584794c7bf": {
       "id": 920627,
-      "trend": 0.04,
+      "trend": 0.05,
       "low": 0.02
     },
     "3bd6767b-ef0c-47dd-9f47-d00112a74111": {
@@ -3332,29 +3332,29 @@
       "id": 920633,
       "trend": 0,
       "low": 0.45,
-      "trendFoil": 1.14,
+      "trendFoil": 1.15,
       "lowFoil": 0.45
     },
     "da689d07-a775-4c10-b3ae-5320feb56fea": {
       "id": 920633,
       "trend": 0,
       "low": 0.45,
-      "trendFoil": 1.14,
+      "trendFoil": 1.15,
       "lowFoil": 0.45
     },
     "9f251692-ea15-45d9-8fa3-5833453502c6": {
       "id": 920673,
       "trend": 0,
-      "low": 7,
-      "trendFoil": 8.73,
-      "lowFoil": 7
+      "low": 8,
+      "trendFoil": 8.75,
+      "lowFoil": 8
     },
     "d97bfbb9-99ca-48bb-922a-367c79d2d689": {
       "id": 920673,
       "trend": 0,
-      "low": 7,
-      "trendFoil": 8.73,
-      "lowFoil": 7
+      "low": 8,
+      "trendFoil": 8.75,
+      "lowFoil": 8
     },
     "5801d086-7e87-4645-95e2-68239230098d": {
       "id": 920634,
@@ -3382,12 +3382,12 @@
     },
     "07f119d6-8fb2-4b23-9862-818a7e941010": {
       "id": 920636,
-      "trend": 0.08,
+      "trend": 0.07,
       "low": 0.02
     },
     "5ab4befe-a812-43ce-b2ff-0f4fea00be96": {
       "id": 920636,
-      "trend": 0.08,
+      "trend": 0.07,
       "low": 0.02
     },
     "576f82ff-3c4d-4637-aa91-2773de43bbc8": {
@@ -3412,12 +3412,12 @@
     },
     "91f9d30c-f74d-4be4-8505-52f05d309c92": {
       "id": 920639,
-      "trend": 0.1,
+      "trend": 0.09,
       "low": 0.02
     },
     "6caf9713-bda8-4f1a-a7b0-af53374b7300": {
       "id": 920639,
-      "trend": 0.1,
+      "trend": 0.09,
       "low": 0.02
     },
     "14a0b813-d5e3-46e6-a001-aebbd3a95f11": {
@@ -3434,14 +3434,14 @@
       "id": 920641,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.17,
+      "trendFoil": 0.16,
       "lowFoil": 0.02
     },
     "1563fec7-3eaa-41af-be1f-514f4e86d692": {
       "id": 920641,
       "trend": 0,
       "low": 0.02,
-      "trendFoil": 0.17,
+      "trendFoil": 0.16,
       "lowFoil": 0.02
     },
     "3b1d0570-bb8e-4ea5-9ec7-c698d9c9f94d": {
@@ -3481,29 +3481,29 @@
     "15920617-a06f-4302-9dfb-c85d3470c7eb": {
       "id": 920645,
       "trend": 0,
-      "low": 6,
-      "trendFoil": 10.99,
-      "lowFoil": 6
+      "low": 4,
+      "trendFoil": 10.86,
+      "lowFoil": 4
     },
     "7b7ad582-cc40-4d20-899e-2aaec1eddc72": {
       "id": 920645,
       "trend": 0,
-      "low": 6,
-      "trendFoil": 10.99,
-      "lowFoil": 6
+      "low": 4,
+      "trendFoil": 10.86,
+      "lowFoil": 4
     },
     "b4ff8d51-99e1-4d6f-b8b7-c98d59283400": {
       "id": 920674,
       "trend": 0,
       "low": 18,
-      "trendFoil": 18.91,
+      "trendFoil": 19.04,
       "lowFoil": 18
     },
     "106d37fb-6703-4a32-82c4-8966054e58ae": {
       "id": 920674,
       "trend": 0,
       "low": 18,
-      "trendFoil": 18.91,
+      "trendFoil": 19.04,
       "lowFoil": 18
     },
     "70a2a18e-05c2-4a49-9236-e33b2c9819a5": {
@@ -3542,12 +3542,12 @@
     },
     "e2f38541-ecc9-41dc-ae15-164171391bff": {
       "id": 920400,
-      "trend": 11.3,
+      "trend": 11.26,
       "low": 11
     },
     "e3b8a9e8-5bed-4449-9738-c824db504be7": {
       "id": 920400,
-      "trend": 11.3,
+      "trend": 11.26,
       "low": 11
     },
     "364ef4ac-8b0c-48b1-8cf2-454477abc452": {
@@ -3562,12 +3562,12 @@
     },
     "1043d9b7-5dae-4fc5-852d-ec31daaaa88d": {
       "id": 920402,
-      "trend": 0.2,
+      "trend": 0.06,
       "low": 0.02
     },
     "064e6916-f284-4886-a4d5-380c8c4c81c3": {
       "id": 920402,
-      "trend": 0.2,
+      "trend": 0.06,
       "low": 0.02
     },
     "b7d9313c-f2a4-40c0-85ed-81adb7653125": {
@@ -3633,30 +3633,30 @@
     "a33d3324-fe48-4a9f-80a8-8545a0a4727f": {
       "id": 920409,
       "trend": 0,
-      "low": 6.49,
+      "low": 6.5,
       "trendFoil": 8.55,
-      "lowFoil": 6.49
+      "lowFoil": 6.5
     },
     "1d5a2d7d-a372-409c-9e29-22124525f29a": {
       "id": 920409,
       "trend": 0,
-      "low": 6.49,
+      "low": 6.5,
       "trendFoil": 8.55,
-      "lowFoil": 6.49
+      "lowFoil": 6.5
     },
     "4a5591f9-743e-4186-8deb-560971bb3f82": {
       "id": 920410,
       "trend": 0,
-      "low": 3.99,
+      "low": 3.9,
       "trendFoil": 7.47,
-      "lowFoil": 3.99
+      "lowFoil": 3.9
     },
     "98a296a5-1dac-4475-b401-ae3e0e18234a": {
       "id": 920410,
       "trend": 0,
-      "low": 3.99,
+      "low": 3.9,
       "trendFoil": 7.47,
-      "lowFoil": 3.99
+      "lowFoil": 3.9
     },
     "8092ff00-bff0-4a33-98e1-1fa33adabb8d": {
       "id": 920411,
@@ -3701,16 +3701,16 @@
     "4bb35017-9842-4178-99a6-34353a3de2d4": {
       "id": 920415,
       "trend": 0,
-      "low": 0.03,
+      "low": 0.05,
       "trendFoil": 0.06,
-      "lowFoil": 0.03
+      "lowFoil": 0.05
     },
     "a287a673-d258-4d60-bc7a-9093678fe5dd": {
       "id": 920415,
       "trend": 0,
-      "low": 0.03,
+      "low": 0.05,
       "trendFoil": 0.06,
-      "lowFoil": 0.03
+      "lowFoil": 0.05
     },
     "39747fc8-20a0-4fbb-80d7-2a869b735ac9": {
       "id": 920416,
@@ -3769,12 +3769,12 @@
     "19587d4f-6d47-44fe-b4da-99743e2742f7": {
       "id": 920430,
       "trend": 5.69,
-      "low": 3.99
+      "low": 4.8
     },
     "35c71811-34bb-4bdf-ad1e-eeff6a8030a6": {
       "id": 920430,
       "trend": 5.69,
-      "low": 3.99
+      "low": 4.8
     },
     "c4806b05-6476-4c67-95a5-fc9c4ce2aaa2": {
       "id": 920431,
@@ -3798,12 +3798,12 @@
     },
     "49c919ef-61d7-47d3-b855-1d4d7c0f783f": {
       "id": 920433,
-      "trend": 0.15,
+      "trend": 0.16,
       "low": 0.03
     },
     "d54b768a-bee0-4dd0-be7d-01aa1588183f": {
       "id": 920433,
-      "trend": 0.15,
+      "trend": 0.16,
       "low": 0.03
     },
     "087c30c2-1a7d-423e-b2f3-a7e1e8cfca12": {
@@ -3920,13 +3920,13 @@
     },
     "42e03e7a-923d-4f2b-8d79-191e69873947": {
       "id": 920446,
-      "trend": 5.35,
-      "low": 5.94
+      "trend": 5.17,
+      "low": 5.9
     },
     "7f136179-5ad1-4990-872c-be989b77d61b": {
       "id": 920446,
-      "trend": 5.35,
-      "low": 5.94
+      "trend": 5.17,
+      "low": 5.9
     },
     "3b69e0c7-418c-4000-b6f4-f9584bc541e3": {
       "id": 920447,
@@ -3962,84 +3962,84 @@
       "id": 920511,
       "trend": 0,
       "low": 4,
-      "trendFoil": 4.9,
+      "trendFoil": 4.79,
       "lowFoil": 4
     },
     "be95c7f4-4a0f-4a96-80d8-03db7c809f74": {
       "id": 920511,
       "trend": 0,
       "low": 4,
-      "trendFoil": 4.9,
+      "trendFoil": 4.79,
       "lowFoil": 4
     },
     "c9ceb0e7-c803-45d1-8da1-8c85c3b2e7e8": {
       "id": 920512,
       "trend": 0,
       "low": 6.66,
-      "trendFoil": 9.11,
+      "trendFoil": 9.03,
       "lowFoil": 6.66
     },
     "14eb3f3d-c53c-47ca-a222-40e3680edeea": {
       "id": 920512,
       "trend": 0,
       "low": 6.66,
-      "trendFoil": 9.11,
+      "trendFoil": 9.03,
       "lowFoil": 6.66
     },
     "1b6e44dd-d6e7-46eb-a5e5-24c38eed888b": {
       "id": 920513,
       "trend": 0,
       "low": 5.94,
-      "trendFoil": 6.26,
+      "trendFoil": 6.27,
       "lowFoil": 5.94
     },
     "e97ed28b-c4c7-4d21-a11e-057ae5cb43c1": {
       "id": 920513,
       "trend": 0,
       "low": 5.94,
-      "trendFoil": 6.26,
+      "trendFoil": 6.27,
       "lowFoil": 5.94
     },
     "77e482f2-6090-47e9-9d03-be28417cb1cb": {
       "id": 920514,
       "trend": 0,
       "low": 4,
-      "trendFoil": 6.84,
+      "trendFoil": 6.99,
       "lowFoil": 4
     },
     "497dca45-581d-4507-a780-4d3f97531df1": {
       "id": 920514,
       "trend": 0,
       "low": 4,
-      "trendFoil": 6.84,
+      "trendFoil": 6.99,
       "lowFoil": 4
     },
     "e4e17d32-3ec4-4c74-927c-fd0911b86e72": {
       "id": 920515,
       "trend": 0,
-      "low": 9.99,
-      "trendFoil": 10.91,
-      "lowFoil": 9.99
+      "low": 10,
+      "trendFoil": 10.82,
+      "lowFoil": 10
     },
     "483be286-3715-4e5b-a9cb-6299a39ef2b5": {
       "id": 920515,
       "trend": 0,
-      "low": 9.99,
-      "trendFoil": 10.91,
-      "lowFoil": 9.99
+      "low": 10,
+      "trendFoil": 10.82,
+      "lowFoil": 10
     },
     "f509ebd8-c8b7-4a22-8922-2d71c6df0b6f": {
       "id": 920516,
       "trend": 0,
       "low": 9,
-      "trendFoil": 10.92,
+      "trendFoil": 10.86,
       "lowFoil": 9
     },
     "fb1b4f07-a39f-461b-a7e3-92fe886f87be": {
       "id": 920516,
       "trend": 0,
       "low": 9,
-      "trendFoil": 10.92,
+      "trendFoil": 10.86,
       "lowFoil": 9
     },
     "3d5b7ebf-0378-401b-bfa2-32a02734c921": {
@@ -4088,14 +4088,14 @@
       "id": 920520,
       "trend": 0,
       "low": 2,
-      "trendFoil": 1.81,
+      "trendFoil": 1.57,
       "lowFoil": 2
     },
     "de9ec3eb-8d07-4379-a481-f6a1aaa51347": {
       "id": 920520,
       "trend": 0,
       "low": 2,
-      "trendFoil": 1.81,
+      "trendFoil": 1.57,
       "lowFoil": 2
     },
     "80efc8c5-c352-4d3a-b713-bfcf593a7f2a": {
@@ -4116,14 +4116,14 @@
       "id": 920522,
       "trend": 0,
       "low": 1,
-      "trendFoil": 1.75,
+      "trendFoil": 1.38,
       "lowFoil": 1
     },
     "4054ccb4-9fc8-4588-8277-fb7c3dccc279": {
       "id": 920522,
       "trend": 0,
       "low": 1,
-      "trendFoil": 1.75,
+      "trendFoil": 1.38,
       "lowFoil": 1
     },
     "34436540-0422-4a92-8757-c15dded67ea9": {
@@ -4158,14 +4158,14 @@
       "id": 920525,
       "trend": 0,
       "low": 3.5,
-      "trendFoil": 3.94,
+      "trendFoil": 3.7,
       "lowFoil": 3.5
     },
     "99db9a1f-e9ec-4998-9125-b7bcb79c5054": {
       "id": 920525,
       "trend": 0,
       "low": 3.5,
-      "trendFoil": 3.94,
+      "trendFoil": 3.7,
       "lowFoil": 3.5
     },
     "ecfd2d86-f9dc-47c4-a4ec-4a1155217dc7": {
@@ -4186,14 +4186,14 @@
       "id": 920527,
       "trend": 0,
       "low": 1,
-      "trendFoil": 2.26,
+      "trendFoil": 2.12,
       "lowFoil": 1
     },
     "68e56b4e-9c21-4d09-a270-9b3cc355fa30": {
       "id": 920527,
       "trend": 0,
       "low": 1,
-      "trendFoil": 2.26,
+      "trendFoil": 2.12,
       "lowFoil": 1
     },
     "534faf6c-78ff-4256-8c1b-a77438b7f979": {
@@ -4209,14 +4209,14 @@
       "id": 922559,
       "trend": 0,
       "low": 1,
-      "trendFoil": 1.45,
+      "trendFoil": 1.36,
       "lowFoil": 1
     },
     "e1be086c-78ca-472a-927f-1c145e87646b": {
       "id": 922559,
       "trend": 0,
       "low": 1,
-      "trendFoil": 1.45,
+      "trendFoil": 1.36,
       "lowFoil": 1
     },
     "c51e7c71-6305-4330-a107-a197af5eeeb2": {
@@ -4237,14 +4237,14 @@
       "id": 922561,
       "trend": 0,
       "low": 2.99,
-      "trendFoil": 2.77,
+      "trendFoil": 2.65,
       "lowFoil": 2.99
     },
     "71cad350-657b-4a55-bd07-aada806def8e": {
       "id": 922561,
       "trend": 0,
       "low": 2.99,
-      "trendFoil": 2.77,
+      "trendFoil": 2.65,
       "lowFoil": 2.99
     },
     "bd6fe2cf-bfcd-4de2-bc78-ffc215d39603": {
@@ -4265,14 +4265,14 @@
       "id": 922562,
       "trend": 0,
       "low": 5,
-      "trendFoil": 6.11,
+      "trendFoil": 5.69,
       "lowFoil": 5
     },
     "86665027-3400-4183-a246-a4df93b83c83": {
       "id": 922562,
       "trend": 0,
       "low": 5,
-      "trendFoil": 6.11,
+      "trendFoil": 5.69,
       "lowFoil": 5
     },
     "922e0824-cef0-4062-bb6f-5e30f4814f40": {
@@ -4293,14 +4293,14 @@
       "id": 922563,
       "trend": 0,
       "low": 4,
-      "trendFoil": 3.77,
+      "trendFoil": 3.57,
       "lowFoil": 4
     },
     "9fd08b9f-ba4c-44b4-9005-f8007ff7b107": {
       "id": 922563,
       "trend": 0,
       "low": 4,
-      "trendFoil": 3.77,
+      "trendFoil": 3.57,
       "lowFoil": 4
     },
     "adf78727-f462-424c-8689-0b759794ee3c": {
@@ -4321,14 +4321,14 @@
       "id": 922565,
       "trend": 0,
       "low": 7,
-      "trendFoil": 6.57,
+      "trendFoil": 6.33,
       "lowFoil": 7
     },
     "648a99cd-d25d-4e9e-a45d-14b47ed7f854": {
       "id": 922565,
       "trend": 0,
       "low": 7,
-      "trendFoil": 6.57,
+      "trendFoil": 6.33,
       "lowFoil": 7
     },
     "9f7b3df5-721c-410f-8dec-5ce3bc4377c0": {
@@ -4349,14 +4349,14 @@
       "id": 922566,
       "trend": 0,
       "low": 4.45,
-      "trendFoil": 4.26,
+      "trendFoil": 4.17,
       "lowFoil": 4.45
     },
     "aa8dd968-405c-4e82-a6f5-722e1f00c490": {
       "id": 922566,
       "trend": 0,
       "low": 4.45,
-      "trendFoil": 4.26,
+      "trendFoil": 4.17,
       "lowFoil": 4.45
     },
     "34dd1e1b-5022-4858-91bc-1243ea7f4615": {
@@ -4376,16 +4376,16 @@
     "f997c534-5208-4c37-8aff-4f6587e606c2": {
       "id": 922567,
       "trend": 0,
-      "low": 7.9,
-      "trendFoil": 7.25,
-      "lowFoil": 7.9
+      "low": 7,
+      "trendFoil": 7.21,
+      "lowFoil": 7
     },
     "bf92e29e-162b-47b5-a416-f2ba389fc912": {
       "id": 922567,
       "trend": 0,
-      "low": 7.9,
-      "trendFoil": 7.25,
-      "lowFoil": 7.9
+      "low": 7,
+      "trendFoil": 7.21,
+      "lowFoil": 7
     },
     "86bc6f96-41d3-4639-b75b-25ae58202b3d": {
       "id": 922589,
@@ -4405,14 +4405,14 @@
       "id": 922568,
       "trend": 0,
       "low": 1.5,
-      "trendFoil": 1.49,
+      "trendFoil": 1.56,
       "lowFoil": 1.5
     },
     "3f8a1c0a-ebb1-46a7-a6d6-4331f0cee098": {
       "id": 922568,
       "trend": 0,
       "low": 1.5,
-      "trendFoil": 1.49,
+      "trendFoil": 1.56,
       "lowFoil": 1.5
     },
     "968eff55-5775-44c1-b5e0-7b1b9293763e": {
@@ -4433,14 +4433,14 @@
       "id": 922569,
       "trend": 0,
       "low": 3.5,
-      "trendFoil": 4.21,
+      "trendFoil": 4.19,
       "lowFoil": 3.5
     },
     "5f456afc-0bf1-4675-bee5-1d4bfb72034b": {
       "id": 922569,
       "trend": 0,
       "low": 3.5,
-      "trendFoil": 4.21,
+      "trendFoil": 4.19,
       "lowFoil": 3.5
     },
     "8c0cd775-71b6-43f9-af49-1d41386eb1ee": {
@@ -4461,42 +4461,42 @@
       "id": 922570,
       "trend": 0,
       "low": 3.99,
-      "trendFoil": 3.69,
+      "trendFoil": 3.7,
       "lowFoil": 3.99
     },
     "c740f0b7-858c-4792-862d-7dd54372cfff": {
       "id": 922570,
       "trend": 0,
       "low": 3.99,
-      "trendFoil": 3.69,
+      "trendFoil": 3.7,
       "lowFoil": 3.99
     },
     "c89b85cb-aa23-4fa6-b093-aad81bde74a4": {
       "id": 922593,
       "trend": 0,
-      "low": 25.5,
+      "low": 24.99,
       "trendFoil": 26.24,
-      "lowFoil": 25.5
+      "lowFoil": 24.99
     },
     "627659e9-5298-466f-8cc2-97caaed5ab48": {
       "id": 922593,
       "trend": 0,
-      "low": 25.5,
+      "low": 24.99,
       "trendFoil": 26.24,
-      "lowFoil": 25.5
+      "lowFoil": 24.99
     },
     "7757b045-4ccf-432b-b412-c82a44ee3adc": {
       "id": 922571,
       "trend": 0,
       "low": 0.99,
-      "trendFoil": 0.57,
+      "trendFoil": 0.56,
       "lowFoil": 0.99
     },
     "221a8a1f-77bc-42f4-b044-a3fb09965805": {
       "id": 922571,
       "trend": 0,
       "low": 0.99,
-      "trendFoil": 0.57,
+      "trendFoil": 0.56,
       "lowFoil": 0.99
     },
     "36d849b2-3d3a-4113-bc69-214a8a91e6d6": {
@@ -4517,14 +4517,14 @@
       "id": 922573,
       "trend": 0,
       "low": 5.5,
-      "trendFoil": 6.71,
+      "trendFoil": 6.53,
       "lowFoil": 5.5
     },
     "bb84e7b0-0a5d-41c5-b60c-56d670777fc6": {
       "id": 922573,
       "trend": 0,
       "low": 5.5,
-      "trendFoil": 6.71,
+      "trendFoil": 6.53,
       "lowFoil": 5.5
     },
     "6121b4c1-b899-4c69-a7d6-674bb6889e29": {
@@ -4545,14 +4545,14 @@
       "id": 922574,
       "trend": 0,
       "low": 1.5,
-      "trendFoil": 1.78,
+      "trendFoil": 1.59,
       "lowFoil": 1.5
     },
     "1b15e610-8f48-46f0-8708-5104134e966b": {
       "id": 922574,
       "trend": 0,
       "low": 1.5,
-      "trendFoil": 1.78,
+      "trendFoil": 1.59,
       "lowFoil": 1.5
     },
     "aea6c98e-6bc5-4912-b7d8-a6558fde5eaf": {
@@ -4573,14 +4573,14 @@
       "id": 922575,
       "trend": 0,
       "low": 0.99,
-      "trendFoil": 1.19,
+      "trendFoil": 0.89,
       "lowFoil": 0.99
     },
     "6728f922-a514-4f15-991b-27ba0e17951f": {
       "id": 922575,
       "trend": 0,
       "low": 0.99,
-      "trendFoil": 1.19,
+      "trendFoil": 0.89,
       "lowFoil": 0.99
     },
     "1f3e50a4-54ea-4e77-9ef3-0ceeb38d0278": {
@@ -4601,56 +4601,56 @@
       "id": 922577,
       "trend": 0,
       "low": 2.9,
-      "trendFoil": 2.35,
+      "trendFoil": 2.3,
       "lowFoil": 2.9
     },
     "c0a8e28f-7f0c-4631-ad73-2219ab851160": {
       "id": 922577,
       "trend": 0,
       "low": 2.9,
-      "trendFoil": 2.35,
+      "trendFoil": 2.3,
       "lowFoil": 2.9
     },
     "317331e6-55bd-4c4d-9f50-700601f53db2": {
       "id": 922599,
       "trend": 0,
-      "low": 13,
+      "low": 12.99,
       "trendFoil": 12.58,
-      "lowFoil": 13
+      "lowFoil": 12.99
     },
     "5d923604-b3a1-4632-b5df-14dadb95caa5": {
       "id": 922599,
       "trend": 0,
-      "low": 13,
+      "low": 12.99,
       "trendFoil": 12.58,
-      "lowFoil": 13
+      "lowFoil": 12.99
     },
     "5cc2112c-10b6-4491-963d-8b517244aaee": {
       "id": 922603,
       "trend": 0,
       "low": 2,
-      "trendFoil": 2.65,
+      "trendFoil": 2.56,
       "lowFoil": 2
     },
     "0bb3e3d1-accf-4e8f-9e93-2d4c5c86168e": {
       "id": 922603,
       "trend": 0,
       "low": 2,
-      "trendFoil": 2.65,
+      "trendFoil": 2.56,
       "lowFoil": 2
     },
     "70ef0b79-d569-4a62-bdbc-e02c616f8b98": {
       "id": 922578,
       "trend": 0,
       "low": 1.99,
-      "trendFoil": 2.05,
+      "trendFoil": 1.94,
       "lowFoil": 1.99
     },
     "a96d4bb7-b498-4371-9558-e423be933064": {
       "id": 922578,
       "trend": 0,
       "low": 1.99,
-      "trendFoil": 2.05,
+      "trendFoil": 1.94,
       "lowFoil": 1.99
     },
     "779c63a5-cec1-47b0-a96e-51369a0ba186": {
@@ -4671,42 +4671,42 @@
       "id": 922579,
       "trend": 0,
       "low": 1,
-      "trendFoil": 1.74,
+      "trendFoil": 1.63,
       "lowFoil": 1
     },
     "fc2e2d9b-f9ad-4017-b570-9775285dcaed": {
       "id": 922579,
       "trend": 0,
       "low": 1,
-      "trendFoil": 1.74,
+      "trendFoil": 1.63,
       "lowFoil": 1
     },
     "fbe9274d-e4c4-415f-9914-0fbd5985c0b3": {
       "id": 922601,
       "trend": 0,
-      "low": 19,
+      "low": 18.99,
       "trendFoil": 16.5,
-      "lowFoil": 19
+      "lowFoil": 18.99
     },
     "5dea5d8a-4fc5-4598-8e3c-b21d0ef9d85d": {
       "id": 922601,
       "trend": 0,
-      "low": 19,
+      "low": 18.99,
       "trendFoil": 16.5,
-      "lowFoil": 19
+      "lowFoil": 18.99
     },
     "2267884a-40c8-49ff-952b-90ec1b977179": {
       "id": 922581,
       "trend": 0,
       "low": 3.5,
-      "trendFoil": 3.67,
+      "trendFoil": 3.57,
       "lowFoil": 3.5
     },
     "d8b393db-c317-4cb0-bec4-2d5327ce3e37": {
       "id": 922581,
       "trend": 0,
       "low": 3.5,
-      "trendFoil": 3.67,
+      "trendFoil": 3.57,
       "lowFoil": 3.5
     },
     "575138c0-4eae-4d61-abf7-028557a884c8": {
@@ -4725,54 +4725,54 @@
     },
     "a9eb38f2-fe64-47c5-9938-9b6ecb01c913": {
       "id": 922604,
-      "trend": 1.63,
+      "trend": 1.38,
       "low": 2
     },
     "4917aef2-61e8-4208-9ff3-f51903c09494": {
       "id": 922604,
-      "trend": 1.63,
+      "trend": 1.38,
       "low": 2
     },
     "6f8d1015-dd5d-49c4-9620-6b3b0c7ee82a": {
       "id": 922606,
       "trend": 0,
       "low": 17,
-      "trendFoil": 9.94,
+      "trendFoil": 10.27,
       "lowFoil": 17
     },
     "57e0fbcf-59b2-405a-b35f-30b101e8e9a0": {
       "id": 922606,
       "trend": 0,
       "low": 17,
-      "trendFoil": 9.94,
+      "trendFoil": 10.27,
       "lowFoil": 17
     },
     "36d42759-0199-47f0-835b-ee6616842e49": {
       "id": 922609,
       "trend": 0,
-      "low": 14,
+      "low": 16,
       "trendFoil": 10.25,
-      "lowFoil": 14
+      "lowFoil": 16
     },
     "4e8061a5-646b-46e5-be0d-f74af37259f1": {
       "id": 922609,
       "trend": 0,
-      "low": 14,
+      "low": 16,
       "trendFoil": 10.25,
-      "lowFoil": 14
+      "lowFoil": 16
     },
     "2a0fa3c6-f259-49ad-88a2-843713712ccd": {
       "id": 922605,
       "trend": 0,
       "low": 13,
-      "trendFoil": 9.64,
+      "trendFoil": 9.5,
       "lowFoil": 13
     },
     "926893b9-9214-4db7-bf21-f6bfd7b59bdb": {
       "id": 922605,
       "trend": 0,
       "low": 13,
-      "trendFoil": 9.64,
+      "trendFoil": 9.5,
       "lowFoil": 13
     },
     "b2d8aa5e-0d41-4c9e-b736-9d61e8153651": {
@@ -4828,8 +4828,8 @@
     },
     "a0d5fd79-b00b-408d-89c5-ff8721da568c": {
       "id": 928507,
-      "low": 75,
-      "lowFoil": 75
+      "low": 74.99,
+      "lowFoil": 74.99
     },
     "959451ee-79cc-4caa-97bd-cbb3e5f1a70a": {
       "id": 928511
@@ -4839,8 +4839,8 @@
     },
     "167ad190-3e97-44bf-bda9-5272774d4025": {
       "id": 928516,
-      "low": 850,
-      "lowFoil": 850
+      "low": 700,
+      "lowFoil": 700
     },
     "b7ae9f99-d205-4330-b90d-c7d89313274a": {
       "id": 928521
@@ -4871,12 +4871,12 @@
     },
     "8ed5d5d5-92b6-4f25-b7aa-fa9bee7948d6": {
       "id": 928514,
-      "low": 150
+      "low": 120
     },
     "b2240e25-e4ff-4992-9455-8a56bdbbcdb8": {
       "id": 928518,
-      "low": 350,
-      "lowFoil": 350
+      "low": 260,
+      "lowFoil": 260
     },
     "4399e640-6e66-4c0b-b0f5-bb68d26e0e3f": {
       "id": 928523
@@ -4889,7 +4889,7 @@
     },
     "ffef2e56-444f-4b37-83a1-10a1a4be38fb": {
       "id": 928515,
-      "low": 175
+      "low": 174.99
     },
     "acdef65d-d889-4321-9b97-961a4b05d481": {
       "id": 928519
@@ -5122,14 +5122,14 @@
       "id": 920528,
       "trend": 0,
       "low": 19.99,
-      "trendFoil": 38.98,
+      "trendFoil": 38.35,
       "lowFoil": 19.99
     },
     "71a35836-e604-4d98-ab56-58bfb4581033": {
       "id": 904772,
       "trend": 0,
       "low": 120,
-      "trendFoil": 144.1,
+      "trendFoil": 142.99,
       "lowFoil": 120
     }
   }
