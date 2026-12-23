@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:06:23.000Z",
+  "updatedAt": "2026-12-22T20:05:36.000Z",
   "source": "TCGplayer via TCGCSV",
   "products": {
     "6b360e67-f215-4f28-8532-c190bee07c70": {
@@ -22,62 +22,62 @@
     },
     "f509ebd8-c8b7-4a22-8922-2d71c6df0b6f": {
       "id": 715194,
-      "marketFoil": 6.42,
-      "lowFoil": 4.9
+      "marketFoil": 6.28,
+      "lowFoil": 4.41
     },
     "fb1b4f07-a39f-461b-a7e3-92fe886f87be": {
       "id": 715194,
-      "marketFoil": 6.42,
-      "lowFoil": 4.9
+      "marketFoil": 6.28,
+      "lowFoil": 4.41
     },
     "e4e17d32-3ec4-4c74-927c-fd0911b86e72": {
       "id": 715195,
-      "marketFoil": 8.86,
+      "marketFoil": 8.81,
       "lowFoil": 7.24
     },
     "483be286-3715-4e5b-a9cb-6299a39ef2b5": {
       "id": 715195,
-      "marketFoil": 8.86,
+      "marketFoil": 8.81,
       "lowFoil": 7.24
     },
     "77e482f2-6090-47e9-9d03-be28417cb1cb": {
       "id": 715196,
-      "marketFoil": 2.59,
-      "lowFoil": 2.49
+      "marketFoil": 2.56,
+      "lowFoil": 2.43
     },
     "497dca45-581d-4507-a780-4d3f97531df1": {
       "id": 715196,
-      "marketFoil": 2.59,
-      "lowFoil": 2.49
+      "marketFoil": 2.56,
+      "lowFoil": 2.43
     },
     "1b6e44dd-d6e7-46eb-a5e5-24c38eed888b": {
       "id": 715197,
-      "marketFoil": 2.79,
-      "lowFoil": 2.49
+      "marketFoil": 2.76,
+      "lowFoil": 2.24
     },
     "e97ed28b-c4c7-4d21-a11e-057ae5cb43c1": {
       "id": 715197,
-      "marketFoil": 2.79,
-      "lowFoil": 2.49
+      "marketFoil": 2.76,
+      "lowFoil": 2.24
     },
     "c9ceb0e7-c803-45d1-8da1-8c85c3b2e7e8": {
       "id": 715198,
-      "marketFoil": 6.37,
+      "marketFoil": 6.39,
       "lowFoil": 4.5
     },
     "14eb3f3d-c53c-47ca-a222-40e3680edeea": {
       "id": 715198,
-      "marketFoil": 6.37,
+      "marketFoil": 6.39,
       "lowFoil": 4.5
     },
     "dc7bb3cf-1005-4584-ad7a-447f0ccf07bf": {
       "id": 715199,
-      "marketFoil": 1.93,
+      "marketFoil": 1.95,
       "lowFoil": 1.49
     },
     "be95c7f4-4a0f-4a96-80d8-03db7c809f74": {
       "id": 715199,
-      "marketFoil": 1.93,
+      "marketFoil": 1.95,
       "lowFoil": 1.49
     },
     "f70b75b5-aa2f-4c2d-b8c3-01fcb2a670ec": {
@@ -138,23 +138,23 @@
     },
     "087c30c2-1a7d-423e-b2f3-a7e1e8cfca12": {
       "id": 715225,
-      "market": 0.18,
+      "market": 0.19,
       "low": 0.18
     },
     "eb57cfca-7635-451c-8d4e-30d0067acbfe": {
       "id": 715225,
-      "market": 0.18,
+      "market": 0.19,
       "low": 0.18
     },
     "0e0e7e20-eaf3-4dea-a177-cb54e01ffec6": {
       "id": 715226,
       "market": 0.42,
-      "low": 0.41
+      "low": 0.4
     },
     "7329d165-bd9e-41fd-aaac-38f81a629ec3": {
       "id": 715226,
       "market": 0.42,
-      "low": 0.41
+      "low": 0.4
     },
     "301b47dd-eab3-4648-aece-bc071b87dcd1": {
       "id": 715227,
@@ -184,23 +184,23 @@
     },
     "2ba68619-7050-44c5-b0ce-b32d48b8f40f": {
       "id": 715230,
-      "marketFoil": 4.82,
+      "marketFoil": 4.78,
       "lowFoil": 3.89
     },
     "6f154367-d0cb-4650-9d31-d87193f32bfc": {
       "id": 715230,
-      "marketFoil": 4.82,
+      "marketFoil": 4.78,
       "lowFoil": 3.89
     },
     "6ac7adce-01af-4b5b-956b-698eda0bed14": {
       "id": 715231,
       "marketFoil": 4.27,
-      "lowFoil": 4.13
+      "lowFoil": 4.06
     },
     "c5376289-9470-4a11-9f67-def96fb5f6f5": {
       "id": 715231,
       "marketFoil": 4.27,
-      "lowFoil": 4.13
+      "lowFoil": 4.06
     },
     "0ce87466-8869-484f-bd4c-5094fdfc6dbc": {
       "id": 715232,
@@ -232,13 +232,13 @@
     },
     "42e03e7a-923d-4f2b-8d79-191e69873947": {
       "id": 715235,
-      "market": 8.49,
-      "low": 8
+      "market": 8.53,
+      "low": 8.09
     },
     "7f136179-5ad1-4990-872c-be989b77d61b": {
       "id": 715235,
-      "market": 8.49,
-      "low": 8
+      "market": 8.53,
+      "low": 8.09
     },
     "3b69e0c7-418c-4000-b6f4-f9584bc541e3": {
       "id": 715236,
@@ -275,16 +275,16 @@
     },
     "71a35836-e604-4d98-ab56-58bfb4581033": {
       "id": 715251,
-      "marketFoil": 205.12,
-      "lowFoil": 199.99
+      "marketFoil": 205.24,
+      "lowFoil": 204.95
     },
     "f625d2ac-3007-48f4-82b3-b521fc11a172": {
       "id": 715255
     },
     "17517c74-9e61-423a-9d65-c7f4b56af29a": {
       "id": 719653,
-      "marketFoil": 31.06,
-      "lowFoil": 24
+      "marketFoil": 30.34,
+      "lowFoil": 23
     },
     "9b4231da-b5e9-44ee-9de9-75ba6a6e6de6": {
       "id": 739093
@@ -294,22 +294,22 @@
     },
     "7d539173-4022-402e-a9f4-100338935fd2": {
       "id": 715265,
-      "marketFoil": 2.63,
+      "marketFoil": 2.67,
       "lowFoil": 1.9
     },
     "b243251d-b8a9-4af3-8d42-ce800c2b27b4": {
       "id": 715265,
-      "marketFoil": 2.63,
+      "marketFoil": 2.67,
       "lowFoil": 1.9
     },
     "e2f38541-ecc9-41dc-ae15-164171391bff": {
       "id": 715266,
-      "market": 12.35,
+      "market": 12.78,
       "low": 15.9
     },
     "e3b8a9e8-5bed-4449-9738-c824db504be7": {
       "id": 715266,
-      "market": 12.35,
+      "market": 12.78,
       "low": 15.9
     },
     "364ef4ac-8b0c-48b1-8cf2-454477abc452": {
@@ -335,12 +335,12 @@
     "b7d9313c-f2a4-40c0-85ed-81adb7653125": {
       "id": 715269,
       "market": 0.43,
-      "low": 0.39
+      "low": 0.35
     },
     "cb03d048-2691-421d-9654-e20ffed0592b": {
       "id": 715269,
       "market": 0.43,
-      "low": 0.39
+      "low": 0.35
     },
     "46ddb436-ea2f-4c7f-b9b4-7987835c9cce": {
       "id": 715270,
@@ -392,22 +392,22 @@
     },
     "a33d3324-fe48-4a9f-80a8-8545a0a4727f": {
       "id": 715275,
-      "marketFoil": 8.75,
+      "marketFoil": 8.18,
       "lowFoil": 3.67
     },
     "1d5a2d7d-a372-409c-9e29-22124525f29a": {
       "id": 715275,
-      "marketFoil": 8.75,
+      "marketFoil": 8.18,
       "lowFoil": 3.67
     },
     "4a5591f9-743e-4186-8deb-560971bb3f82": {
       "id": 715276,
-      "marketFoil": 2.33,
+      "marketFoil": 2.3,
       "lowFoil": 1.8
     },
     "98a296a5-1dac-4475-b401-ae3e0e18234a": {
       "id": 715276,
-      "marketFoil": 2.33,
+      "marketFoil": 2.3,
       "lowFoil": 1.8
     },
     "8092ff00-bff0-4a33-98e1-1fa33adabb8d": {
@@ -432,12 +432,12 @@
     },
     "5f0d9dac-2547-4ecb-896e-0c603968422a": {
       "id": 715279,
-      "market": 3.49,
+      "market": 3.47,
       "low": 2.99
     },
     "695a0906-3118-4ca5-a241-4eea0ed6f7cf": {
       "id": 715279,
-      "market": 3.49,
+      "market": 3.47,
       "low": 2.99
     },
     "b6295362-bd30-4b91-8755-738938cf839b": {
@@ -512,42 +512,42 @@
     },
     "a9c1137e-2e33-4293-9dcc-9351c9a0bbee": {
       "id": 715007,
-      "marketFoil": 0.61,
+      "marketFoil": 0.56,
       "lowFoil": 0.38
     },
     "e8a372eb-313d-43a0-a972-cf742a97baef": {
       "id": 715007,
-      "marketFoil": 0.61,
+      "marketFoil": 0.56,
       "lowFoil": 0.38
     },
     "d23e322f-ad60-431d-b33e-1e8a813248ff": {
       "id": 715008,
-      "marketFoil": 0.64,
+      "marketFoil": 0.54,
       "lowFoil": 0.47
     },
     "d1f3d458-0bc4-4576-aa5d-2c1483986dbf": {
       "id": 715008,
-      "marketFoil": 0.64,
+      "marketFoil": 0.54,
       "lowFoil": 0.47
     },
     "535df2a9-d2af-463c-85dd-dafe67cab8fb": {
       "id": 715009,
-      "market": 0.13,
+      "market": 0.15,
       "low": 0.05
     },
     "74de7cb7-9e89-4525-8cd9-c3413579b78c": {
       "id": 715009,
-      "market": 0.13,
+      "market": 0.15,
       "low": 0.05
     },
     "d53925ee-df55-4b71-8ca0-13ec3ede2076": {
       "id": 715010,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.05
     },
     "7e659a32-b06f-49a2-ac4d-cb6e146ac426": {
       "id": 715010,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.05
     },
     "d1a3c0e0-e0e7-418d-afb4-e6e43400c42e": {
@@ -572,13 +572,13 @@
     },
     "cb23a651-dd1d-48f8-aca3-8d33fef79fdd": {
       "id": 715013,
-      "marketFoil": 0.61,
-      "lowFoil": 0.28
+      "marketFoil": 0.51,
+      "lowFoil": 0.25
     },
     "6717efc6-00fa-4c74-b3d5-c1cbb81b63a3": {
       "id": 715013,
-      "marketFoil": 0.61,
-      "lowFoil": 0.28
+      "marketFoil": 0.51,
+      "lowFoil": 0.25
     },
     "7514dd38-6e2d-43dd-9715-6b3a32615382": {
       "id": 715014,
@@ -592,23 +592,23 @@
     },
     "f274789d-69f2-4acf-a511-f728c67d1a13": {
       "id": 715015,
-      "market": 0.08,
+      "market": 0.09,
       "low": 0.03
     },
     "cd1dafa4-e995-4035-81c8-cd516c6348dc": {
       "id": 715015,
-      "market": 0.08,
+      "market": 0.09,
       "low": 0.03
     },
     "d2da65d5-fdaf-44f4-a692-a5672d2c1cca": {
       "id": 715016,
       "market": 0.08,
-      "low": 0.01
+      "low": 0.02
     },
     "5f83de86-7aae-4f82-9372-28b264126a40": {
       "id": 715016,
       "market": 0.08,
-      "low": 0.01
+      "low": 0.02
     },
     "a195323a-e29e-4c05-8e6c-7f1638c8264c": {
       "id": 715017,
@@ -642,12 +642,12 @@
     },
     "4b5dc479-0db1-46dd-859f-e7dc34d50f03": {
       "id": 715020,
-      "marketFoil": 0.13,
+      "marketFoil": 0.15,
       "lowFoil": 0.01
     },
     "db3842de-7a48-4214-a82e-f2541065fbd9": {
       "id": 715020,
-      "marketFoil": 0.13,
+      "marketFoil": 0.15,
       "lowFoil": 0.01
     },
     "36128749-4cb1-440d-b4de-4fd463cc2f5c": {
@@ -672,12 +672,12 @@
     },
     "3f0319b8-e315-4e71-85b7-147a5b8ceba5": {
       "id": 715023,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.04
     },
     "9106b459-4bfe-43f0-8ec5-6b58d9c227ba": {
       "id": 715023,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.04
     },
     "80dcc139-d31d-4b89-86ff-cdbdd2664953": {
@@ -732,12 +732,12 @@
     },
     "5b9cdefa-29f4-4a3a-a426-eea46302ef60": {
       "id": 715029,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.05
     },
     "786a7d0a-7c6a-4674-ab25-e4e8a44513ca": {
       "id": 715029,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.05
     },
     "bec995b7-b76b-4605-9c36-3d7697cdd4f5": {
@@ -752,13 +752,13 @@
     },
     "9a298f42-3a9f-4510-b2fd-9cf1b34ade27": {
       "id": 715031,
-      "marketFoil": 0.18,
-      "lowFoil": 0.05
+      "marketFoil": 0.19,
+      "lowFoil": 0.08
     },
     "b252fb71-5adf-40d7-98a7-5199b453427a": {
       "id": 715031,
-      "marketFoil": 0.18,
-      "lowFoil": 0.05
+      "marketFoil": 0.19,
+      "lowFoil": 0.08
     },
     "aaac486c-dbfd-4137-b373-24a2df29522c": {
       "id": 715032,
@@ -832,12 +832,12 @@
     },
     "91f9d30c-f74d-4be4-8505-52f05d309c92": {
       "id": 715039,
-      "market": 0.07,
+      "market": 0.08,
       "low": 0.01
     },
     "6caf9713-bda8-4f1a-a7b0-af53374b7300": {
       "id": 715039,
-      "market": 0.07,
+      "market": 0.08,
       "low": 0.01
     },
     "7751b719-978b-44b1-a82f-b2881d3a416e": {
@@ -862,23 +862,23 @@
     },
     "e1959b9e-d32d-43be-94c3-a595809e0c28": {
       "id": 715042,
-      "market": 0.14,
+      "market": 0.15,
       "low": 0.05
     },
     "f6a5ea4d-32d6-438d-b14b-83a743d90244": {
       "id": 715042,
-      "market": 0.14,
+      "market": 0.15,
       "low": 0.05
     },
     "0f6e52f0-511f-4ae9-a380-5e718b26e58a": {
       "id": 715043,
       "marketFoil": 0.26,
-      "lowFoil": 0.05
+      "lowFoil": 0.1
     },
     "f90ac948-1be9-48eb-bfe5-3e881bc82472": {
       "id": 715043,
       "marketFoil": 0.26,
-      "lowFoil": 0.05
+      "lowFoil": 0.1
     },
     "efc5dfdd-f393-4bbe-a7bc-ac959ba1e6bc": {
       "id": 715044,
@@ -902,12 +902,12 @@
     },
     "2c4a77e8-0fda-4ec1-9519-1d15e0f172b3": {
       "id": 715046,
-      "marketFoil": 0.59,
+      "marketFoil": 0.57,
       "lowFoil": 0.4
     },
     "ddd811ff-4965-455b-92c8-31f8eff14c28": {
       "id": 715046,
-      "marketFoil": 0.59,
+      "marketFoil": 0.57,
       "lowFoil": 0.4
     },
     "7386d22f-1065-4043-a6c4-9cee6256fe8a": {
@@ -932,22 +932,22 @@
     },
     "9103b5db-bf95-4385-8941-308cb0353c9a": {
       "id": 715049,
-      "market": 0.11,
-      "low": 0.05
+      "market": 0.12,
+      "low": 0.08
     },
     "7aa164ad-6d15-4177-862d-77c44662eda0": {
       "id": 715049,
-      "market": 0.11,
-      "low": 0.05
+      "market": 0.12,
+      "low": 0.08
     },
     "8e2f2d0c-0e92-4744-a510-a9c7ac371d81": {
       "id": 715050,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.05
     },
     "8d288aa9-ab90-4d02-9ea0-a7a94b60953d": {
       "id": 715050,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.05
     },
     "9f61ebda-53fd-4b23-8383-d0e0bd32b847": {
@@ -962,12 +962,12 @@
     },
     "12d44604-ad7b-4e82-b517-9edb0be44427": {
       "id": 715052,
-      "marketFoil": 2.04,
+      "marketFoil": 1.93,
       "lowFoil": 1.49
     },
     "cde99261-b242-4a30-acd3-74081653154a": {
       "id": 715052,
-      "marketFoil": 2.04,
+      "marketFoil": 1.93,
       "lowFoil": 1.49
     },
     "30619097-d9d7-42fe-bf4c-cd4ae822792d": {
@@ -982,43 +982,43 @@
     },
     "14ab188f-2ce3-4790-8823-5a352371ff1f": {
       "id": 715054,
-      "marketFoil": 13.32,
-      "lowFoil": 12.98
+      "marketFoil": 13.26,
+      "lowFoil": 12
     },
     "5fcbe583-4a7e-4024-b6ad-e52a147d2c52": {
       "id": 715054,
-      "marketFoil": 13.32,
-      "lowFoil": 12.98
+      "marketFoil": 13.26,
+      "lowFoil": 12
     },
     "a8a7d286-0c66-4f01-aca7-45570474d9e4": {
       "id": 715055,
-      "marketFoil": 10.56,
+      "marketFoil": 10.33,
       "lowFoil": 9.5
     },
     "7f03795b-029a-4347-a685-d67dcd879a93": {
       "id": 715055,
-      "marketFoil": 10.56,
+      "marketFoil": 10.33,
       "lowFoil": 9.5
     },
     "8d0ad645-ac9a-4ecb-93d0-4c2061a4c477": {
       "id": 715056,
-      "marketFoil": 0.59,
+      "marketFoil": 0.56,
       "lowFoil": 0.24
     },
     "4ea89508-1831-4e21-b4b0-b61771722686": {
       "id": 715056,
-      "marketFoil": 0.59,
+      "marketFoil": 0.56,
       "lowFoil": 0.24
     },
     "dcfe8370-9abf-4395-b50b-efea505609ba": {
       "id": 715057,
-      "marketFoil": 3.11,
-      "lowFoil": 2.17
+      "marketFoil": 3.09,
+      "lowFoil": 2.16
     },
     "ebae29cb-45b3-4f85-8903-67d98da06b00": {
       "id": 715057,
-      "marketFoil": 3.11,
-      "lowFoil": 2.17
+      "marketFoil": 3.09,
+      "lowFoil": 2.16
     },
     "e54e06c0-3f9c-412a-8dea-942eebecd687": {
       "id": 715058,
@@ -1103,21 +1103,21 @@
     "43e5568f-a609-4eff-8502-e81ba9134d2c": {
       "id": 715066,
       "market": 0.1,
-      "low": 0.05
+      "low": 0.06
     },
     "01f06404-470d-42c1-b6a7-cdaf884f7b04": {
       "id": 715066,
       "market": 0.1,
-      "low": 0.05
+      "low": 0.06
     },
     "8a7131eb-e1dd-46d6-84f6-2de315aee975": {
       "id": 715067,
-      "market": 0.11,
+      "market": 0.12,
       "low": 0.04
     },
     "678c7411-d629-43b5-924e-fb91eb44a3cf": {
       "id": 715067,
-      "market": 0.11,
+      "market": 0.12,
       "low": 0.04
     },
     "219b7a29-0f8b-4750-bc46-0f39eec6721b": {
@@ -1132,12 +1132,12 @@
     },
     "7ffa8ba4-f187-4ba0-a719-fa8ebf45a03b": {
       "id": 715069,
-      "market": 0.13,
+      "market": 0.15,
       "low": 0.06
     },
     "776e4925-c3fe-4486-889b-47508bfe2281": {
       "id": 715069,
-      "market": 0.13,
+      "market": 0.15,
       "low": 0.06
     },
     "f1fa787d-e936-42a8-b42f-14999e722793": {
@@ -1152,22 +1152,22 @@
     },
     "060f0c56-cbb7-45fd-a0cd-9c7b9d0f8103": {
       "id": 715071,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.05
     },
     "ead2defb-8fe6-4c02-a3dd-c9294c12d0ab": {
       "id": 715071,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.05
     },
     "22b276f4-7cf6-4b14-a220-8368a0839287": {
       "id": 715072,
-      "market": 0.11,
+      "market": 0.12,
       "low": 0.05
     },
     "d19ac8c6-3520-40cb-80f6-e60066362b7d": {
       "id": 715072,
-      "market": 0.11,
+      "market": 0.12,
       "low": 0.05
     },
     "47f55164-e5da-494e-9d55-02bd0b7f97c1": {
@@ -1192,12 +1192,12 @@
     },
     "5939771d-bdcc-4b42-aea4-376311189e93": {
       "id": 715075,
-      "marketFoil": 0.35,
+      "marketFoil": 0.33,
       "lowFoil": 0.25
     },
     "7f298e5f-61b5-489e-b24b-de1a3faeca3e": {
       "id": 715075,
-      "marketFoil": 0.35,
+      "marketFoil": 0.33,
       "lowFoil": 0.25
     },
     "17252514-02ba-4d0d-a9cc-3590cee528af": {
@@ -1212,12 +1212,12 @@
     },
     "50e8101a-3d0e-45ea-9444-22007f7f9cb0": {
       "id": 715077,
-      "market": 0.12,
+      "market": 0.13,
       "low": 0.05
     },
     "a3e0847f-773d-43a2-a028-a5584794c7bf": {
       "id": 715077,
-      "market": 0.12,
+      "market": 0.13,
       "low": 0.05
     },
     "3bd6767b-ef0c-47dd-9f47-d00112a74111": {
@@ -1253,31 +1253,31 @@
     "4bab255b-763a-4762-b5e2-430316526b8a": {
       "id": 715081,
       "market": 0.14,
-      "low": 0.05
+      "low": 0.08
     },
     "debdf811-97b9-48f1-9480-c5205aa26802": {
       "id": 715081,
       "market": 0.14,
-      "low": 0.05
+      "low": 0.08
     },
     "07f119d6-8fb2-4b23-9862-818a7e941010": {
       "id": 715082,
-      "market": 0.22,
+      "market": 0.19,
       "low": 0.05
     },
     "5ab4befe-a812-43ce-b2ff-0f4fea00be96": {
       "id": 715082,
-      "market": 0.22,
+      "market": 0.19,
       "low": 0.05
     },
     "70c7f11e-e41d-44f2-b5cd-e8568915d6ac": {
       "id": 715083,
-      "marketFoil": 0.26,
+      "marketFoil": 0.25,
       "lowFoil": 0.11
     },
     "1563fec7-3eaa-41af-be1f-514f4e86d692": {
       "id": 715083,
-      "marketFoil": 0.26,
+      "marketFoil": 0.25,
       "lowFoil": 0.11
     },
     "089df0e6-0000-4e6c-b6d3-d9119466b624": {
@@ -1312,13 +1312,13 @@
     },
     "336131d1-3bc8-4b39-b893-5fce9be8ce7f": {
       "id": 715087,
-      "marketFoil": 3.83,
-      "lowFoil": 2.99
+      "marketFoil": 3.87,
+      "lowFoil": 3.5
     },
     "809a9921-cc08-4fa8-a3b5-9559cdb82a07": {
       "id": 715087,
-      "marketFoil": 3.83,
-      "lowFoil": 2.99
+      "marketFoil": 3.87,
+      "lowFoil": 3.5
     },
     "b43f5006-7388-4189-81ff-343b5428305b": {
       "id": 715088,
@@ -1332,12 +1332,12 @@
     },
     "c7f0583f-2493-4e1f-9967-977bc0c6fa15": {
       "id": 715089,
-      "marketFoil": 0.35,
+      "marketFoil": 0.34,
       "lowFoil": 0.14
     },
     "dae6ee14-750c-4ccf-b5c5-adba5e5585e8": {
       "id": 715089,
-      "marketFoil": 0.35,
+      "marketFoil": 0.34,
       "lowFoil": 0.14
     },
     "6e4ee31b-82d1-421c-b658-ba3f79520365": {
@@ -1352,22 +1352,22 @@
     },
     "9231f9ff-1ba5-4c4f-bd78-70e0780b58e5": {
       "id": 715091,
-      "marketFoil": 3.73,
-      "lowFoil": 2.68
+      "marketFoil": 3.47,
+      "lowFoil": 2.73
     },
     "56e9657c-6f2c-4a72-9d8e-8e9e332117b1": {
       "id": 715091,
-      "marketFoil": 3.73,
-      "lowFoil": 2.68
+      "marketFoil": 3.47,
+      "lowFoil": 2.73
     },
     "8570122a-52aa-4a6b-8d72-4c8848df0f9b": {
       "id": 715092,
-      "market": 0.19,
+      "market": 0.18,
       "low": 0.08
     },
     "d5185d6b-61df-4c55-a280-116833182077": {
       "id": 715092,
-      "market": 0.19,
+      "market": 0.18,
       "low": 0.08
     },
     "0de81196-f1d3-4fd0-ae6a-062dae3f3f2c": {
@@ -1422,22 +1422,22 @@
     },
     "1ee3ba07-86b0-4309-be55-4b4698f700b8": {
       "id": 715098,
-      "market": 0.18,
+      "market": 0.16,
       "low": 0.05
     },
     "8353c7ca-7a05-4432-b8fb-bebbb6e56612": {
       "id": 715098,
-      "market": 0.18,
+      "market": 0.16,
       "low": 0.05
     },
     "ce570725-0de7-438a-a9c8-33074a7180ba": {
       "id": 715099,
-      "market": 0.15,
+      "market": 0.16,
       "low": 0.06
     },
     "2e1a90c8-5ac7-4518-8e07-f30737af150f": {
       "id": 715099,
-      "market": 0.15,
+      "market": 0.16,
       "low": 0.06
     },
     "5d795b32-9ad8-4c94-abd4-d01e389db389": {
@@ -1452,22 +1452,22 @@
     },
     "b3895f75-e147-49b0-a6d8-6fb35b356b2e": {
       "id": 715101,
-      "marketFoil": 0.58,
+      "marketFoil": 0.54,
       "lowFoil": 0.25
     },
     "ca4226eb-715f-4b3b-89a6-07a3208e3a90": {
       "id": 715101,
-      "marketFoil": 0.58,
+      "marketFoil": 0.54,
       "lowFoil": 0.25
     },
     "07aaea5c-5aef-466e-956a-2e68930669c0": {
       "id": 715102,
-      "market": 0.11,
+      "market": 0.12,
       "low": 0.05
     },
     "3179bbdd-9e91-49f0-898a-624f2a58f11e": {
       "id": 715102,
-      "market": 0.11,
+      "market": 0.12,
       "low": 0.05
     },
     "2dd7547d-5098-4082-a98b-f39a583a222f": {
@@ -1482,12 +1482,12 @@
     },
     "3193a6bd-3e99-4501-9c5c-8d5ea32c779c": {
       "id": 715104,
-      "marketFoil": 0.71,
+      "marketFoil": 0.67,
       "lowFoil": 0.49
     },
     "da689d07-a775-4c10-b3ae-5320feb56fea": {
       "id": 715104,
-      "marketFoil": 0.71,
+      "marketFoil": 0.67,
       "lowFoil": 0.49
     },
     "b749ce16-1b44-47d8-bce4-4fd373007a5c": {
@@ -1523,12 +1523,12 @@
     "5d987aa8-baed-45b2-986c-a21e04a53331": {
       "id": 715108,
       "market": 0.12,
-      "low": 0.05
+      "low": 0.07
     },
     "cb1f11b1-1b1c-48be-b1da-d1bfc1d4fa64": {
       "id": 715108,
       "market": 0.12,
-      "low": 0.05
+      "low": 0.07
     },
     "f452a0ca-3204-48d5-8565-ec746f27959b": {
       "id": 715109,
@@ -1552,12 +1552,12 @@
     },
     "2647f881-5a7e-4ffb-b231-6574dc531f43": {
       "id": 715111,
-      "marketFoil": 8.33,
+      "marketFoil": 7.91,
       "lowFoil": 6
     },
     "f1e5930a-987d-4b9b-b2f6-7e428df3c302": {
       "id": 715111,
-      "marketFoil": 8.33,
+      "marketFoil": 7.91,
       "lowFoil": 6
     },
     "11a8fed4-5401-4cfc-901b-ab9b5b94d0ab": {
@@ -1582,12 +1582,12 @@
     },
     "a7117b0f-74ab-44b5-87fb-de267d0f2164": {
       "id": 715114,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.02
     },
     "e5eb7010-8f5b-4243-8016-9e46fd19d5b5": {
       "id": 715114,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.02
     },
     "fcbb6d58-6666-4bd3-8ff0-64930fb0f422": {
@@ -1612,12 +1612,12 @@
     },
     "12f0398c-bcc3-4944-af72-ac2ae9f36761": {
       "id": 715117,
-      "market": 0.13,
+      "market": 0.12,
       "low": 0.05
     },
     "43e12ad7-f28e-4b1a-8abe-12307b0ace17": {
       "id": 715117,
-      "market": 0.13,
+      "market": 0.12,
       "low": 0.05
     },
     "1c053198-187e-49ab-a9e0-0661b4c3b337": {
@@ -1632,12 +1632,12 @@
     },
     "4277845b-1209-46df-8353-8fd36f56148a": {
       "id": 715119,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.05
     },
     "644e32d2-ad34-4daa-82e3-fcb3e9f20af7": {
       "id": 715119,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.05
     },
     "e2e3d98d-0159-4a79-b543-e37264f23118": {
@@ -1652,12 +1652,12 @@
     },
     "bc1401d4-5b9b-495a-853e-0a22a11f6f4c": {
       "id": 715121,
-      "market": 0.18,
+      "market": 0.19,
       "low": 0.1
     },
     "53fef136-7d0c-411f-9da6-df87330c69e1": {
       "id": 715121,
-      "market": 0.18,
+      "market": 0.19,
       "low": 0.1
     },
     "576f82ff-3c4d-4637-aa91-2773de43bbc8": {
@@ -1682,12 +1682,12 @@
     },
     "38d14168-c182-4a34-a3b2-1b8380ab6635": {
       "id": 715124,
-      "marketFoil": 2.08,
+      "marketFoil": 2,
       "lowFoil": 1.87
     },
     "76c60422-074b-45e0-95a9-f64ebe2c86fe": {
       "id": 715124,
-      "marketFoil": 2.08,
+      "marketFoil": 2,
       "lowFoil": 1.87
     },
     "573a88e9-ac01-4402-8e3d-2420dc4ca949": {
@@ -1702,13 +1702,13 @@
     },
     "15920617-a06f-4302-9dfb-c85d3470c7eb": {
       "id": 715126,
-      "marketFoil": 4.88,
-      "lowFoil": 4.5
+      "marketFoil": 5.34,
+      "lowFoil": 3.18
     },
     "7b7ad582-cc40-4d20-899e-2aaec1eddc72": {
       "id": 715126,
-      "marketFoil": 4.88,
-      "lowFoil": 4.5
+      "marketFoil": 5.34,
+      "lowFoil": 3.18
     },
     "0d6c1f36-628b-4631-a96d-2000f6fb054e": {
       "id": 715128,
@@ -1722,12 +1722,12 @@
     },
     "70a2a18e-05c2-4a49-9236-e33b2c9819a5": {
       "id": 715129,
-      "market": 0.11,
+      "market": 0.13,
       "low": 0.03
     },
     "e4eab126-18da-4bc7-bacc-60a87697410c": {
       "id": 715129,
-      "market": 0.11,
+      "market": 0.13,
       "low": 0.03
     },
     "28267ce7-17dc-42c4-b8c4-4235a7f3c3df": {
@@ -1752,13 +1752,13 @@
     },
     "c1747b7d-de5c-43eb-a4ed-b632f1861712": {
       "id": 715132,
-      "marketFoil": 0.62,
-      "lowFoil": 0.26
+      "marketFoil": 0.55,
+      "lowFoil": 0.25
     },
     "bcef1f08-e492-48ef-9411-18608f86512c": {
       "id": 715132,
-      "marketFoil": 0.62,
-      "lowFoil": 0.26
+      "marketFoil": 0.55,
+      "lowFoil": 0.25
     },
     "3fc63c58-5954-4744-a5af-047bfc5cb159": {
       "id": 715133,
@@ -1773,12 +1773,12 @@
     "c2d0e2a7-470f-4498-b6d5-5df1e3ecc3ef": {
       "id": 715134,
       "marketFoil": 0.2,
-      "lowFoil": 0.05
+      "lowFoil": 0.1
     },
     "635e8f5e-6ece-44ad-af27-0f36fef34f22": {
       "id": 715134,
       "marketFoil": 0.2,
-      "lowFoil": 0.05
+      "lowFoil": 0.1
     },
     "67b82386-5cb0-4ae7-b940-ac0d982b773c": {
       "id": 715135,
@@ -1802,12 +1802,12 @@
     },
     "2285cd3a-7010-4ba4-b23a-ba40aba296f9": {
       "id": 715137,
-      "marketFoil": 0.78,
+      "marketFoil": 0.77,
       "lowFoil": 0.72
     },
     "cd6a4ee0-6bf2-443e-a9d7-5205eabaa68c": {
       "id": 715137,
-      "marketFoil": 0.78,
+      "marketFoil": 0.77,
       "lowFoil": 0.72
     },
     "4eca7fcd-85c1-43d0-8a07-4227312ab0db": {
@@ -1852,12 +1852,12 @@
     },
     "54f0308f-8fb2-4861-a414-c15ca24426c3": {
       "id": 715142,
-      "market": 0.13,
+      "market": 0.12,
       "low": 0.05
     },
     "825a3235-52e2-4349-a17a-d87700714632": {
       "id": 715142,
-      "market": 0.13,
+      "market": 0.12,
       "low": 0.05
     },
     "0944037e-5b14-4332-b345-7935924c2125": {
@@ -1872,62 +1872,62 @@
     },
     "c057ccc4-bb15-4efd-8115-8d223568134b": {
       "id": 715144,
-      "marketFoil": 0.5,
-      "lowFoil": 0.42
+      "marketFoil": 0.49,
+      "lowFoil": 0.4
     },
     "d475217c-1c16-4145-bea7-6c4089bc2fe7": {
       "id": 715144,
-      "marketFoil": 0.5,
-      "lowFoil": 0.42
+      "marketFoil": 0.49,
+      "lowFoil": 0.4
     },
     "8b8bcfcd-37c8-4bca-8c25-17a3b3363349": {
       "id": 715145,
       "market": 0.1,
-      "low": 0.05
+      "low": 0.07
     },
     "03899fa6-4c62-4fb0-9fcb-00bffc0cfdc8": {
       "id": 715145,
       "market": 0.1,
-      "low": 0.05
+      "low": 0.07
     },
     "79cdc9a5-d94d-4df4-9f88-aa02fb0357b3": {
       "id": 715146,
-      "market": 0.17,
+      "market": 0.19,
       "low": 0.08
     },
     "53d70a2e-2b0d-4459-b4f0-1a6ad278c733": {
       "id": 715146,
-      "market": 0.17,
+      "market": 0.19,
       "low": 0.08
     },
     "828f575e-012d-4287-8b35-b0d8e5a4464c": {
       "id": 729822,
-      "marketFoil": 83.83,
-      "lowFoil": 72
+      "marketFoil": 83.9,
+      "lowFoil": 69.4
     },
     "34b9a5b6-8c89-4f62-89a4-26a774e2b3d7": {
       "id": 729822,
-      "marketFoil": 83.83,
-      "lowFoil": 72
+      "marketFoil": 83.9,
+      "lowFoil": 69.4
     },
     "3723dc4c-52e1-4091-80c6-38c4175f7145": {
       "id": 729823,
-      "marketFoil": 31.22,
+      "marketFoil": 31.02,
       "lowFoil": 28
     },
     "dd73b839-6199-4f09-bb81-8d6237e72d20": {
       "id": 729823,
-      "marketFoil": 31.22,
+      "marketFoil": 31.02,
       "lowFoil": 28
     },
     "181a18f4-f6ba-4b23-bc56-ca43bd7d0843": {
       "id": 729824,
-      "marketFoil": 21.12,
+      "marketFoil": 20.84,
       "lowFoil": 19.2
     },
     "e3775ed6-d3c1-47f1-a3f4-835003900d8d": {
       "id": 729824,
-      "marketFoil": 21.12,
+      "marketFoil": 20.84,
       "lowFoil": 19.2
     },
     "837d354a-a1c8-4df0-b4ac-4db43730187a": {
@@ -1942,83 +1942,83 @@
     },
     "21716e98-de73-4769-aa28-3474841c0f46": {
       "id": 729826,
-      "marketFoil": 29.87,
-      "lowFoil": 26.5
+      "marketFoil": 29.24,
+      "lowFoil": 26
     },
     "0a49bd60-2457-49b2-9574-fcbca496d76e": {
       "id": 729826,
-      "marketFoil": 29.87,
-      "lowFoil": 26.5
+      "marketFoil": 29.24,
+      "lowFoil": 26
     },
     "ad827e14-e431-4412-a6c0-b54168d45ab3": {
       "id": 729827,
-      "marketFoil": 44.12,
+      "marketFoil": 43.52,
       "lowFoil": 32
     },
     "00ed9e66-3416-4547-8fdc-a3d1c7d381af": {
       "id": 729827,
-      "marketFoil": 44.12,
+      "marketFoil": 43.52,
       "lowFoil": 32
     },
     "c3dd649e-92ce-4cc1-8c14-63dda16f5fc1": {
       "id": 729828,
-      "marketFoil": 24.35,
+      "marketFoil": 24.34,
       "lowFoil": 22
     },
     "2a97c490-1fe2-4678-9e65-44f4b122059c": {
       "id": 729828,
-      "marketFoil": 24.35,
+      "marketFoil": 24.34,
       "lowFoil": 22
     },
     "ef33c0b9-0e13-438e-952b-5d834485b0aa": {
       "id": 729829,
       "marketFoil": 56.58,
-      "lowFoil": 57.06
+      "lowFoil": 56
     },
     "63d6bb86-2384-4fc1-bb78-e753adee6dfb": {
       "id": 729829,
       "marketFoil": 56.58,
-      "lowFoil": 57.06
+      "lowFoil": 56
     },
     "cdccc52f-197e-4ba1-8bd9-f40a16ed5f58": {
       "id": 729830,
-      "marketFoil": 45.54,
-      "lowFoil": 38
+      "marketFoil": 44.27,
+      "lowFoil": 35
     },
     "220f1ab0-0791-4ac4-83df-e6cac5b89a66": {
       "id": 729830,
-      "marketFoil": 45.54,
-      "lowFoil": 38
+      "marketFoil": 44.27,
+      "lowFoil": 35
     },
     "a420db68-9911-42d8-a56c-7bb7d7e9849f": {
       "id": 729831,
       "marketFoil": 30.27,
-      "lowFoil": 27
+      "lowFoil": 25
     },
     "e2dd7f14-3393-4cce-9208-7da3941ed210": {
       "id": 729831,
       "marketFoil": 30.27,
-      "lowFoil": 27
+      "lowFoil": 25
     },
     "79307857-811d-4436-b1d9-1190d9376ea0": {
       "id": 729832,
-      "marketFoil": 80.54,
+      "marketFoil": 79.54,
       "lowFoil": 68.29
     },
     "0ad69537-05a2-403c-abf1-2083a39d426a": {
       "id": 729832,
-      "marketFoil": 80.54,
+      "marketFoil": 79.54,
       "lowFoil": 68.29
     },
     "60a2f877-f004-43c0-a7a8-9e54258caf31": {
       "id": 729833,
-      "marketFoil": 44.93,
-      "lowFoil": 44.49
+      "marketFoil": 44.85,
+      "lowFoil": 42.93
     },
     "c0a1b672-c55b-4d4f-9455-4075e68ad197": {
       "id": 729833,
-      "marketFoil": 44.93,
-      "lowFoil": 44.49
+      "marketFoil": 44.85,
+      "lowFoil": 42.93
     },
     "18c39784-9fb7-4d72-acd4-35eaff669cd6": {
       "id": 729834,
@@ -2032,43 +2032,43 @@
     },
     "4337408e-5b98-4860-88f1-5d8ce63cf136": {
       "id": 729835,
-      "marketFoil": 83.84,
-      "lowFoil": 67.7
+      "marketFoil": 83.12,
+      "lowFoil": 66.93
     },
     "3837e490-0121-402e-8a5a-6a01a98c1842": {
       "id": 729835,
-      "marketFoil": 83.84,
-      "lowFoil": 67.7
+      "marketFoil": 83.12,
+      "lowFoil": 66.93
     },
     "1d4ce13a-20de-4f4f-8145-0c8e9892f52c": {
       "id": 729836,
-      "marketFoil": 94.58,
-      "lowFoil": 86.25
+      "marketFoil": 91.19,
+      "lowFoil": 84.26
     },
     "e478f902-936a-41e4-896a-2a73d812c4ea": {
       "id": 729836,
-      "marketFoil": 94.58,
-      "lowFoil": 86.25
+      "marketFoil": 91.19,
+      "lowFoil": 84.26
     },
     "56628f3e-fb9d-4e9f-a525-360b08118cfd": {
       "id": 729837,
-      "marketFoil": 47.42,
-      "lowFoil": 35
+      "marketFoil": 46.04,
+      "lowFoil": 37.4
     },
     "ccaf6895-363e-4cfa-8332-92cdc1c866d7": {
       "id": 729837,
-      "marketFoil": 47.42,
-      "lowFoil": 35
+      "marketFoil": 46.04,
+      "lowFoil": 37.4
     },
     "9c8b2cab-c07e-44e7-bcfd-277100688d17": {
       "id": 729838,
       "marketFoil": 93.92,
-      "lowFoil": 84
+      "lowFoil": 82
     },
     "7335aecf-e214-4fce-8594-f91485f16755": {
       "id": 729838,
       "marketFoil": 93.92,
-      "lowFoil": 84
+      "lowFoil": 82
     },
     "94a8e8c1-f953-4ca8-b124-99c7350663b4": {
       "id": 729839,
@@ -2087,33 +2087,33 @@
     },
     "726b13d2-0d74-42db-a5e9-b8b852224a16": {
       "id": 729841,
-      "marketFoil": 9.14,
-      "lowFoil": 7.99
+      "marketFoil": 8.78,
+      "lowFoil": 6.56
     },
     "df2434e1-4942-44fe-ad89-ca7fc2f50966": {
       "id": 729841,
-      "marketFoil": 9.14,
-      "lowFoil": 7.99
+      "marketFoil": 8.78,
+      "lowFoil": 6.56
     },
     "7b20d318-5d0c-41fd-8a50-2b53b944e9bc": {
       "id": 729842,
-      "marketFoil": 9.22,
+      "marketFoil": 9.05,
       "lowFoil": 6.74
     },
     "3a2a23fa-a0d7-46c6-9a99-a131b0a987ed": {
       "id": 729842,
-      "marketFoil": 9.22,
+      "marketFoil": 9.05,
       "lowFoil": 6.74
     },
     "1a13a5a8-c1d4-4d36-88be-7a6e3cb78c90": {
       "id": 729843,
-      "marketFoil": 12.24,
-      "lowFoil": 9.99
+      "marketFoil": 12,
+      "lowFoil": 8.98
     },
     "fb1bc28c-21ac-4f41-855d-a0a4c63d5957": {
       "id": 729843,
-      "marketFoil": 12.24,
-      "lowFoil": 9.99
+      "marketFoil": 12,
+      "lowFoil": 8.98
     },
     "12ff7ae7-9d19-42ec-af5d-45ea0b720d41": {
       "id": 729844,
@@ -2127,42 +2127,42 @@
     },
     "6ceb8ace-8b73-4b12-ba75-ee867b936e5c": {
       "id": 729845,
-      "marketFoil": 5.73,
+      "marketFoil": 5.52,
       "lowFoil": 3.75
     },
     "ec17ec9d-88dd-416d-92a5-7eb8c5076603": {
       "id": 729845,
-      "marketFoil": 5.73,
+      "marketFoil": 5.52,
       "lowFoil": 3.75
     },
     "768ac843-133b-4c01-b4d9-c1bc9c28470d": {
       "id": 729846,
-      "marketFoil": 14.75,
+      "marketFoil": 15.04,
       "lowFoil": 13.08
     },
     "220a69ab-4470-49f6-b0c3-d97036ac549b": {
       "id": 729846,
-      "marketFoil": 14.75,
+      "marketFoil": 15.04,
       "lowFoil": 13.08
     },
     "9f251692-ea15-45d9-8fa3-5833453502c6": {
       "id": 729847,
-      "marketFoil": 9.88,
+      "marketFoil": 9.81,
       "lowFoil": 7.25
     },
     "d97bfbb9-99ca-48bb-922a-367c79d2d689": {
       "id": 729847,
-      "marketFoil": 9.88,
+      "marketFoil": 9.81,
       "lowFoil": 7.25
     },
     "b4ff8d51-99e1-4d6f-b8b7-c98d59283400": {
       "id": 729848,
-      "marketFoil": 15.82,
+      "marketFoil": 15.62,
       "lowFoil": 13.5
     },
     "106d37fb-6703-4a32-82c4-8966054e58ae": {
       "id": 729848,
-      "marketFoil": 15.82,
+      "marketFoil": 15.62,
       "lowFoil": 13.5
     },
     "cb12d8c4-64b1-4e53-898e-8fd46aeac6bf": {
@@ -2178,12 +2178,12 @@
     "307de3c6-6bbd-4e44-8dde-07f4fac45db0": {
       "id": 729850,
       "marketFoil": 450.98,
-      "lowFoil": 298.02
+      "lowFoil": 297.3
     },
     "e13a5895-c065-40ad-9f33-901e457e3766": {
       "id": 729850,
       "marketFoil": 450.98,
-      "lowFoil": 298.02
+      "lowFoil": 297.3
     },
     "5632d773-b6c8-402d-a162-364767d3d21e": {
       "id": 729851,
@@ -2197,13 +2197,13 @@
     },
     "fe26a4ff-1076-4371-8ab5-3f31d0319a3f": {
       "id": 729852,
-      "marketFoil": 252.74,
-      "lowFoil": 194.91
+      "marketFoil": 259.02,
+      "lowFoil": 190
     },
     "9aceebe8-9977-4b7b-ad1d-7b75af879f1a": {
       "id": 729852,
-      "marketFoil": 252.74,
-      "lowFoil": 194.91
+      "marketFoil": 259.02,
+      "lowFoil": 190
     },
     "534faf6c-78ff-4256-8c1b-a77438b7f979": {
       "id": 729980,
@@ -2222,12 +2222,12 @@
     },
     "e6663f3c-5668-4bab-ba3c-6e2b78636f2c": {
       "id": 725838,
-      "marketFoil": 1.02,
+      "marketFoil": 0.99,
       "lowFoil": 0.74
     },
     "68e56b4e-9c21-4d09-a270-9b3cc355fa30": {
       "id": 725838,
-      "marketFoil": 1.02,
+      "marketFoil": 0.99,
       "lowFoil": 0.74
     },
     "3d5b7ebf-0378-401b-bfa2-32a02734c921": {
@@ -2242,163 +2242,163 @@
     },
     "352acc48-3842-4e10-b9b8-157f8a5f7286": {
       "id": 729985,
-      "marketFoil": 1.12,
-      "lowFoil": 0.94
+      "marketFoil": 1.07,
+      "lowFoil": 0.92
     },
     "00280859-865f-43ec-a87f-5a2c0f447d4e": {
       "id": 729985,
-      "marketFoil": 1.12,
-      "lowFoil": 0.94
+      "marketFoil": 1.07,
+      "lowFoil": 0.92
     },
     "c89f2af6-dab2-40fe-a29e-6e98c0322f5d": {
       "id": 729986,
-      "marketFoil": 0.51,
+      "marketFoil": 0.5,
       "lowFoil": 0.44
     },
     "5f758458-2eb7-4286-8649-15195a3b92a3": {
       "id": 729986,
-      "marketFoil": 0.51,
+      "marketFoil": 0.5,
       "lowFoil": 0.44
     },
     "3282ec42-006b-4214-a6c9-7c09f1278b26": {
       "id": 729987,
-      "marketFoil": 0.78,
+      "marketFoil": 0.76,
       "lowFoil": 0.64
     },
     "de9ec3eb-8d07-4379-a481-f6a1aaa51347": {
       "id": 729987,
-      "marketFoil": 0.78,
+      "marketFoil": 0.76,
       "lowFoil": 0.64
     },
     "80efc8c5-c352-4d3a-b713-bfcf593a7f2a": {
       "id": 729988,
-      "marketFoil": 3.23,
+      "marketFoil": 3.18,
       "lowFoil": 2.49
     },
     "76c9d33b-bb78-40f6-803b-007f45e5de9b": {
       "id": 729988,
-      "marketFoil": 3.23,
+      "marketFoil": 3.18,
       "lowFoil": 2.49
     },
     "ce3dacce-fb10-488c-9001-95fe7f3329a4": {
       "id": 729989,
-      "marketFoil": 5.58,
-      "lowFoil": 3.01
+      "marketFoil": 5.5,
+      "lowFoil": 2.68
     },
     "4054ccb4-9fc8-4588-8277-fb7c3dccc279": {
       "id": 729989,
-      "marketFoil": 5.58,
-      "lowFoil": 3.01
+      "marketFoil": 5.5,
+      "lowFoil": 2.68
     },
     "34436540-0422-4a92-8757-c15dded67ea9": {
       "id": 729990,
-      "marketFoil": 0.57,
+      "marketFoil": 0.56,
       "lowFoil": 0.44
     },
     "7f38f6ab-10b1-4aaf-b295-53e703921874": {
       "id": 729990,
-      "marketFoil": 0.57,
+      "marketFoil": 0.56,
       "lowFoil": 0.44
     },
     "c12c4516-264b-4f7a-9d99-de7bc3ebb0fb": {
       "id": 729991,
-      "marketFoil": 0.64,
+      "marketFoil": 0.6,
       "lowFoil": 0.44
     },
     "71a05ddb-312c-4976-bdfd-06d9f6feffed": {
       "id": 729991,
-      "marketFoil": 0.64,
+      "marketFoil": 0.6,
       "lowFoil": 0.44
     },
     "e2b7ca4a-ebb6-48d4-b0b7-59865c6c85f0": {
       "id": 729992,
-      "marketFoil": 3.87,
+      "marketFoil": 3.61,
       "lowFoil": 2.99
     },
     "99db9a1f-e9ec-4998-9125-b7bcb79c5054": {
       "id": 729992,
-      "marketFoil": 3.87,
+      "marketFoil": 3.61,
       "lowFoil": 2.99
     },
     "ecfd2d86-f9dc-47c4-a4ec-4a1155217dc7": {
       "id": 729993,
-      "marketFoil": 0.45,
+      "marketFoil": 0.38,
       "lowFoil": 0.25
     },
     "bbbd9bd0-71d3-4a39-8e2d-3d3f10aee23a": {
       "id": 729993,
-      "marketFoil": 0.45,
+      "marketFoil": 0.38,
       "lowFoil": 0.25
     },
     "d2e8c1c2-6cd4-4d2e-94fa-21b96daaea6b": {
       "id": 719684,
-      "marketFoil": 1.21,
+      "marketFoil": 1.25,
       "lowFoil": 1.19
     },
     "e1be086c-78ca-472a-927f-1c145e87646b": {
       "id": 719684,
-      "marketFoil": 1.21,
+      "marketFoil": 1.25,
       "lowFoil": 1.19
     },
     "a4271ab1-4688-4f98-b000-a186aadd7fee": {
       "id": 719685,
-      "marketFoil": 3.05,
-      "lowFoil": 2.5
+      "marketFoil": 2.97,
+      "lowFoil": 2.87
     },
     "71cad350-657b-4a55-bd07-aada806def8e": {
       "id": 719685,
-      "marketFoil": 3.05,
-      "lowFoil": 2.5
+      "marketFoil": 2.97,
+      "lowFoil": 2.87
     },
     "c0a913fe-d3fc-4558-a35f-cfa34d4023c3": {
       "id": 719686,
-      "marketFoil": 11.38,
-      "lowFoil": 9.61
+      "marketFoil": 11.29,
+      "lowFoil": 9.56
     },
     "86665027-3400-4183-a246-a4df93b83c83": {
       "id": 719686,
-      "marketFoil": 11.38,
-      "lowFoil": 9.61
+      "marketFoil": 11.29,
+      "lowFoil": 9.56
     },
     "5b855c9c-bdf3-4743-9653-d6eb6ce3f6f5": {
       "id": 719687,
-      "marketFoil": 3.82,
+      "marketFoil": 3.73,
       "lowFoil": 3.5
     },
     "9fd08b9f-ba4c-44b4-9005-f8007ff7b107": {
       "id": 719687,
-      "marketFoil": 3.82,
+      "marketFoil": 3.73,
       "lowFoil": 3.5
     },
     "a78c25bb-94ce-4833-bcc4-be6dce72ecb1": {
       "id": 719688,
-      "marketFoil": 12.42,
-      "lowFoil": 11.23
+      "marketFoil": 12.35,
+      "lowFoil": 10.5
     },
     "648a99cd-d25d-4e9e-a45d-14b47ed7f854": {
       "id": 719688,
-      "marketFoil": 12.42,
-      "lowFoil": 11.23
+      "marketFoil": 12.35,
+      "lowFoil": 10.5
     },
     "d16f9b63-cc98-4b88-981e-258d1940aa04": {
       "id": 719689,
       "marketFoil": 4.75,
-      "lowFoil": 4
+      "lowFoil": 3
     },
     "aa8dd968-405c-4e82-a6f5-722e1f00c490": {
       "id": 719689,
       "marketFoil": 4.75,
-      "lowFoil": 4
+      "lowFoil": 3
     },
     "f997c534-5208-4c37-8aff-4f6587e606c2": {
       "id": 719690,
       "marketFoil": 14.01,
-      "lowFoil": 19.01
+      "lowFoil": 15
     },
     "bf92e29e-162b-47b5-a416-f2ba389fc912": {
       "id": 719690,
       "marketFoil": 14.01,
-      "lowFoil": 19.01
+      "lowFoil": 15
     },
     "88002e9c-429e-4434-8564-e1b22625ce4e": {
       "id": 719691,
@@ -2412,52 +2412,52 @@
     },
     "6b574386-2893-4236-86a4-68c48222ae9e": {
       "id": 719692,
-      "marketFoil": 5.83,
-      "lowFoil": 4.96
+      "marketFoil": 5.76,
+      "lowFoil": 4.46
     },
     "5f456afc-0bf1-4675-bee5-1d4bfb72034b": {
       "id": 719692,
-      "marketFoil": 5.83,
-      "lowFoil": 4.96
+      "marketFoil": 5.76,
+      "lowFoil": 4.46
     },
     "f77b20fd-8792-41bb-a634-06030fd2eb6d": {
       "id": 719693,
-      "marketFoil": 5.43,
+      "marketFoil": 5.35,
       "lowFoil": 3
     },
     "c740f0b7-858c-4792-862d-7dd54372cfff": {
       "id": 719693,
-      "marketFoil": 5.43,
+      "marketFoil": 5.35,
       "lowFoil": 3
     },
     "7757b045-4ccf-432b-b412-c82a44ee3adc": {
       "id": 719694,
       "marketFoil": 1,
-      "lowFoil": 0.96
+      "lowFoil": 0.95
     },
     "221a8a1f-77bc-42f4-b044-a3fb09965805": {
       "id": 719694,
       "marketFoil": 1,
-      "lowFoil": 0.96
+      "lowFoil": 0.95
     },
     "bd897ed7-a74b-4993-9da5-16f820c3502d": {
       "id": 719695,
-      "marketFoil": 9.47,
-      "lowFoil": 8.67
+      "marketFoil": 9.23,
+      "lowFoil": 8.01
     },
     "bb84e7b0-0a5d-41c5-b60c-56d670777fc6": {
       "id": 719695,
-      "marketFoil": 9.47,
-      "lowFoil": 8.67
+      "marketFoil": 9.23,
+      "lowFoil": 8.01
     },
     "3a3900be-bbee-4218-8b58-0e5fa445ee46": {
       "id": 719696,
-      "marketFoil": 2.71,
+      "marketFoil": 2.74,
       "lowFoil": 2.86
     },
     "1b15e610-8f48-46f0-8708-5104134e966b": {
       "id": 719696,
-      "marketFoil": 2.71,
+      "marketFoil": 2.74,
       "lowFoil": 2.86
     },
     "e03952c1-9f8c-4ecb-8258-ab753ef9c9a7": {
@@ -2472,73 +2472,73 @@
     },
     "a1c75317-6fa9-48f8-b296-cfe6a336f12a": {
       "id": 719698,
-      "marketFoil": 3.12,
+      "marketFoil": 3.09,
       "lowFoil": 2.49
     },
     "c0a8e28f-7f0c-4631-ad73-2219ab851160": {
       "id": 719698,
-      "marketFoil": 3.12,
+      "marketFoil": 3.09,
       "lowFoil": 2.49
     },
     "70ef0b79-d569-4a62-bdbc-e02c616f8b98": {
       "id": 719699,
-      "marketFoil": 3.51,
+      "marketFoil": 3.28,
       "lowFoil": 2.5
     },
     "a96d4bb7-b498-4371-9558-e423be933064": {
       "id": 719699,
-      "marketFoil": 3.51,
+      "marketFoil": 3.28,
       "lowFoil": 2.5
     },
     "f8098004-7b14-4d5a-8398-85c5660e1d8f": {
       "id": 719700,
-      "marketFoil": 1.31,
+      "marketFoil": 1.29,
       "lowFoil": 1
     },
     "fc2e2d9b-f9ad-4017-b570-9775285dcaed": {
       "id": 719700,
-      "marketFoil": 1.31,
+      "marketFoil": 1.29,
       "lowFoil": 1
     },
     "2267884a-40c8-49ff-952b-90ec1b977179": {
       "id": 719701,
       "marketFoil": 11.09,
-      "lowFoil": 19.99
+      "lowFoil": 14.99
     },
     "d8b393db-c317-4cb0-bec4-2d5327ce3e37": {
       "id": 719701,
       "marketFoil": 11.09,
-      "lowFoil": 19.99
+      "lowFoil": 14.99
     },
     "c51e7c71-6305-4330-a107-a197af5eeeb2": {
       "id": 733492,
       "marketFoil": 40.19,
-      "lowFoil": 24.78
+      "lowFoil": 22
     },
     "77189cf1-2e1e-44a6-8190-9175789c8c8d": {
       "id": 733492,
       "marketFoil": 40.19,
-      "lowFoil": 24.78
+      "lowFoil": 22
     },
     "bd6fe2cf-bfcd-4de2-bc78-ffc215d39603": {
       "id": 733493,
       "marketFoil": 19.14,
-      "lowFoil": 19.98
+      "lowFoil": 18.49
     },
     "e5207a33-75fe-460c-8476-872cd746c6a6": {
       "id": 733493,
       "marketFoil": 19.14,
-      "lowFoil": 19.98
+      "lowFoil": 18.49
     },
     "922e0824-cef0-4062-bb6f-5e30f4814f40": {
       "id": 733494,
       "marketFoil": 61.83,
-      "lowFoil": 40
+      "lowFoil": 33
     },
     "b142d928-a4fe-4f0a-84f7-860baf5a787f": {
       "id": 733494,
       "marketFoil": 61.83,
-      "lowFoil": 40
+      "lowFoil": 33
     },
     "adf78727-f462-424c-8689-0b759794ee3c": {
       "id": 733495,
@@ -2553,32 +2553,32 @@
     "9f7b3df5-721c-410f-8dec-5ce3bc4377c0": {
       "id": 733496,
       "marketFoil": 56.15,
-      "lowFoil": 30.5
+      "lowFoil": 29.51
     },
     "eb96776d-e7ab-4312-85a8-fe2957f22094": {
       "id": 733496,
       "marketFoil": 56.15,
-      "lowFoil": 30.5
+      "lowFoil": 29.51
     },
     "34dd1e1b-5022-4858-91bc-1243ea7f4615": {
       "id": 733497,
       "marketFoil": 41.8,
-      "lowFoil": 28.5
+      "lowFoil": 27
     },
     "4706864a-1946-4f13-a433-65add75ad6ca": {
       "id": 733497,
       "marketFoil": 41.8,
-      "lowFoil": 28.5
+      "lowFoil": 27
     },
     "86bc6f96-41d3-4639-b75b-25ae58202b3d": {
       "id": 733498,
       "marketFoil": 68.47,
-      "lowFoil": 50
+      "lowFoil": 46
     },
     "e8882cc2-86a2-49d1-aaf9-a7c315842510": {
       "id": 733498,
       "marketFoil": 68.47,
-      "lowFoil": 50
+      "lowFoil": 46
     },
     "968eff55-5775-44c1-b5e0-7b1b9293763e": {
       "id": 733499,
@@ -2593,82 +2593,82 @@
     "8c0cd775-71b6-43f9-af49-1d41386eb1ee": {
       "id": 733500,
       "marketFoil": 66.71,
-      "lowFoil": 49.39
+      "lowFoil": 45.45
     },
     "2ba670a8-030e-494c-aeaf-0503926e6eac": {
       "id": 733500,
       "marketFoil": 66.71,
-      "lowFoil": 49.39
+      "lowFoil": 45.45
     },
     "c89b85cb-aa23-4fa6-b093-aad81bde74a4": {
       "id": 733501,
       "marketFoil": 30.86,
-      "lowFoil": 27.6
+      "lowFoil": 28
     },
     "627659e9-5298-466f-8cc2-97caaed5ab48": {
       "id": 733501,
       "marketFoil": 30.86,
-      "lowFoil": 27.6
+      "lowFoil": 28
     },
     "36d849b2-3d3a-4113-bc69-214a8a91e6d6": {
       "id": 733502,
       "marketFoil": 26.41,
-      "lowFoil": 22.79
+      "lowFoil": 22
     },
     "20d5d227-d18b-4039-9834-6ad5bc324557": {
       "id": 733502,
       "marketFoil": 26.41,
-      "lowFoil": 22.79
+      "lowFoil": 22
     },
     "6121b4c1-b899-4c69-a7d6-674bb6889e29": {
       "id": 733503,
       "marketFoil": 65.02,
-      "lowFoil": 48
+      "lowFoil": 46.51
     },
     "2c63f11a-7ff6-4460-ad2f-a002405dc555": {
       "id": 733503,
       "marketFoil": 65.02,
-      "lowFoil": 48
+      "lowFoil": 46.51
     },
     "aea6c98e-6bc5-4912-b7d8-a6558fde5eaf": {
       "id": 733504,
       "marketFoil": 40.04,
-      "lowFoil": 33.51
+      "lowFoil": 30
     },
     "c95ba50a-07d9-4c10-a3e5-4dc5f25a30ef": {
       "id": 733504,
       "marketFoil": 40.04,
-      "lowFoil": 33.51
+      "lowFoil": 30
     },
     "1f3e50a4-54ea-4e77-9ef3-0ceeb38d0278": {
       "id": 733505,
       "marketFoil": 40.78,
-      "lowFoil": 26
+      "lowFoil": 25
     },
     "65e81385-8e38-4d8c-b0a7-09226fb72823": {
       "id": 733505,
       "marketFoil": 40.78,
-      "lowFoil": 26
+      "lowFoil": 25
     },
     "317331e6-55bd-4c4d-9f50-700601f53db2": {
       "id": 733506,
       "marketFoil": 34.2,
-      "lowFoil": 28
+      "lowFoil": 26.99
     },
     "5d923604-b3a1-4632-b5df-14dadb95caa5": {
       "id": 733506,
       "marketFoil": 34.2,
-      "lowFoil": 28
+      "lowFoil": 26.99
     },
     "779c63a5-cec1-47b0-a96e-51369a0ba186": {
       "id": 733507,
       "marketFoil": 36.02,
-      "lowFoil": 22.99
+      "lowFoil": 22.98
     },
     "d378d160-5c3b-4e45-b9c0-2f5715f01ba0": {
       "id": 733507,
       "marketFoil": 36.02,
-      "lowFoil": 22.99
+      "lowFoil": 22.98
     },
     "fbe9274d-e4c4-415f-9914-0fbd5985c0b3": {
       "id": 733508,
@@ -2708,17 +2708,17 @@
     "15430373-fafd-479c-84d4-5737c71d0850": {
       "id": 715179,
       "marketFoil": 11.08,
-      "lowFoil": 9.94
+      "lowFoil": 7.95
     },
     "a33c6299-f1ee-404e-9197-cad5f7e84fce": {
       "id": 715181,
       "marketFoil": 18.54,
-      "lowFoil": 16.81
+      "lowFoil": 16.69
     },
     "12337d92-713c-4c7c-8a16-595a7b4717f1": {
       "id": 715185,
       "marketFoil": 6.13,
-      "lowFoil": 4.46
+      "lowFoil": 3.42
     },
     "362bef23-c935-4729-a13b-dc3bc646d9b3": {
       "id": 714119,
@@ -2732,7 +2732,7 @@
     },
     "a8dd2d7b-88b8-4b15-b4dd-e3aa3757bb25": {
       "id": 714121,
-      "market": 5.96,
+      "market": 5.84,
       "low": 3.99
     },
     "9c59c8d2-586a-4845-b969-43be1fd3b388": {
@@ -2762,12 +2762,12 @@
     },
     "84bdb994-a01d-4e4c-81d9-a970aef4d08c": {
       "id": 714127,
-      "market": 0.27,
+      "market": 0.26,
       "low": 0.15
     },
     "de9b7361-6d1c-4a27-bcfb-50ec7a78e518": {
       "id": 714128,
-      "market": 0.28,
+      "market": 0.27,
       "low": 0.1
     },
     "4adda471-e0c8-4628-aba1-d1ed11eae0af": {
@@ -2802,7 +2802,7 @@
     },
     "fb45ca8c-cb8a-4de9-8cf4-04a697c3fdfd": {
       "id": 714135,
-      "market": 9.98,
+      "market": 9.69,
       "low": 7.5
     },
     "5a28466e-e4e1-408d-9d84-2ce48e95d89d": {
@@ -2822,27 +2822,27 @@
     },
     "10ca370b-deb7-4c58-a9f9-faf4f9708f6d": {
       "id": 717125,
-      "marketFoil": 8.03,
+      "marketFoil": 7.86,
       "lowFoil": 5.2
     },
     "cbbe5954-ce33-47aa-83c1-bdda4c7b907f": {
       "id": 717126,
-      "marketFoil": 3.7,
-      "lowFoil": 2.99
+      "marketFoil": 3.72,
+      "lowFoil": 2.98
     },
     "c44fbb15-edf6-466c-95d4-2e718fb100e5": {
       "id": 717127,
-      "marketFoil": 2.22,
+      "marketFoil": 2.23,
       "lowFoil": 1.49
     },
     "f6e85d48-0d0b-4cfa-9cdf-1b66f8104328": {
       "id": 717231,
-      "marketFoil": 6.53,
+      "marketFoil": 6.49,
       "lowFoil": 5.88
     },
     "254975e9-0381-4a1c-96c7-19186a855e48": {
       "id": 717232,
-      "marketFoil": 3.64,
+      "marketFoil": 3.57,
       "lowFoil": 2.95
     },
     "ff7b01fc-d9fd-4ae7-b141-01f514dee280": {
@@ -2852,7 +2852,7 @@
     },
     "5620aa1a-94e9-43c4-b89e-fea304e4257c": {
       "id": 717235,
-      "marketFoil": 9.34,
+      "marketFoil": 9.2,
       "lowFoil": 7
     },
     "c7c6c4fa-eb19-43d6-904c-129cf062a8aa": {
@@ -2862,13 +2862,13 @@
     },
     "32d12432-acad-4a11-b8eb-1dd8fb2297f3": {
       "id": 717237,
-      "marketFoil": 5.52,
+      "marketFoil": 5.56,
       "lowFoil": 4.25
     },
     "e902c6ed-7f60-42e1-b3e1-e3804181222f": {
       "id": 717238,
-      "marketFoil": 19.27,
-      "lowFoil": 15
+      "marketFoil": 18.84,
+      "lowFoil": 10
     },
     "2ec85468-7593-4af5-b0d9-aecc1bc82366": {
       "id": 717239,
@@ -2882,7 +2882,7 @@
     },
     "f9c512f2-a41f-4114-9500-cee3f8d8cc35": {
       "id": 714141,
-      "market": 12.68,
+      "market": 13.1,
       "low": 10
     },
     "aebf807a-2fbb-4b60-ae4b-36783314871f": {
@@ -2927,13 +2927,13 @@
     },
     "a0ef9536-ad3b-47f6-8c2a-171aa3b8b181": {
       "id": 714150,
-      "marketFoil": 7.66,
-      "lowFoil": 7
+      "marketFoil": 7.61,
+      "lowFoil": 5.94
     },
     "a6511c82-3a16-41b3-a39a-5194897c8648": {
       "id": 714151,
       "marketFoil": 4.25,
-      "lowFoil": 3.3
+      "lowFoil": 3.24
     },
     "a6bc4a11-ed78-49dc-999b-68b7fe50aefd": {
       "id": 714152,
@@ -2947,8 +2947,8 @@
     },
     "d4a627d7-2ea9-4080-9f54-435a7d77fb27": {
       "id": 714154,
-      "market": 4.78,
-      "low": 3.33
+      "market": 4.58,
+      "low": 3.31
     },
     "e2fe4b47-4d66-4989-bab7-16143f7256ac": {
       "id": 714155,
@@ -2977,7 +2977,7 @@
     },
     "4d75c13e-bde2-409b-8bcc-516e054f28f5": {
       "id": 714162,
-      "marketFoil": 1.82,
+      "marketFoil": 1.81,
       "lowFoil": 0.75
     },
     "f4ff466c-22ad-4c50-9f4c-29933e51f739": {
@@ -2987,7 +2987,7 @@
     },
     "1159e69c-614f-4a8e-be76-d69ee734bd22": {
       "id": 714164,
-      "marketFoil": 11.54,
+      "marketFoil": 11.49,
       "lowFoil": 10.48
     },
     "0e4966a2-e5cf-4acd-905a-750e9c4cefff": {
@@ -3007,7 +3007,7 @@
     },
     "14e20948-a74b-4a27-a156-d34d8cfb98cc": {
       "id": 714168,
-      "market": 0.18,
+      "market": 0.17,
       "low": 0.1
     },
     "81364914-7121-43fc-9610-f2f9736866d1": {
@@ -3037,7 +3037,7 @@
     },
     "1a986e5a-fe97-408c-81e9-b675c64bdcf9": {
       "id": 714174,
-      "market": 0.1,
+      "market": 0.11,
       "low": 0.02
     },
     "91e553d4-ac26-4135-bcd9-9fc2661d3e90": {
@@ -3102,12 +3102,12 @@
     },
     "84278f23-7323-47d2-b639-23edd76f87ae": {
       "id": 714187,
-      "market": 0.16,
+      "market": 0.17,
       "low": 0.09
     },
     "b12e1665-bf29-4b2c-b92d-865cff227a67": {
       "id": 714188,
-      "market": 0.18,
+      "market": 0.17,
       "low": 0.1
     },
     "27a2fceb-5c37-4cfa-8efb-1e4618d22401": {
@@ -3132,7 +3132,7 @@
     },
     "0ecf513b-64fd-4932-a004-b02b43b21e88": {
       "id": 714193,
-      "market": 0.15,
+      "market": 0.14,
       "low": 0.01
     },
     "e3d061b0-fb02-481d-8afa-f4b5bce4ed39": {
@@ -3152,7 +3152,7 @@
     },
     "80735f9a-6c20-4d24-9138-b3c0d2e6bf46": {
       "id": 714197,
-      "marketFoil": 0.16,
+      "marketFoil": 0.14,
       "lowFoil": 0.08
     },
     "33cfbdb0-a169-458a-86dc-9123697654d7": {
@@ -3172,7 +3172,7 @@
     },
     "b217ae88-52a6-44b3-b021-964db4534dbd": {
       "id": 714201,
-      "marketFoil": 0.69,
+      "marketFoil": 0.67,
       "lowFoil": 0.46
     },
     "dd2f97c2-5ea6-4564-8b39-4f21ad0a7885": {
@@ -3192,7 +3192,7 @@
     },
     "28973c43-529c-487e-aa05-ac99280d66c3": {
       "id": 714205,
-      "market": 0.15,
+      "market": 0.14,
       "low": 0.05
     },
     "20cd09ad-b0c6-4ffe-9036-04ff24d8fe59": {
@@ -3218,7 +3218,7 @@
     "93f68b18-e15c-44be-883b-8db7990646f1": {
       "id": 714210,
       "marketFoil": 3.32,
-      "lowFoil": 2.99
+      "lowFoil": 2.82
     },
     "42236397-716c-422c-8868-9f33dd33b089": {
       "id": 714211,
@@ -3292,8 +3292,8 @@
     },
     "a55809aa-170d-42b4-8768-f0b873fd0dc4": {
       "id": 714225,
-      "marketFoil": 2.23,
-      "lowFoil": 1.73
+      "marketFoil": 2.05,
+      "lowFoil": 1.72
     },
     "25077971-70cc-4524-b7cf-cd8258abc28c": {
       "id": 714226,
@@ -3322,7 +3322,7 @@
     },
     "af696a54-97bf-475b-b721-9a8bb86227a0": {
       "id": 714231,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.08
     },
     "709ec425-eda5-4621-b907-94a507a20351": {
@@ -3337,7 +3337,7 @@
     },
     "1435b785-967e-48a7-8ef7-f7fecbb27aaf": {
       "id": 714234,
-      "marketFoil": 0.89,
+      "marketFoil": 0.87,
       "lowFoil": 0.28
     },
     "c1f9ae1a-841f-431f-919a-429de14be070": {
@@ -3347,12 +3347,12 @@
     },
     "e1f5dc01-9e96-4102-af3f-07ad31f5db15": {
       "id": 714236,
-      "marketFoil": 0.37,
+      "marketFoil": 0.36,
       "lowFoil": 0.2
     },
     "2cfe57a5-cafe-4611-90fd-c72f33250933": {
       "id": 714237,
-      "marketFoil": 0.43,
+      "marketFoil": 0.39,
       "lowFoil": 0.22
     },
     "19737e35-546d-406f-af5f-2fe6865cdd93": {
@@ -3372,7 +3372,7 @@
     },
     "ce3770f6-0fa7-41f4-af5f-eacce5846c98": {
       "id": 714241,
-      "market": 0.13,
+      "market": 0.14,
       "low": 0.03
     },
     "27c1bf13-5f6b-4421-aa76-5789a94c9c1b": {
@@ -3387,7 +3387,7 @@
     },
     "f52caed9-3415-4027-a448-2c38b045553b": {
       "id": 714244,
-      "market": 0.12,
+      "market": 0.11,
       "low": 0.03
     },
     "8cb7b93c-e281-4d94-a4b0-bb0cb5d0fa16": {
@@ -3402,8 +3402,8 @@
     },
     "544f8db8-02af-44e5-992e-170f51ffca37": {
       "id": 714247,
-      "marketFoil": 6.21,
-      "lowFoil": 3.99
+      "marketFoil": 6,
+      "lowFoil": 3.71
     },
     "786d5ce2-bfc0-4648-9c7d-323e939a1d34": {
       "id": 714248,
@@ -3442,7 +3442,7 @@
     },
     "0f825d0d-be91-4f42-9e97-5d87488ee2fc": {
       "id": 714255,
-      "marketFoil": 2.4,
+      "marketFoil": 3.34,
       "lowFoil": 1.99
     },
     "fa711a0e-06bb-429b-a43a-89c50fb9d590": {
@@ -3467,12 +3467,12 @@
     },
     "1f173d96-9ca1-4298-b479-71f06ee1f558": {
       "id": 714260,
-      "marketFoil": 0.31,
+      "marketFoil": 0.29,
       "lowFoil": 0.1
     },
     "04511c2f-c766-4d1a-9176-66f913789667": {
       "id": 714261,
-      "marketFoil": 0.16,
+      "marketFoil": 0.17,
       "lowFoil": 0.01
     },
     "7a8c2032-e753-43ab-9c3b-adefb4281241": {
@@ -3502,7 +3502,7 @@
     },
     "bc78db9f-337e-437e-b247-f1aa798c48d0": {
       "id": 714267,
-      "market": 0.12,
+      "market": 0.11,
       "low": 0.03
     },
     "873656f0-c32a-46fb-856f-8a5ee44b8d21": {
@@ -3517,13 +3517,13 @@
     },
     "d74468ab-6024-4ae6-b69a-ac41f6e9cfce": {
       "id": 714270,
-      "marketFoil": 0.67,
+      "marketFoil": 0.66,
       "lowFoil": 0.44
     },
     "fa80313c-9aeb-4ae8-ad81-35b3f45fcbfe": {
       "id": 714271,
       "marketFoil": 8.44,
-      "lowFoil": 7
+      "lowFoil": 5.95
     },
     "33ee09a3-4591-4302-9052-6dd5130861c6": {
       "id": 714272,
@@ -3557,12 +3557,12 @@
     },
     "98b18e2d-a955-43c7-880c-6233166c673a": {
       "id": 714278,
-      "marketFoil": 3.49,
+      "marketFoil": 3.4,
       "lowFoil": 3.13
     },
     "929b5e98-ab82-4e36-bb72-a00a223ded77": {
       "id": 714279,
-      "marketFoil": 0.26,
+      "marketFoil": 0.27,
       "lowFoil": 0.15
     },
     "220bef49-2e98-4bc6-b023-5bb8f492b29b": {
@@ -3592,12 +3592,12 @@
     },
     "0ff059f8-90c3-47ef-ba3b-cd380f30f14e": {
       "id": 714285,
-      "marketFoil": 0.2,
+      "marketFoil": 0.21,
       "lowFoil": 0.1
     },
     "61118bbb-c1f6-4b1d-8d46-4f33f0a135b1": {
       "id": 714286,
-      "market": 0.12,
+      "market": 0.13,
       "low": 0.07
     },
     "6b5606c9-12a2-46d6-b13f-a672c6bd5f07": {
@@ -3607,12 +3607,12 @@
     },
     "4abedde2-f9db-4451-a2ab-fc7f594ea132": {
       "id": 714288,
-      "marketFoil": 0.84,
+      "marketFoil": 0.83,
       "lowFoil": 0.64
     },
     "1e2413a0-aa80-4883-806a-d8e9ed32bbca": {
       "id": 714289,
-      "market": 0.08,
+      "market": 0.09,
       "low": 0.02
     },
     "3ceebded-0941-477f-b486-f2cb22ca653d": {
@@ -3667,7 +3667,7 @@
     },
     "25508f49-7256-47be-bc95-c420c7105c62": {
       "id": 714300,
-      "marketFoil": 7.08,
+      "marketFoil": 7.05,
       "lowFoil": 5.5
     },
     "f9a81013-9c64-4e48-8d1d-cd1b41b72ee0": {
@@ -3683,12 +3683,12 @@
     "74c794ed-2ca7-4318-bcdd-8e3fe5a11f4e": {
       "id": 714303,
       "marketFoil": 158.33,
-      "lowFoil": 144.7
+      "lowFoil": 142.71
     },
     "9d04877f-050d-485d-9447-1bef7ee6ed40": {
       "id": 714304,
       "marketFoil": 43.28,
-      "lowFoil": 41.75
+      "lowFoil": 39.76
     },
     "f712b214-b109-4e69-bc74-4991905024f7": {
       "id": 714305,
@@ -3708,7 +3708,7 @@
     "5ade304e-8e0e-4484-944a-18d8d08caf9f": {
       "id": 714308,
       "marketFoil": 39.36,
-      "lowFoil": 41.17
+      "lowFoil": 42
     },
     "2e06439f-fab6-4a65-a1fc-e5f4afc84eb0": {
       "id": 714309,
@@ -3722,12 +3722,12 @@
     },
     "6b75ec33-da55-46c7-a88c-f0fb89263253": {
       "id": 714311,
-      "marketFoil": 53.46,
-      "lowFoil": 50.5
+      "marketFoil": 54.1,
+      "lowFoil": 49.01
     },
     "af82881d-9e19-46b3-a723-a2ef224687d8": {
       "id": 714312,
-      "marketFoil": 36.58,
+      "marketFoil": 36.29,
       "lowFoil": 33.93
     },
     "cc3ed2c4-6e6d-47aa-b358-152c56b24bad": {
@@ -3737,13 +3737,13 @@
     },
     "aadd8dc4-bb37-4901-8200-39b8904268a8": {
       "id": 714314,
-      "marketFoil": 81.7,
+      "marketFoil": 81.47,
       "lowFoil": 83.68
     },
     "abd75b6c-0205-4909-a990-237b4bed70e5": {
       "id": 714315,
-      "marketFoil": 49.89,
-      "lowFoil": 41.95
+      "marketFoil": 49.1,
+      "lowFoil": 41.01
     },
     "20c0d91e-76d5-4904-82e8-53907537aee3": {
       "id": 714316,
@@ -3752,7 +3752,7 @@
     },
     "7a6a5336-2b6c-4d8a-b1f0-595a787255ce": {
       "id": 714317,
-      "marketFoil": 176.2,
+      "marketFoil": 175.58,
       "lowFoil": 169.99
     },
     "22fe9365-6f33-4aeb-b3a4-a78ab563cbe9": {
@@ -3772,7 +3772,7 @@
     },
     "7b113940-7325-4304-b07a-61719b47a49c": {
       "id": 714321,
-      "marketFoil": 54.47,
+      "marketFoil": 54.3,
       "lowFoil": 55.49
     },
     "59d1ce5c-d616-45d5-9816-576f5f1509f3": {
@@ -3782,13 +3782,13 @@
     },
     "2e2c4d9d-516d-4fb2-a6ba-bee8dede71d3": {
       "id": 714323,
-      "marketFoil": 10,
-      "lowFoil": 8.45
+      "marketFoil": 9.81,
+      "lowFoil": 6.96
     },
     "005dfb9e-7bdd-4cc1-ade2-08dd28ed5998": {
       "id": 714324,
-      "marketFoil": 14.81,
-      "lowFoil": 13.9
+      "marketFoil": 14.68,
+      "lowFoil": 11.96
     },
     "9a4fafb2-b27b-4b3e-9f57-502040898b0f": {
       "id": 714325,
@@ -3797,13 +3797,13 @@
     },
     "b1db8654-6197-4e80-9555-8917dcba6dc7": {
       "id": 714326,
-      "marketFoil": 7.41,
-      "lowFoil": 4.99
+      "marketFoil": 7.4,
+      "lowFoil": 4.96
     },
     "775e7d6b-b9d9-48cf-a34d-00ba2b1c0a43": {
       "id": 714327,
       "marketFoil": 20.57,
-      "lowFoil": 19.79
+      "lowFoil": 24.89
     },
     "807c871c-bebe-4343-9b68-1f89af5ed0da": {
       "id": 714328,
@@ -3812,28 +3812,28 @@
     },
     "4d8a1ccb-6d46-45b1-839a-fd3b7fa84b72": {
       "id": 714329,
-      "marketFoil": 21.27,
+      "marketFoil": 21.02,
       "lowFoil": 18.95
     },
     "4f8fbab4-7aad-4271-8dd6-8cdf68654c5e": {
       "id": 714330,
-      "marketFoil": 1208.71,
+      "marketFoil": 1199.07,
       "lowFoil": 834
     },
     "146d6391-3b35-4e74-b270-cef69d8f2a91": {
       "id": 714331,
       "marketFoil": 1157.08,
-      "lowFoil": 775
+      "lowFoil": 759.99
     },
     "7d71aedf-dbb6-435f-bece-e522834db122": {
       "id": 714332,
       "marketFoil": 835.7,
-      "lowFoil": 518
+      "lowFoil": 579.99
     },
     "2c0d6f48-0804-4d5f-83c2-f28367ce26d5": {
       "id": 714333,
-      "marketFoil": 690.84,
-      "lowFoil": 538.5
+      "marketFoil": 679.26,
+      "lowFoil": 490
     },
     "b3fe1a4f-74da-4882-82a9-14aebd392be4": {
       "id": 718538,
@@ -3842,33 +3842,33 @@
     },
     "398de6dd-f801-45ca-a183-17de617cf973": {
       "id": 718539,
-      "marketFoil": 44.33,
-      "lowFoil": 39.99
+      "marketFoil": 43.25,
+      "lowFoil": 41.99
     },
     "4f69c4bd-5b50-4892-a348-1ca16a81f8d6": {
       "id": 718540,
-      "marketFoil": 45,
-      "lowFoil": 35
+      "marketFoil": 41.67,
+      "lowFoil": 44
     },
     "36728e75-5520-4ba8-a82d-e5d884b18170": {
       "id": 718541,
-      "marketFoil": 32.37,
-      "lowFoil": 19
+      "marketFoil": 31.5,
+      "lowFoil": 28.98
     },
     "c28c3d15-1e03-465c-a696-cf395a795abc": {
       "id": 718542,
-      "marketFoil": 27.65,
-      "lowFoil": 25
+      "marketFoil": 27.44,
+      "lowFoil": 29.98
     },
     "98fc95b4-44ec-4de0-bec3-77762792fa0f": {
       "id": 718543,
-      "marketFoil": 53.15,
-      "lowFoil": 39
+      "marketFoil": 49.56,
+      "lowFoil": 43
     },
     "a0d5fd79-b00b-408d-89c5-ff8721da568c": {
       "id": 718544,
-      "marketFoil": 37.33,
-      "lowFoil": 37
+      "marketFoil": 37.82,
+      "lowFoil": 48
     },
     "57e9c376-6cc1-4f05-9b8f-0b161b5c635a": {
       "id": 718545,
@@ -3877,18 +3877,18 @@
     },
     "ce137eea-c335-4f03-81f0-4717b75d5ce7": {
       "id": 718546,
-      "marketFoil": 99.98,
+      "marketFoil": 98.32,
       "lowFoil": 75
     },
     "8ed5d5d5-92b6-4f25-b7aa-fa9bee7948d6": {
       "id": 718547,
-      "marketFoil": 23.33,
+      "marketFoil": 23.05,
       "lowFoil": 21.99
     },
     "ffef2e56-444f-4b37-83a1-10a1a4be38fb": {
       "id": 718548,
-      "marketFoil": 100.63,
-      "lowFoil": 69.99
+      "marketFoil": 94.14,
+      "lowFoil": 68
     },
     "ba15a39b-fc76-474b-a2f0-76e5069a69e4": {
       "id": 718549
@@ -3922,6 +3922,57 @@
     },
     "b019beca-f6fb-4b00-9c11-82b885993069": {
       "id": 739095
+    },
+    "61455e31-431b-4da8-b974-03ce9c8f9d25": {
+      "id": 739585
+    },
+    "248f408c-437b-48df-8410-b7419e2f54d2": {
+      "id": 739586
+    },
+    "2de969bb-8353-46c5-b0ea-09d4378fcaae": {
+      "id": 739587
+    },
+    "5d10162b-32ad-4391-bc39-8b652142e707": {
+      "id": 739591
+    },
+    "959451ee-79cc-4caa-97bd-cbb3e5f1a70a": {
+      "id": 739601
+    },
+    "af1c8374-41a9-4fd7-8597-c6481705c210": {
+      "id": 739602
+    },
+    "08a9b9ec-16b7-407a-90f2-a9536937b879": {
+      "id": 739603
+    },
+    "4399e640-6e66-4c0b-b0f5-bb68d26e0e3f": {
+      "id": 739604
+    },
+    "b7ae9f99-d205-4330-b90d-c7d89313274a": {
+      "id": 739605
+    },
+    "ccbdc832-812d-4b93-abd2-c2a5ba1684d2": {
+      "id": 739606
+    },
+    "a2f65b15-6ff1-4214-bd89-11685ef9817f": {
+      "id": 739607
+    },
+    "f83303e6-72c1-4305-90be-7e4ef6b480f1": {
+      "id": 739608
+    },
+    "a920bb39-b0e6-4d5e-a8e9-eca50d3dce10": {
+      "id": 739609
+    },
+    "167ad190-3e97-44bf-bda9-5272774d4025": {
+      "id": 739610
+    },
+    "0f082a95-b3e2-4563-be0b-88b5d85d6138": {
+      "id": 739611
+    },
+    "b2240e25-e4ff-4992-9455-8a56bdbbcdb8": {
+      "id": 739612
+    },
+    "acdef65d-d889-4321-9b97-961a4b05d481": {
+      "id": 739613
     }
   }
 }
