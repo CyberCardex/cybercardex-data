@@ -52,56 +52,6 @@
       ]
     },
     {
-      "base": "5aa6f2bc82ff4689",
-      "revision": 3,
-      "minApp": 30002,
-      "title": {
-        "fr": "Edgerunners: Burn Bright",
-        "en": "Edgerunners: Burn Bright"
-      },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r3/5aa6f2bc82ff4689-r3.zip",
-      "size": 1098092,
-      "sha256": "a9e509e3a9d468bd76ccf838bf0991b207f3c29cfea708f3f702587215fb36ec",
-      "unpacked": 1093322,
-      "changes": {
-        "added": 6,
-        "corrected": 0,
-        "updated": 0
-      },
-      "files": 23,
-      "printings": [
-        "b019beca-f6fb-4b00-9c11-82b885993069",
-        "61455e31-431b-4da8-b974-03ce9c8f9d25",
-        "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
-        "373eb249-d39a-4705-a15a-8b150c297ee4",
-        "327e8f40-89c0-4311-ab47-bb3f021c417e",
-        "6b360e67-f215-4f28-8532-c190bee07c70",
-        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
-        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
-        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
-        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
-        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200"
-      ],
-      "cardIds": [
-        "lucyna-kushinada-fresh-beginnings",
-        "guts-rebecca-s-carnage",
-        "rebecca-having-a-moment",
-        "v-streetkid",
-        "david-martinez-built-different",
-        "rebecca-guns-and-giggles",
-        "zhuo-maine-s-answer",
-        "gloria-martinez-on-the-clock",
-        "wired-reaver",
-        "dorio-gunnarsdo-ttir-cold-steel",
-        "lucyna-kushinada-arasaka-prodigy"
-      ],
-      "sets": [
-        "Edgerunner Open S1 Event",
-        "Set 1 Promos Promo",
-        "Edgerunners: Burn Bright Retail"
-      ]
-    },
-    {
       "base": "da0a541372bae04d",
       "revision": 1,
       "minApp": 31000,
@@ -445,6 +395,64 @@
         "Embracing Power Retail Starter Deck",
         "The Heist Retail Starter Deck"
       ]
+    },
+    {
+      "base": "5aa6f2bc82ff4689",
+      "revision": 4,
+      "minApp": 30002,
+      "title": {
+        "fr": "Edgerunners: Burn Bright",
+        "en": "Edgerunners: Burn Bright"
+      },
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r4/5aa6f2bc82ff4689-r4.zip",
+      "size": 1586008,
+      "sha256": "9b046873241188017ce9eccb93d09de3350db1492800f00815b3038a1d388911",
+      "unpacked": 1579486,
+      "changes": {
+        "added": 4,
+        "corrected": 0,
+        "updated": 0
+      },
+      "files": 31,
+      "printings": [
+        "b019beca-f6fb-4b00-9c11-82b885993069",
+        "61455e31-431b-4da8-b974-03ce9c8f9d25",
+        "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+        "373eb249-d39a-4705-a15a-8b150c297ee4",
+        "327e8f40-89c0-4311-ab47-bb3f021c417e",
+        "6b360e67-f215-4f28-8532-c190bee07c70",
+        "80bd9b50-0760-4598-8d95-fd591c8c8234",
+        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
+        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
+        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
+        "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
+        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
+        "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
+        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
+        "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4"
+      ],
+      "cardIds": [
+        "lucyna-kushinada-fresh-beginnings",
+        "guts-rebecca-s-carnage",
+        "rebecca-having-a-moment",
+        "v-streetkid",
+        "david-martinez-built-different",
+        "rebecca-guns-and-giggles",
+        "guts-rebecca-s-carnage",
+        "zhuo-maine-s-answer",
+        "gloria-martinez-on-the-clock",
+        "wired-reaver",
+        "monowire-lucy-s-reach",
+        "dorio-gunnarsdo-ttir-cold-steel",
+        "found-family",
+        "lucyna-kushinada-arasaka-prodigy",
+        "see-what-i-see"
+      ],
+      "sets": [
+        "Edgerunner Open S1 Event",
+        "Set 1 Promos Promo",
+        "Edgerunners: Burn Bright Retail"
+      ]
     }
   ],
   "withdrawnMessages": [
@@ -452,5 +460,5 @@
     "test-2026-10-19",
     "la-3-0-est-la-2026-10-27"
   ],
-  "updatedAt": "2026-12-26T19:58:43.073Z"
+  "updatedAt": "2026-12-26T19:59:28.366Z"
 }
