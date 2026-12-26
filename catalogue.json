@@ -52,44 +52,6 @@
       ]
     },
     {
-      "base": "da0a541372bae04d",
-      "revision": 1,
-      "minApp": 31000,
-      "title": {
-        "fr": "Edgerunners: Burn Bright",
-        "en": "Edgerunners: Burn Bright"
-      },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/da0a541372bae04d-r1/da0a541372bae04d-r1.zip",
-      "size": 578605,
-      "sha256": "c49f45ad081e5ddce9ca5204d3be570730cbd5651daf5bdf94165268c6622ce9",
-      "unpacked": 575861,
-      "changes": {
-        "added": 6,
-        "corrected": 0,
-        "updated": 0
-      },
-      "files": 13,
-      "printings": [
-        "6b360e67-f215-4f28-8532-c190bee07c70",
-        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
-        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
-        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
-        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
-        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200"
-      ],
-      "cardIds": [
-        "rebecca-guns-and-giggles",
-        "zhuo-maine-s-answer",
-        "gloria-martinez-on-the-clock",
-        "wired-reaver",
-        "dorio-gunnarsdo-ttir-cold-steel",
-        "lucyna-kushinada-arasaka-prodigy"
-      ],
-      "sets": [
-        "Edgerunners: Burn Bright Retail"
-      ]
-    },
-    {
       "base": "3e4d1e9959032c09",
       "revision": 6,
       "minApp": 30001,
@@ -453,6 +415,52 @@
         "Set 1 Promos Promo",
         "Edgerunners: Burn Bright Retail"
       ]
+    },
+    {
+      "base": "da0a541372bae04d",
+      "revision": 2,
+      "minApp": 31000,
+      "title": {
+        "fr": "Edgerunners: Burn Bright",
+        "en": "Edgerunners: Burn Bright"
+      },
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/da0a541372bae04d-r2/da0a541372bae04d-r2.zip",
+      "size": 1066521,
+      "sha256": "7d7d4e47c26f8b3b8b144a21393544104130c928568f4426db7a734a43395c84",
+      "unpacked": 1062025,
+      "changes": {
+        "added": 4,
+        "corrected": 0,
+        "updated": 0
+      },
+      "files": 21,
+      "printings": [
+        "6b360e67-f215-4f28-8532-c190bee07c70",
+        "80bd9b50-0760-4598-8d95-fd591c8c8234",
+        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
+        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
+        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
+        "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
+        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
+        "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
+        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
+        "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4"
+      ],
+      "cardIds": [
+        "rebecca-guns-and-giggles",
+        "guts-rebecca-s-carnage",
+        "zhuo-maine-s-answer",
+        "gloria-martinez-on-the-clock",
+        "wired-reaver",
+        "monowire-lucy-s-reach",
+        "dorio-gunnarsdo-ttir-cold-steel",
+        "found-family",
+        "lucyna-kushinada-arasaka-prodigy",
+        "see-what-i-see"
+      ],
+      "sets": [
+        "Edgerunners: Burn Bright Retail"
+      ]
     }
   ],
   "withdrawnMessages": [
@@ -460,5 +468,5 @@
     "test-2026-10-19",
     "la-3-0-est-la-2026-10-27"
   ],
-  "updatedAt": "2026-12-26T19:59:28.366Z"
+  "updatedAt": "2026-12-26T20:04:30.280Z"
 }
