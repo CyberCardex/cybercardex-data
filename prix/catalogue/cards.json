@@ -1031,6 +1031,22 @@
     "eddiable": true
   },
   {
+    "id": "monowire-lucy-s-reach",
+    "name": "MONOWIRE",
+    "subtitle": "Lucy's Reach",
+    "color": "Yellow",
+    "cardType": "Gear",
+    "cost": 1,
+    "power": 1,
+    "ram": 2,
+    "rulesText": "{Play} If you equip this Gear to \"LUCYNA KUSHINADA\", draw 1.\nWhen this Unit or Legend is spent, adjust a Gig by up to 1.",
+    "classifications": [
+      "Cyberware",
+      "Weapon"
+    ],
+    "eddiable": true
+  },
+  {
     "id": "adrenaline-converter",
     "name": "ADRENALINE CONVERTER",
     "color": "Yellow",
@@ -1688,6 +1704,19 @@
     "eddiable": true
   },
   {
+    "id": "found-family",
+    "name": "FOUND FAMILY",
+    "color": "Green",
+    "cardType": "Program",
+    "cost": 4,
+    "ram": 2,
+    "rulesText": "Search the top 5 cards of your deck. Reveal up to 2 Units with different names and add them to your hand. Bottom-deck the rest.\nReady up to 2 MAINE'S CREW Legends in your Legends area.",
+    "classifications": [
+      "Maine's Crew"
+    ],
+    "eddiable": true
+  },
+  {
     "id": "memory-relapse",
     "name": "MEMORY RELAPSE",
     "color": "Green",
@@ -2332,6 +2361,20 @@
     "rulesText": "Choose one effect. If you have less ☆ (Street Cred) than a Rival, choose both instead.\nGive all rival Units -5 power this turn. // Bottom-deck all rival Units with power 0.",
     "classifications": [
       "Braindance"
+    ],
+    "eddiable": true
+  },
+  {
+    "id": "see-what-i-see",
+    "name": "SEE WHAT I SEE",
+    "color": "Blue",
+    "cardType": "Program",
+    "cost": 10,
+    "ram": 3,
+    "rulesText": "Play this Program for -9 €$ if you control a NETRUNNER Unit.\nDraw 2. Top-deck 1 from your hand.",
+    "classifications": [
+      "Merc",
+      "Netrunner"
     ],
     "eddiable": true
   },

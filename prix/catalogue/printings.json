@@ -15967,6 +15967,22 @@
     "treatments": []
   },
   {
+    "id": "80bd9b50-0760-4598-8d95-fd591c8c8234",
+    "sourceId": "80bd9b50-0760-4598-8d95-fd591c8c8234",
+    "sourceUrl": "https://cyberpunktcg.com/cards/guts-rebecca-s-carnage?printing=80bd9b50-0760-4598-8d95-fd591c8c8234",
+    "cardId": "guts-rebecca-s-carnage",
+    "setId": "edgerunners-burn-bright",
+    "variantKey": "edgerunners-burn-bright-022-fahmi-fauzi",
+    "number": "022",
+    "rarity": "Rare",
+    "language": "EN",
+    "finish": "Foil",
+    "imageUrl": "/cards/edgerunners-burn-bright/80bd9b50-0760-4598-8d95-fd591c8c8234.webp",
+    "artist": "FAHMI FAUZI",
+    "status": "active",
+    "treatments": []
+  },
+  {
     "id": "2ef0899e-916a-4d3d-9f4a-e53691e80306",
     "sourceId": "2ef0899e-916a-4d3d-9f4a-e53691e80306",
     "sourceUrl": "https://cyberpunktcg.com/cards/zhuo-maine-s-answer?printing=2ef0899e-916a-4d3d-9f4a-e53691e80306",
@@ -16015,6 +16031,22 @@
     "treatments": []
   },
   {
+    "id": "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
+    "sourceId": "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
+    "sourceUrl": "https://cyberpunktcg.com/cards/monowire-lucy-s-reach?printing=eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
+    "cardId": "monowire-lucy-s-reach",
+    "setId": "edgerunners-burn-bright",
+    "variantKey": "edgerunners-burn-bright-065-alkaid-studios",
+    "number": "065",
+    "rarity": "Rare",
+    "language": "EN",
+    "finish": "Foil",
+    "imageUrl": "/cards/edgerunners-burn-bright/eda085aa-df08-4fbf-8f45-d5e5bf7978fa.webp",
+    "artist": "ALKAID STUDIOS",
+    "status": "active",
+    "treatments": []
+  },
+  {
     "id": "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
     "sourceId": "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
     "sourceUrl": "https://cyberpunktcg.com/cards/dorio-gunnarsdo-ttir-cold-steel?printing=47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
@@ -16031,6 +16063,22 @@
     "treatments": []
   },
   {
+    "id": "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
+    "sourceId": "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
+    "sourceUrl": "https://cyberpunktcg.com/cards/found-family?printing=1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
+    "cardId": "found-family",
+    "setId": "edgerunners-burn-bright",
+    "variantKey": "edgerunners-burn-bright-108-dardo-studios",
+    "number": "108",
+    "rarity": "Rare",
+    "language": "EN",
+    "finish": "Foil",
+    "imageUrl": "/cards/edgerunners-burn-bright/1cbae6bd-3f7e-4ad0-96cd-95bb16a29046.webp",
+    "artist": "DARDO STUDIOS",
+    "status": "active",
+    "treatments": []
+  },
+  {
     "id": "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
     "sourceId": "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
     "sourceUrl": "https://cyberpunktcg.com/cards/lucyna-kushinada-arasaka-prodigy?printing=bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
@@ -16043,6 +16091,22 @@
     "finish": "Standard",
     "imageUrl": "/cards/edgerunners-burn-bright/bff3a9c8-2b3b-4392-afa9-36bf3e6a4200.webp",
     "artist": "TOPDOG ENTERTAINMENT",
+    "status": "active",
+    "treatments": []
+  },
+  {
+    "id": "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4",
+    "sourceId": "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4",
+    "sourceUrl": "https://cyberpunktcg.com/cards/see-what-i-see?printing=1afb201b-ff5d-46ba-8f3a-d92cace8dcf4",
+    "cardId": "see-what-i-see",
+    "setId": "edgerunners-burn-bright",
+    "variantKey": "edgerunners-burn-bright-147-g-angle",
+    "number": "147",
+    "rarity": "Uncommon",
+    "language": "EN",
+    "finish": "Standard",
+    "imageUrl": "/cards/edgerunners-burn-bright/1afb201b-ff5d-46ba-8f3a-d92cace8dcf4.webp",
+    "artist": "G-ANGLE",
     "status": "active",
     "treatments": []
   }
