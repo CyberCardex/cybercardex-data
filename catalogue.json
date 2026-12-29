@@ -52,21 +52,125 @@
       ]
     },
     {
-      "base": "3e4d1e9959032c09",
-      "revision": 6,
-      "minApp": 30001,
+      "base": "5aa6f2bc82ff4689",
+      "revision": 4,
+      "minApp": 30002,
       "title": {
         "fr": "Edgerunners: Burn Bright",
         "en": "Edgerunners: Burn Bright"
       },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/3e4d1e9959032c09-r6/3e4d1e9959032c09-r6.zip",
-      "size": 13593197,
-      "sha256": "49ca04f8170ea8ec3f9d9fb21ec0ee60f5e2e014dc8a0f242341d13602c04af9",
-      "unpacked": 13530771,
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r4/5aa6f2bc82ff4689-r4.zip",
+      "size": 1586008,
+      "sha256": "9b046873241188017ce9eccb93d09de3350db1492800f00815b3038a1d388911",
+      "unpacked": 1579486,
       "changes": {
         "added": 4,
         "corrected": 0,
         "updated": 0
+      },
+      "files": 31,
+      "printings": [
+        "b019beca-f6fb-4b00-9c11-82b885993069",
+        "61455e31-431b-4da8-b974-03ce9c8f9d25",
+        "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
+        "373eb249-d39a-4705-a15a-8b150c297ee4",
+        "327e8f40-89c0-4311-ab47-bb3f021c417e",
+        "6b360e67-f215-4f28-8532-c190bee07c70",
+        "80bd9b50-0760-4598-8d95-fd591c8c8234",
+        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
+        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
+        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
+        "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
+        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
+        "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
+        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
+        "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4"
+      ],
+      "cardIds": [
+        "lucyna-kushinada-fresh-beginnings",
+        "guts-rebecca-s-carnage",
+        "rebecca-having-a-moment",
+        "v-streetkid",
+        "david-martinez-built-different",
+        "rebecca-guns-and-giggles",
+        "guts-rebecca-s-carnage",
+        "zhuo-maine-s-answer",
+        "gloria-martinez-on-the-clock",
+        "wired-reaver",
+        "monowire-lucy-s-reach",
+        "dorio-gunnarsdo-ttir-cold-steel",
+        "found-family",
+        "lucyna-kushinada-arasaka-prodigy",
+        "see-what-i-see"
+      ],
+      "sets": [
+        "Edgerunner Open S1 Event",
+        "Set 1 Promos Promo",
+        "Edgerunners: Burn Bright Retail"
+      ]
+    },
+    {
+      "base": "da0a541372bae04d",
+      "revision": 3,
+      "minApp": 31000,
+      "title": {
+        "fr": "Correction des codes de série",
+        "en": "Set code corrections"
+      },
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/da0a541372bae04d-r3/da0a541372bae04d-r3.zip",
+      "size": 1066840,
+      "sha256": "e352a0dda15e8537d10d0821d5fbe57bfd826b7719819907f0e25f86efc46fd2",
+      "unpacked": 1062344,
+      "changes": {
+        "added": 0,
+        "corrected": 2,
+        "updated": 1
+      },
+      "files": 21,
+      "printings": [
+        "6b360e67-f215-4f28-8532-c190bee07c70",
+        "80bd9b50-0760-4598-8d95-fd591c8c8234",
+        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
+        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
+        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
+        "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
+        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
+        "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
+        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
+        "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4"
+      ],
+      "cardIds": [
+        "rebecca-guns-and-giggles",
+        "guts-rebecca-s-carnage",
+        "zhuo-maine-s-answer",
+        "gloria-martinez-on-the-clock",
+        "wired-reaver",
+        "monowire-lucy-s-reach",
+        "dorio-gunnarsdo-ttir-cold-steel",
+        "found-family",
+        "lucyna-kushinada-arasaka-prodigy",
+        "see-what-i-see"
+      ],
+      "sets": [
+        "Edgerunners: Burn Bright Retail"
+      ]
+    },
+    {
+      "base": "3e4d1e9959032c09",
+      "revision": 7,
+      "minApp": 30001,
+      "title": {
+        "fr": "Correction des codes de série",
+        "en": "Set code corrections"
+      },
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/3e4d1e9959032c09-r7/3e4d1e9959032c09-r7.zip",
+      "size": 13593516,
+      "sha256": "3eb827e6188ebe45bb78adfd9ff61cc80038437579cbef91eb5e593fc8085dfa",
+      "unpacked": 13531090,
+      "changes": {
+        "added": 0,
+        "corrected": 2,
+        "updated": 1
       },
       "files": 275,
       "printings": [
@@ -357,110 +461,6 @@
         "Embracing Power Retail Starter Deck",
         "The Heist Retail Starter Deck"
       ]
-    },
-    {
-      "base": "5aa6f2bc82ff4689",
-      "revision": 4,
-      "minApp": 30002,
-      "title": {
-        "fr": "Edgerunners: Burn Bright",
-        "en": "Edgerunners: Burn Bright"
-      },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/5aa6f2bc82ff4689-r4/5aa6f2bc82ff4689-r4.zip",
-      "size": 1586008,
-      "sha256": "9b046873241188017ce9eccb93d09de3350db1492800f00815b3038a1d388911",
-      "unpacked": 1579486,
-      "changes": {
-        "added": 4,
-        "corrected": 0,
-        "updated": 0
-      },
-      "files": 31,
-      "printings": [
-        "b019beca-f6fb-4b00-9c11-82b885993069",
-        "61455e31-431b-4da8-b974-03ce9c8f9d25",
-        "d2b3f59f-6cc8-444f-96a5-20cee87c6bae",
-        "373eb249-d39a-4705-a15a-8b150c297ee4",
-        "327e8f40-89c0-4311-ab47-bb3f021c417e",
-        "6b360e67-f215-4f28-8532-c190bee07c70",
-        "80bd9b50-0760-4598-8d95-fd591c8c8234",
-        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
-        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
-        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
-        "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
-        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
-        "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
-        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
-        "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4"
-      ],
-      "cardIds": [
-        "lucyna-kushinada-fresh-beginnings",
-        "guts-rebecca-s-carnage",
-        "rebecca-having-a-moment",
-        "v-streetkid",
-        "david-martinez-built-different",
-        "rebecca-guns-and-giggles",
-        "guts-rebecca-s-carnage",
-        "zhuo-maine-s-answer",
-        "gloria-martinez-on-the-clock",
-        "wired-reaver",
-        "monowire-lucy-s-reach",
-        "dorio-gunnarsdo-ttir-cold-steel",
-        "found-family",
-        "lucyna-kushinada-arasaka-prodigy",
-        "see-what-i-see"
-      ],
-      "sets": [
-        "Edgerunner Open S1 Event",
-        "Set 1 Promos Promo",
-        "Edgerunners: Burn Bright Retail"
-      ]
-    },
-    {
-      "base": "da0a541372bae04d",
-      "revision": 3,
-      "minApp": 31000,
-      "title": {
-        "fr": "Correction des codes de série",
-        "en": "Set code corrections"
-      },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/da0a541372bae04d-r3/da0a541372bae04d-r3.zip",
-      "size": 1066840,
-      "sha256": "e352a0dda15e8537d10d0821d5fbe57bfd826b7719819907f0e25f86efc46fd2",
-      "unpacked": 1062344,
-      "changes": {
-        "added": 0,
-        "corrected": 2,
-        "updated": 1
-      },
-      "files": 21,
-      "printings": [
-        "6b360e67-f215-4f28-8532-c190bee07c70",
-        "80bd9b50-0760-4598-8d95-fd591c8c8234",
-        "2ef0899e-916a-4d3d-9f4a-e53691e80306",
-        "9b3e0f37-d284-4cef-9f13-c1c641db088d",
-        "8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
-        "eda085aa-df08-4fbf-8f45-d5e5bf7978fa",
-        "47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
-        "1cbae6bd-3f7e-4ad0-96cd-95bb16a29046",
-        "bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
-        "1afb201b-ff5d-46ba-8f3a-d92cace8dcf4"
-      ],
-      "cardIds": [
-        "rebecca-guns-and-giggles",
-        "guts-rebecca-s-carnage",
-        "zhuo-maine-s-answer",
-        "gloria-martinez-on-the-clock",
-        "wired-reaver",
-        "monowire-lucy-s-reach",
-        "dorio-gunnarsdo-ttir-cold-steel",
-        "found-family",
-        "lucyna-kushinada-arasaka-prodigy",
-        "see-what-i-see"
-      ],
-      "sets": [
-        "Edgerunners: Burn Bright Retail"
-      ]
     }
   ],
   "withdrawnMessages": [
@@ -468,5 +468,5 @@
     "test-2026-10-19",
     "la-3-0-est-la-2026-10-27"
   ],
-  "updatedAt": "2026-12-29T12:14:07.338Z"
+  "updatedAt": "2026-12-29T12:15:32.958Z"
 }

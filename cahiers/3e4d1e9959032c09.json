@@ -1,6 +1,6 @@
 {
   "base": "3e4d1e9959032c09",
-  "revision": 6,
+  "revision": 7,
   "variantOrder": [
     "edgerunner-open-s-1-031-divebound-studio",
     "set-1-promos-004a-pandart-studio",
@@ -2358,7 +2358,10 @@
     }
   ],
   "corrections": {
-    "sets": [],
+    "sets": [
+      "pre-release-beta",
+      "pre-release-retail"
+    ],
     "cards": [],
     "printings": [
       "dfd5d1df-2b47-4ddd-9d6a-35430a892cfc",
@@ -2656,11 +2659,27 @@
   "sets": [
     {
       "id": "edgerunners-burn-bright",
-      "code": "EBB",
+      "code": "BUR",
       "name": "Edgerunners: Burn Bright",
       "edition": "Retail",
       "releaseYear": 2027,
       "releaseType": "set"
+    },
+    {
+      "id": "pre-release-beta",
+      "code": "PRR01",
+      "name": "Pre-Release Beta",
+      "edition": "Pre-Release",
+      "releaseYear": 2026,
+      "releaseType": "prerelease"
+    },
+    {
+      "id": "pre-release-retail",
+      "code": "PRR02",
+      "name": "Pre-Release Retail",
+      "edition": "Pre-Release",
+      "releaseYear": 2026,
+      "releaseType": "prerelease"
     }
   ],
   "scan": [
