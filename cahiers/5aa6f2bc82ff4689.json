@@ -1,6 +1,6 @@
 {
   "base": "5aa6f2bc82ff4689",
-  "revision": 4,
+  "revision": 5,
   "variantOrder": [
     "edgerunner-open-s-1-028-kainonaut",
     "edgerunner-open-s-1-055-divebound-studio",
@@ -270,7 +270,22 @@
     }
   ],
   "corrections": {
-    "sets": [],
+    "sets": [
+      "arasaka-demo-deck",
+      "embracing-power-beta-starter-deck",
+      "embracing-power-retail-starter-deck",
+      "merc-demo-deck",
+      "night-city-showdown-s1",
+      "the-heist-beta-starter-deck",
+      "the-heist-retail-starter-deck",
+      "box-toppers-beta",
+      "box-toppers-retail",
+      "edgerunner-open-s-1",
+      "night-city-brawl-s-1",
+      "pre-release-beta",
+      "pre-release-retail",
+      "set-1-promos"
+    ],
     "cards": [],
     "printings": []
   },
@@ -435,11 +450,123 @@
   "sets": [
     {
       "id": "edgerunners-burn-bright",
-      "code": "EBB",
+      "code": "BUR",
       "name": "Edgerunners: Burn Bright",
       "edition": "Retail",
       "releaseYear": 2027,
       "releaseType": "set"
+    },
+    {
+      "id": "arasaka-demo-deck",
+      "code": "DD2",
+      "name": "Arasaka Demo Deck",
+      "edition": "Demo",
+      "releaseYear": 2026,
+      "releaseType": "demo"
+    },
+    {
+      "id": "embracing-power-beta-starter-deck",
+      "code": "EBP",
+      "name": "Embracing Power",
+      "edition": "Beta Starter Deck",
+      "releaseYear": 2026,
+      "releaseType": "starter"
+    },
+    {
+      "id": "embracing-power-retail-starter-deck",
+      "code": "EBP",
+      "name": "Embracing Power",
+      "edition": "Retail Starter Deck",
+      "releaseYear": 2026,
+      "releaseType": "starter"
+    },
+    {
+      "id": "merc-demo-deck",
+      "code": "DD1",
+      "name": "Merc Demo Deck",
+      "edition": "Demo",
+      "releaseYear": 2026,
+      "releaseType": "demo"
+    },
+    {
+      "id": "night-city-showdown-s1",
+      "code": "NCS01",
+      "name": "Night City Showdown S1",
+      "edition": "Event",
+      "releaseYear": 2026,
+      "releaseType": "event"
+    },
+    {
+      "id": "the-heist-beta-starter-deck",
+      "code": "HEI",
+      "name": "The Heist",
+      "edition": "Beta Starter Deck",
+      "releaseYear": 2026,
+      "releaseType": "starter"
+    },
+    {
+      "id": "the-heist-retail-starter-deck",
+      "code": "HEI",
+      "name": "The Heist",
+      "edition": "Retail Starter Deck",
+      "releaseYear": 2026,
+      "releaseType": "starter"
+    },
+    {
+      "id": "box-toppers-beta",
+      "code": "PRM",
+      "name": "Box Toppers",
+      "edition": "Beta",
+      "releaseYear": 2026,
+      "releaseType": "box-topper"
+    },
+    {
+      "id": "box-toppers-retail",
+      "code": "PRM",
+      "name": "Box Toppers",
+      "edition": "Retail",
+      "releaseYear": 2026,
+      "releaseType": "box-topper"
+    },
+    {
+      "id": "edgerunner-open-s-1",
+      "code": "EOR01",
+      "name": "Edgerunner Open S1",
+      "edition": "Event",
+      "releaseYear": 2026,
+      "releaseType": "event"
+    },
+    {
+      "id": "night-city-brawl-s-1",
+      "code": "NCB01",
+      "name": "Night City Brawl S1",
+      "edition": "Event",
+      "releaseYear": 2026,
+      "releaseType": "event"
+    },
+    {
+      "id": "pre-release-beta",
+      "code": "PRR01",
+      "name": "Pre-Release Beta",
+      "edition": "Pre-Release",
+      "releaseYear": 2026,
+      "releaseType": "prerelease"
+    },
+    {
+      "id": "pre-release-retail",
+      "code": "PRR02",
+      "name": "Pre-Release Retail",
+      "edition": "Pre-Release",
+      "releaseYear": 2026,
+      "releaseType": "prerelease"
+    },
+    {
+      "id": "set-1-promos",
+      "code": "PRM01",
+      "name": "Set 1 Promos",
+      "edition": "Promo",
+      "releaseYear": 2026,
+      "releaseType": "promo"
     }
   ],
   "scan": [
