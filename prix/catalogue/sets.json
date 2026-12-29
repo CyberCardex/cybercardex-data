@@ -25,7 +25,7 @@
   },
   {
     "id": "arasaka-demo-deck",
-    "code": "AD",
+    "code": "DD2",
     "name": "Arasaka Demo Deck",
     "edition": "Demo",
     "releaseYear": 2026,
@@ -33,7 +33,7 @@
   },
   {
     "id": "embracing-power-beta-starter-deck",
-    "code": "EP",
+    "code": "EBP",
     "name": "Embracing Power",
     "edition": "Beta Starter Deck",
     "releaseYear": 2026,
@@ -41,7 +41,7 @@
   },
   {
     "id": "embracing-power-retail-starter-deck",
-    "code": "EP",
+    "code": "EBP",
     "name": "Embracing Power",
     "edition": "Retail Starter Deck",
     "releaseYear": 2026,
@@ -49,7 +49,7 @@
   },
   {
     "id": "merc-demo-deck",
-    "code": "MD",
+    "code": "DD1",
     "name": "Merc Demo Deck",
     "edition": "Demo",
     "releaseYear": 2026,
@@ -57,7 +57,7 @@
   },
   {
     "id": "night-city-showdown-s1",
-    "code": "NCSS",
+    "code": "NCS01",
     "name": "Night City Showdown S1",
     "edition": "Event",
     "releaseYear": 2026,
@@ -65,7 +65,7 @@
   },
   {
     "id": "the-heist-beta-starter-deck",
-    "code": "TH",
+    "code": "HEI",
     "name": "The Heist",
     "edition": "Beta Starter Deck",
     "releaseYear": 2026,
@@ -73,7 +73,7 @@
   },
   {
     "id": "the-heist-retail-starter-deck",
-    "code": "TH",
+    "code": "HEI",
     "name": "The Heist",
     "edition": "Retail Starter Deck",
     "releaseYear": 2026,
@@ -81,7 +81,7 @@
   },
   {
     "id": "box-toppers-beta",
-    "code": "BT",
+    "code": "PRM",
     "name": "Box Toppers",
     "edition": "Beta",
     "releaseYear": 2026,
@@ -89,7 +89,7 @@
   },
   {
     "id": "box-toppers-retail",
-    "code": "BT",
+    "code": "PRM",
     "name": "Box Toppers",
     "edition": "Retail",
     "releaseYear": 2026,
@@ -97,7 +97,7 @@
   },
   {
     "id": "edgerunner-open-s-1",
-    "code": "EOS1",
+    "code": "EOR01",
     "name": "Edgerunner Open S1",
     "edition": "Event",
     "releaseYear": 2026,
@@ -105,7 +105,7 @@
   },
   {
     "id": "night-city-brawl-s-1",
-    "code": "NCBS1",
+    "code": "NCB01",
     "name": "Night City Brawl S1",
     "edition": "Event",
     "releaseYear": 2026,
@@ -129,7 +129,7 @@
   },
   {
     "id": "set-1-promos",
-    "code": "S1P",
+    "code": "PRM01",
     "name": "Set 1 Promos",
     "edition": "Promo",
     "releaseYear": 2026,
