@@ -418,20 +418,20 @@
     },
     {
       "base": "da0a541372bae04d",
-      "revision": 2,
+      "revision": 3,
       "minApp": 31000,
       "title": {
-        "fr": "Edgerunners: Burn Bright",
-        "en": "Edgerunners: Burn Bright"
+        "fr": "Correction des codes de série",
+        "en": "Set code corrections"
       },
-      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/da0a541372bae04d-r2/da0a541372bae04d-r2.zip",
-      "size": 1066521,
-      "sha256": "7d7d4e47c26f8b3b8b144a21393544104130c928568f4426db7a734a43395c84",
-      "unpacked": 1062025,
+      "file": "https://github.com/CyberCardex/cybercardex-data/releases/download/da0a541372bae04d-r3/da0a541372bae04d-r3.zip",
+      "size": 1066840,
+      "sha256": "e352a0dda15e8537d10d0821d5fbe57bfd826b7719819907f0e25f86efc46fd2",
+      "unpacked": 1062344,
       "changes": {
-        "added": 4,
-        "corrected": 0,
-        "updated": 0
+        "added": 0,
+        "corrected": 2,
+        "updated": 1
       },
       "files": 21,
       "printings": [
@@ -468,5 +468,5 @@
     "test-2026-10-19",
     "la-3-0-est-la-2026-10-27"
   ],
-  "updatedAt": "2026-12-26T20:04:30.280Z"
+  "updatedAt": "2026-12-29T12:14:07.338Z"
 }

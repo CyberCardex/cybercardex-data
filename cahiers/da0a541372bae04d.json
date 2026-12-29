@@ -1,6 +1,6 @@
 {
   "base": "da0a541372bae04d",
-  "revision": 2,
+  "revision": 3,
   "variantOrder": [
     "edgerunners-burn-bright-017-pandart-studio",
     "edgerunners-burn-bright-028-kyrie-escala",
@@ -176,7 +176,10 @@
     }
   ],
   "corrections": {
-    "sets": [],
+    "sets": [
+      "pre-release-beta",
+      "pre-release-retail"
+    ],
     "cards": [],
     "printings": []
   },
@@ -323,11 +326,27 @@
   "sets": [
     {
       "id": "edgerunners-burn-bright",
-      "code": "EBB",
+      "code": "BUR",
       "name": "Edgerunners: Burn Bright",
       "edition": "Retail",
       "releaseYear": 2027,
       "releaseType": "set"
+    },
+    {
+      "id": "pre-release-beta",
+      "code": "PRR01",
+      "name": "Pre-Release Beta",
+      "edition": "Pre-Release",
+      "releaseYear": 2026,
+      "releaseType": "prerelease"
+    },
+    {
+      "id": "pre-release-retail",
+      "code": "PRR02",
+      "name": "Pre-Release Retail",
+      "edition": "Pre-Release",
+      "releaseYear": 2026,
+      "releaseType": "prerelease"
     }
   ],
   "scan": [

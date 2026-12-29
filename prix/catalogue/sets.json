@@ -113,7 +113,7 @@
   },
   {
     "id": "pre-release-beta",
-    "code": "CP",
+    "code": "PRR01",
     "name": "Pre-Release Beta",
     "edition": "Pre-Release",
     "releaseYear": 2026,
@@ -121,7 +121,7 @@
   },
   {
     "id": "pre-release-retail",
-    "code": "CP",
+    "code": "PRR02",
     "name": "Pre-Release Retail",
     "edition": "Pre-Release",
     "releaseYear": 2026,
@@ -145,7 +145,7 @@
   },
   {
     "id": "edgerunners-burn-bright",
-    "code": "EBB",
+    "code": "BUR",
     "name": "Edgerunners: Burn Bright",
     "edition": "Retail",
     "releaseYear": 2027,
